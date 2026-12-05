@@ -1,0 +1,1492 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://example.invalid/german_course.schema.v1.json",
+ "title": "German course content package",
+ "description": "Platform-independent content standard for the Android pattern-based German trainer. Stable ids, additive evolution.",
+ "type": "object",
+ "required": [
+  "schemaVersion",
+  "content",
+  "matching",
+  "terms",
+  "grammarTopics",
+  "lessons",
+  "vocabulary",
+  "exams",
+  "reviewSystem",
+  "assets"
+ ],
+ "properties": {
+  "$schema": {
+   "type": "string"
+  },
+  "schemaVersion": {
+   "type": "string",
+   "pattern": "^1\\.[0-9]+\\.[0-9]+$"
+  },
+  "content": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "version": {
+     "type": "string"
+    },
+    "sourceLanguage": {
+     "type": "string"
+    },
+    "uiLanguage": {
+     "type": "string"
+    },
+    "method": {
+     "type": "string"
+    },
+    "humanReviewStatus": {
+     "enum": [
+      "NOT_REVIEWED_BY_NATIVE_TEACHER",
+      "PARTIALLY_REVIEWED",
+      "REVIEWED"
+     ]
+    }
+   },
+   "additionalProperties": true,
+   "required": [
+    "id",
+    "version",
+    "humanReviewStatus"
+   ]
+  },
+  "matching": {
+   "type": "object",
+   "properties": {
+    "caseSensitive": {
+     "type": "boolean"
+    },
+    "ignoreFinalPunctuation": {
+     "type": "boolean"
+    },
+    "collapseWhitespace": {
+     "type": "boolean"
+    },
+    "umlautFallbacks": {
+     "type": "boolean"
+    },
+    "note": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": true,
+   "required": [
+    "caseSensitive"
+   ]
+  },
+  "terms": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "$ref": "#/$defs/termId"
+     },
+     "cefr": {
+      "$ref": "#/$defs/cefr"
+     },
+     "order": {
+      "type": "integer"
+     },
+     "status": {
+      "enum": [
+       "written",
+       "planned"
+      ]
+     },
+     "lessonIds": {
+      "type": "array",
+      "items": {
+       "$ref": "#/$defs/lessonId"
+      }
+     },
+     "vocabularyPlan": {
+      "type": "integer"
+     },
+     "vocabularyWritten": {
+      "type": "integer"
+     },
+     "examId": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    },
+    "additionalProperties": true,
+    "required": [
+     "id",
+     "cefr",
+     "order",
+     "status",
+     "lessonIds"
+    ]
+   }
+  },
+  "grammarFamilies": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "code": {
+      "type": "string"
+     },
+     "de": {
+      "type": "string"
+     },
+     "fa": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": true,
+    "required": [
+     "code",
+     "de"
+    ]
+   }
+  },
+  "grammarTopics": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "$ref": "#/$defs/topicId"
+     },
+     "family": {
+      "type": "string"
+     },
+     "name": {
+      "type": "string",
+      "minLength": 1
+     },
+     "prerequisites": {
+      "type": "array",
+      "items": {
+       "$ref": "#/$defs/topicId"
+      }
+     },
+     "introducedIn": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "deepenedIn": {
+      "type": "array",
+      "items": {
+       "$ref": "#/$defs/lessonId"
+      }
+     }
+    },
+    "additionalProperties": true,
+    "required": [
+     "id",
+     "name",
+     "prerequisites"
+    ]
+   }
+  },
+  "lessons": {
+   "type": "array",
+   "items": {
+    "oneOf": [
+     {
+      "$ref": "#/$defs/lessonWritten"
+     },
+     {
+      "$ref": "#/$defs/lessonPlanned"
+     }
+    ]
+   }
+  },
+  "vocabulary": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/vocabulary"
+   }
+  },
+  "exams": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "termId": {
+      "$ref": "#/$defs/termId"
+     },
+     "totalPoints": {
+      "type": "integer"
+     },
+     "parts": {
+      "type": "array"
+     },
+     "criteria": {
+      "type": "object"
+     }
+    },
+    "additionalProperties": true,
+    "required": [
+     "id",
+     "termId",
+     "parts"
+    ]
+   }
+  },
+  "reviewSystem": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "stageOffsetsDays": {
+     "type": "array",
+     "items": {
+      "type": "integer"
+     }
+    },
+    "stageIds": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   },
+   "additionalProperties": true,
+   "required": [
+    "id",
+    "stageOffsetsDays"
+   ]
+  },
+  "assets": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/asset"
+   }
+  }
+ },
+ "$defs": {
+  "termId": {
+   "type": "string",
+   "pattern": "^(A1|A2|B1|B2|C1)\\.[12]$"
+  },
+  "lessonId": {
+   "type": "string",
+   "pattern": "^(A1|A2|B1|B2|C1)\\.[12]-L(0[1-9]|1[0-9]|20)$"
+  },
+  "topicId": {
+   "type": "string",
+   "pattern": "^[A-Z]{2}[0-9]{2}$"
+  },
+  "vocabId": {
+   "type": "string",
+   "pattern": "^(A1|A2|B1|B2|C1)\\.[12]-[0-9]{4}$"
+  },
+  "cefr": {
+   "enum": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+   ]
+  },
+  "text2": {
+   "type": "object",
+   "properties": {
+    "de": {
+     "type": "string"
+    },
+    "fa": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": true,
+   "required": [
+    "de",
+    "fa"
+   ]
+  },
+  "answer": {
+   "type": "object",
+   "properties": {
+    "primary": {
+     "type": "string"
+    },
+    "alternatives": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "further accepted full answers"
+    },
+    "alternativesOrigin": {
+     "enum": [
+      "authored",
+      "derived",
+      "none"
+     ],
+     "description": "authored = written by a teacher; derived = generated by a documented rule; none = no alternatives recorded yet"
+    },
+    "keywords": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "comprehension items: all keywords must occur in the learner answer"
+    },
+    "tokens": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "lower-case word tokens of the primary answer: same multiset in a different order = word-order feedback, not an automatic pass"
+    }
+   },
+   "additionalProperties": true,
+   "required": [
+    "primary",
+    "alternatives",
+    "alternativesOrigin"
+   ]
+  },
+  "item": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "type": "string",
+     "minLength": 1
+    },
+    "type": {
+     "enum": [
+      "single-choice",
+      "short-answer",
+      "transformation",
+      "sentence-build",
+      "substitution",
+      "comprehension",
+      "open"
+     ]
+    },
+    "prompt": {
+     "type": "string"
+    },
+    "options": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "answer": {
+     "$ref": "#/$defs/answer"
+    },
+    "topicIds": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/topicId"
+     }
+    },
+    "feedbackFa": {
+     "type": "string"
+    },
+    "cue": {
+     "type": "string"
+    },
+    "multiCorrect": {
+     "type": "boolean"
+    }
+   },
+   "additionalProperties": true,
+   "required": [
+    "id",
+    "type",
+    "prompt",
+    "answer"
+   ]
+  },
+  "itemGroup": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "type": "string",
+     "minLength": 1
+    },
+    "title": {
+     "type": "string"
+    },
+    "items": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/item"
+     }
+    }
+   },
+   "additionalProperties": true,
+   "required": [
+    "id",
+    "items"
+   ]
+  },
+  "slot": {
+   "type": "object",
+   "properties": {
+    "name": {
+     "type": "string",
+     "minLength": 1
+    },
+    "fillers": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   },
+   "additionalProperties": true,
+   "required": [
+    "name",
+    "fillers"
+   ]
+  },
+  "pattern": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^.+-P[0-9]+$"
+    },
+    "title": {
+     "type": "string"
+    },
+    "mode": {
+     "enum": [
+      "introduced",
+      "review"
+     ]
+    },
+    "modeLabelFa": {
+     "type": "string"
+    },
+    "formula": {
+     "type": "string",
+     "minLength": 1
+    },
+    "usageFa": {
+     "type": "string"
+    },
+    "rolesFa": {
+     "type": "string"
+    },
+    "slots": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/slot"
+     }
+    },
+    "constraintsFa": {
+     "type": "string"
+    },
+    "variations": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "examples": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "type": "object",
+      "properties": {
+       "de": {
+        "type": "string",
+        "minLength": 1
+       },
+       "fa": {
+        "type": "string"
+       },
+       "role": {
+        "enum": [
+         "model",
+         "extra"
+        ]
+       }
+      },
+      "additionalProperties": true,
+      "required": [
+       "de",
+       "role"
+      ]
+     }
+    },
+    "transformations": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/item"
+     }
+    },
+    "productionPromptFa": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": true,
+   "required": [
+    "id",
+    "formula",
+    "mode",
+    "slots",
+    "examples"
+   ]
+  },
+  "exblock": {
+   "oneOf": [
+    {
+     "type": "object",
+     "properties": {
+      "type": {
+       "const": "paragraph"
+      },
+      "text": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": true,
+     "required": [
+      "type",
+      "text"
+     ]
+    },
+    {
+     "type": "object",
+     "properties": {
+      "type": {
+       "const": "note"
+      },
+      "text": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": true,
+     "required": [
+      "type",
+      "text"
+     ]
+    },
+    {
+     "type": "object",
+     "properties": {
+      "type": {
+       "const": "table"
+      },
+      "header": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "rows": {
+       "type": "array",
+       "items": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "additionalProperties": true,
+     "required": [
+      "type",
+      "header",
+      "rows"
+     ]
+    }
+   ]
+  },
+  "vocabulary": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/vocabId"
+    },
+    "lemma": {
+     "type": "string",
+     "minLength": 1
+    },
+    "pos": {
+     "enum": [
+      "N",
+      "V",
+      "A",
+      "D",
+      "K",
+      "R",
+      "S"
+     ]
+    },
+    "category": {
+     "type": "string"
+    },
+    "lessonId": {
+     "$ref": "#/$defs/lessonId"
+    },
+    "termId": {
+     "$ref": "#/$defs/termId"
+    },
+    "cefr": {
+     "$ref": "#/$defs/cefr"
+    },
+    "definitionDe": {
+     "type": "string",
+     "minLength": 1
+    },
+    "glossFa": {
+     "type": "string",
+     "minLength": 1
+    },
+    "example": {
+     "$ref": "#/$defs/text2"
+    },
+    "collocations": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "article": {
+     "enum": [
+      "der",
+      "die",
+      "das",
+      "(das)"
+     ]
+    },
+    "plural": {
+     "type": "string"
+    },
+    "genitive": {
+     "type": "string"
+    },
+    "gender": {
+     "type": "string"
+    },
+    "pluralPattern": {
+     "type": "string"
+    },
+    "present3sg": {
+     "type": "string"
+    },
+    "preterite": {
+     "type": "string"
+    },
+    "participleII": {
+     "type": "string"
+    },
+    "auxiliary": {
+     "type": "string"
+    },
+    "verbFlags": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   },
+   "additionalProperties": true,
+   "required": [
+    "id",
+    "lemma",
+    "pos",
+    "lessonId",
+    "definitionDe",
+    "glossFa",
+    "example"
+   ]
+  },
+  "asset": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "type": "string",
+     "minLength": 1
+    },
+    "kind": {
+     "enum": [
+      "audio",
+      "image",
+      "diagram",
+      "animation"
+     ]
+    },
+    "subtype": {
+     "type": "string"
+    },
+    "lessonId": {
+     "$ref": "#/$defs/lessonId"
+    },
+    "topicIds": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/topicId"
+     }
+    },
+    "title": {
+     "type": "string"
+    },
+    "educationalPurpose": {
+     "type": "string",
+     "minLength": 1
+    },
+    "status": {
+     "enum": [
+      "planned",
+      "tts-fallback",
+      "produced"
+     ]
+    },
+    "format": {
+     "type": "string"
+    },
+    "altTextFa": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": true,
+   "required": [
+    "id",
+    "kind",
+    "lessonId",
+    "educationalPurpose",
+    "status"
+   ]
+  },
+  "lessonWritten": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/lessonId"
+    },
+    "termId": {
+     "$ref": "#/$defs/termId"
+    },
+    "number": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 20
+    },
+    "globalIndex": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "status": {
+     "const": "written"
+    },
+    "title": {
+     "$ref": "#/$defs/text2"
+    },
+    "theme": {
+     "type": "string"
+    },
+    "cefr": {
+     "$ref": "#/$defs/cefr"
+    },
+    "prerequisites": {
+     "type": "object",
+     "properties": {
+      "topicIds": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/topicId"
+       }
+      },
+      "lessonIds": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/lessonId"
+       }
+      },
+      "previousLessonId": {
+       "type": [
+        "string",
+        "null"
+       ]
+      }
+     },
+     "additionalProperties": true,
+     "required": [
+      "topicIds",
+      "lessonIds"
+     ]
+    },
+    "grammar": {
+     "type": "object",
+     "properties": {
+      "introduces": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/topicId"
+       }
+      },
+      "deepens": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/topicId"
+       }
+      },
+      "noNewTopicReason": {
+       "type": [
+        "string",
+        "null"
+       ]
+      }
+     },
+     "additionalProperties": true,
+     "required": [
+      "introduces",
+      "deepens"
+     ]
+    },
+    "goalsFa": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "preknowledge": {
+     "type": "object",
+     "properties": {
+      "grammarFa": {
+       "type": "string"
+      },
+      "vocabFa": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": true
+    },
+    "discovery": {
+     "type": "object",
+     "properties": {
+      "introFa": {
+       "type": "string"
+      },
+      "examples": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/text2"
+       }
+      },
+      "questionsFa": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "additionalProperties": true
+    },
+    "explanations": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "integer"
+       },
+       "title": {
+        "type": "string"
+       },
+       "blocks": {
+        "type": "array",
+        "items": {
+         "$ref": "#/$defs/exblock"
+        }
+       }
+      },
+      "additionalProperties": true,
+      "required": [
+       "id",
+       "blocks"
+      ]
+     }
+    },
+    "patterns": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/pattern"
+     }
+    },
+    "vocabulary": {
+     "type": "object",
+     "properties": {
+      "newIds": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/vocabId"
+       }
+      },
+      "count": {
+       "type": "integer"
+      },
+      "cumulativeRule": {
+       "type": "string"
+      },
+      "chunks": {
+       "type": "array"
+      }
+     },
+     "additionalProperties": true,
+     "required": [
+      "newIds",
+      "count"
+     ]
+    },
+    "exercises": {
+     "type": "object",
+     "properties": {
+      "substitution": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "id": {
+          "type": "string"
+         },
+         "frame": {
+          "type": "string"
+         },
+         "items": {
+          "type": "array",
+          "items": {
+           "$ref": "#/$defs/item"
+          }
+         }
+        },
+        "additionalProperties": true,
+        "required": [
+         "id",
+         "items"
+        ]
+       }
+      },
+      "expansion": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "id": {
+          "type": "string"
+         },
+         "patternRef": {
+          "type": "string"
+         },
+         "base": {
+          "type": "string"
+         },
+         "steps": {
+          "type": "array",
+          "items": {
+           "$ref": "#/$defs/item"
+          }
+         },
+         "taskFa": {
+          "type": "string"
+         }
+        },
+        "additionalProperties": true,
+        "required": [
+         "id",
+         "steps"
+        ]
+       }
+      },
+      "transformation": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/itemGroup"
+       }
+      },
+      "controlled": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/itemGroup"
+       }
+      },
+      "production": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "properties": {
+         "id": {
+          "type": "string"
+         },
+         "patternRef": {
+          "type": "string"
+         },
+         "minSentences": {
+          "type": "integer",
+          "minimum": 0
+         },
+         "promptFa": {
+          "type": "string",
+          "minLength": 1
+         },
+         "cue": {
+          "type": "string"
+         },
+         "checkCriteriaFa": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         },
+         "modelAnswers": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         },
+         "validation": {
+          "type": "object",
+          "properties": {
+           "mode": {
+            "enum": [
+             "rubric",
+             "exact",
+             "pattern"
+            ]
+           },
+           "note": {
+            "type": "string"
+           }
+          },
+          "additionalProperties": true,
+          "required": [
+           "mode"
+          ]
+         }
+        },
+        "additionalProperties": true,
+        "required": [
+         "id",
+         "promptFa",
+         "checkCriteriaFa",
+         "validation"
+        ]
+       }
+      }
+     },
+     "additionalProperties": true,
+     "required": [
+      "substitution",
+      "expansion",
+      "transformation",
+      "controlled",
+      "production"
+     ]
+    },
+    "dialogues": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "sceneFa": {
+        "type": "string"
+       },
+       "lines": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "properties": {
+          "speaker": {
+           "type": "string"
+          },
+          "de": {
+           "type": "string",
+           "minLength": 1
+          },
+          "fa": {
+           "type": "string"
+          }
+         },
+         "additionalProperties": true,
+         "required": [
+          "speaker",
+          "de"
+         ]
+        }
+       },
+       "audioAssetId": {
+        "type": "string"
+       }
+      },
+      "additionalProperties": true,
+      "required": [
+       "id",
+       "lines"
+      ]
+     }
+    },
+    "reading": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "title": {
+       "type": "string"
+      },
+      "paragraphs": {
+       "type": "array",
+       "minItems": 1,
+       "items": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "questions": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/item"
+       }
+      },
+      "audioAssetId": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": true,
+     "required": [
+      "id",
+      "paragraphs",
+      "questions"
+     ]
+    },
+    "listening": {
+     "type": "object",
+     "properties": {
+      "id": {
+       "type": "string"
+      },
+      "title": {
+       "type": "string"
+      },
+      "script": {
+       "type": "array",
+       "minItems": 1,
+       "items": {
+        "type": "object",
+        "properties": {
+         "speaker": {
+          "type": "string"
+         },
+         "de": {
+          "type": "string",
+          "minLength": 1
+         }
+        },
+        "additionalProperties": true,
+        "required": [
+         "speaker",
+         "de"
+        ]
+       }
+      },
+      "tasks": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/item"
+       }
+      },
+      "audioAssetId": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": true,
+     "required": [
+      "id",
+      "script",
+      "tasks"
+     ]
+    },
+    "speaking": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "goalFa": {
+        "type": "string"
+       },
+       "promptFa": {
+        "type": "string",
+        "minLength": 1
+       },
+       "modelAnswer": {
+        "type": "string"
+       }
+      },
+      "additionalProperties": true,
+      "required": [
+       "id",
+       "promptFa"
+      ]
+     }
+    },
+    "writing": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "goalFa": {
+        "type": "string"
+       },
+       "promptFa": {
+        "type": "string",
+        "minLength": 1
+       },
+       "checkCriteriaFa": {
+        "type": "string"
+       },
+       "modelAnswer": {
+        "type": "string"
+       }
+      },
+      "additionalProperties": true,
+      "required": [
+       "id",
+       "promptFa"
+      ]
+     }
+    },
+    "mastery": {
+     "type": "object",
+     "properties": {
+      "passCriterionFa": {
+       "type": "string",
+       "minLength": 1
+      },
+      "minPercentOverall": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "sections": {
+       "type": "array",
+       "items": {
+        "$ref": "#/$defs/itemGroup"
+       }
+      }
+     },
+     "additionalProperties": true,
+     "required": [
+      "passCriterionFa",
+      "sections"
+     ]
+    },
+    "commonErrors": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "id": {
+        "type": "string"
+       },
+       "wrong": {
+        "type": "string",
+        "minLength": 1
+       },
+       "right": {
+        "type": "string",
+        "minLength": 1
+       },
+       "feedbackFa": {
+        "type": "string"
+       },
+       "topicIds": {
+        "type": "array",
+        "items": {
+         "$ref": "#/$defs/topicId"
+        }
+       }
+      },
+      "additionalProperties": true,
+      "required": [
+       "id",
+       "wrong",
+       "right"
+      ]
+     }
+    },
+    "coverage": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "topicId": {
+        "$ref": "#/$defs/topicId"
+       },
+       "explanationIds": {
+        "type": "array",
+        "items": {
+         "type": "integer"
+        }
+       }
+      },
+      "additionalProperties": true,
+      "required": [
+       "topicId",
+       "explanationIds"
+      ]
+     }
+    },
+    "review": {
+     "type": "object",
+     "properties": {
+      "scheduleRef": {
+       "type": "string"
+      },
+      "patternIds": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "vocabIds": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "additionalProperties": true,
+     "required": [
+      "scheduleRef"
+     ]
+    },
+    "assetIds": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   },
+   "additionalProperties": true,
+   "required": [
+    "id",
+    "termId",
+    "number",
+    "globalIndex",
+    "status",
+    "title",
+    "cefr",
+    "prerequisites",
+    "grammar",
+    "patterns",
+    "vocabulary",
+    "exercises",
+    "reading",
+    "listening",
+    "speaking",
+    "writing",
+    "mastery",
+    "commonErrors",
+    "coverage",
+    "review"
+   ]
+  },
+  "lessonPlanned": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "$ref": "#/$defs/lessonId"
+    },
+    "termId": {
+     "$ref": "#/$defs/termId"
+    },
+    "number": {
+     "type": "integer"
+    },
+    "globalIndex": {
+     "type": "integer"
+    },
+    "status": {
+     "const": "planned"
+    },
+    "title": {
+     "$ref": "#/$defs/text2"
+    },
+    "theme": {
+     "type": "string"
+    },
+    "cefr": {
+     "$ref": "#/$defs/cefr"
+    },
+    "grammar": {
+     "type": "object",
+     "properties": {
+      "introduces": {
+       "type": "array"
+      },
+      "deepens": {
+       "type": "array"
+      }
+     },
+     "additionalProperties": true,
+     "required": [
+      "introduces",
+      "deepens"
+     ]
+    },
+    "prerequisites": {
+     "type": "object"
+    },
+    "vocabulary": {
+     "type": "object",
+     "properties": {
+      "planCount": {
+       "type": "integer"
+      }
+     },
+     "additionalProperties": true,
+     "required": [
+      "planCount"
+     ]
+    }
+   },
+   "additionalProperties": true,
+   "required": [
+    "id",
+    "termId",
+    "number",
+    "globalIndex",
+    "status",
+    "title",
+    "cefr",
+    "grammar"
+   ]
+  }
+ }
+}

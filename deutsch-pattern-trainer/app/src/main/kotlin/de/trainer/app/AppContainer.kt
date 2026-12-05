@@ -1,0 +1,78 @@
+package de.trainer.app
+
+import android.app.Application
+import android.content.Context
+import de.trainer.app.ai.LanguageToolChecker
+import de.trainer.app.data.AppDatabase
+import de.trainer.app.data.ProgressRepository
+import de.trainer.app.data.SettingsRepository
+import de.trainer.app.speech.PiperEngine
+import de.trainer.app.speech.SpeechController
+import de.trainer.app.speech.SpeechInput
+import de.trainer.app.speech.VoiceInstaller
+import de.trainer.core.ai.AiServices
+import de.trainer.core.check.AnswerChecker
+import de.trainer.core.content.CourseIndex
+import de.trainer.core.content.CourseLoader
+import de.trainer.core.practice.LessonPlanner
+import de.trainer.core.practice.LessonStep
+import de.trainer.core.practice.PracticeItem
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Deferred
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.async
+import kotlinx.coroutines.flow.collectLatest
+import kotlinx.coroutines.launch
+
+/** Content loaded once: course index, planner, checker, item registry. */
+class Course(val index: CourseIndex) {
+    val planner = LessonPlanner(index)
+    val checker = AnswerChecker(index.course.matching)
+    /** every practice item of every written lesson by id — used by reviews and the error book */
+    val items: Map<String, PracticeItem> by lazy {
+        buildMap {
+            for (l in index.course.lessons.filter { it.isWritten }) for (s in planner.plan(l)) {
+                val list = when (s) {
+                    is LessonStep.Drill -> s.items
+                    is LessonStep.ReadingListening -> s.items
+                    is LessonStep.MasteryTest -> s.items
+                    else -> emptyList()
+                }
+                list.forEach { putIfAbsent(it.id, it) }
+            }
+        }
+    }
+}
+
+class AppContainer(context: Context) {
+    val scope = CoroutineScope(SupervisorJob() + Dispatchers.Default)
+    private val db = AppDatabase.build(context)
+    val progress = ProgressRepository(db.progress())
+    val settings = SettingsRepository(context)
+    val installer = VoiceInstaller(context, scope)
+    val speech = SpeechController(context, scope, installer, PiperEngine(installer, context.cacheDir))
+    val speechInput = SpeechInput(context)
+    /** Language model: chosen in Settings (none by default; Claude with the learner's own key). */
+    private val llmRouter = de.trainer.app.ai.LlmRouter()
+    val ai = AiServices(grammar = LanguageToolChecker(), llm = llmRouter)
+
+    val course: Deferred<Course> = scope.async(Dispatchers.IO) {
+        val idx = context.assets.open("content/german_course.content.json").use { CourseIndex(CourseLoader.parse(it)) }
+        Course(idx).also { c -> scope.launch { c.items.size } } // warm the registry in the background
+    }
+
+    init {
+        scope.launch { settings.settings.collectLatest { speech.updateSettings(it); llmRouter.update(it) } }
+    }
+}
+
+class TrainerApp : Application() {
+    lateinit var container: AppContainer
+    override fun onCreate() {
+        super.onCreate()
+        container = AppContainer(this)
+    }
+}
+
+val Context.container: AppContainer get() = (applicationContext as TrainerApp).container

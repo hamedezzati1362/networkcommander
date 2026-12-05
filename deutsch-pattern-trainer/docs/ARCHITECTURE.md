@@ -1,0 +1,37 @@
+# Architecture
+
+```
+assets/content/german_course.content.json ──► CourseLoader ──► CourseIndex
+                                                               │
+             ┌───────────────── core (pure JVM, unit-tested) ──┼─────────────────────────┐
+             │ LessonPlanner → LessonStep[]   PracticeBuilder → PracticeItem (mode, hint)│
+             │ AnswerChecker → CheckResult(Outcome, Issue[ErrorKind])                     │
+             │ Fsrs (FSRS-4.5)   ProductionEvaluator   AiServices{GrammarChecker, Llm}    │
+             │ RolePrompts (partner / examiner / tutor — restricted to learned material)  │
+             └──────────────────────────────────────────────────────────────────────────────┘
+             ┌───────────────── app (Android) ─────────────────────────────────────────────┐
+             │ UI (Compose, RTL): Home · Term · Lesson(steps) · Review · ErrorBook ·        │
+             │                    Voices · Settings · Exam · PartnerChat                    │
+             │ data: Room {attempt, error_entry, srs_card, lesson_progress} + DataStore     │
+             │ speech: SpeechController → PiperEngine (sherpa-onnx, offline) | Android TTS  │
+             │         SpeechInput (SpeechRecognizer de-DE)  VoiceInstaller (HF downloads)  │
+             │ ai: LanguageToolChecker (free)  LlmRouter → ClaudeProvider (opt-in, own key) │
+             └──────────────────────────────────────────────────────────────────────────────┘
+```
+
+## Learning loop
+1. **Lesson steps** come from the content in a fixed pedagogical order; drills before the optional explanation (“pattern first, rule later”).
+2. **Every answer** → `ProgressRepository.record`: attempt row; on error an `error_entry` (resolved after 3 correct in a row) and an ERROR card in FSRS.
+3. **Mastery test** (test mode, weighted) passes → the lesson's new words and patterns become VOCAB/PATTERN cards due tomorrow; the next lesson unlocks.
+4. **Review** replays due cards: items as the original exercise, words as fa→de recall (typed or spoken), patterns as “say this sentence”.
+
+## Why substitution drills are rewritten at runtime
+The content often stores the cue already inflected (`[dem Lehrer]`), so the drill required no decision. `PracticeBuilder.baseFormCue` turns it back into a base form using the course vocabulary (`(der Lehrer)`, `(arbeiten)`, `(warm)`, `d- + Stuhl`), forcing article, case and conjugation choices. Items with no decision left become oral drills. Current content: 696 of 1209 substitution items require a decision.
+
+## AI slot (for higher terms)
+* `LlmProvider` is vendor-neutral; prompts live in `RolePrompts` with the course, not with the vendor.
+* `ClaudeProvider` uses the official Anthropic Java SDK, model `claude-opus-5-5`, server-side refusal fallback. It is active only when Settings → AI = Claude and a key is saved (DataStore, app-private).
+* Planned uses: free conversation partner (done: `PartnerChat`, in the dialogue step), examiner for writing/speaking rubrics (`RolePrompts.examiner` returns JSON → can replace self-assessment in `ExamScreen`), tutor “why?” questions, generation of fresh sentences for patterns whose drills are exhausted.
+
+## Content pipeline
+`content/fix_10x.py` scripts are idempotent transformations with a changelog entry in `content.changelog`. `CourseContentTest` guards integrity: every item accepts its own answer, cue coverage, anchors.

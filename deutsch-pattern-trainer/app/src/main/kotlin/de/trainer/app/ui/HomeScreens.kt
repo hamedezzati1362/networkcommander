@@ -1,0 +1,104 @@
+package de.trainer.app.ui
+
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material3.Button
+import androidx.compose.material3.LinearProgressIndicator
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.dp
+import de.trainer.app.Course
+import de.trainer.app.Screen
+import de.trainer.app.container
+import de.trainer.app.data.UserSettings
+
+@Composable
+fun HomeScreen(course: Course, go: (Screen) -> Unit) {
+    val c = LocalContext.current.container
+    val progressList by c.progress.allProgress.collectAsState(initial = emptyList())
+    val progress = remember(progressList) { progressList.associateBy { it.lessonId } }
+    val settings by c.settings.settings.collectAsState(initial = UserSettings())
+    val due by remember { c.progress.dueCount() }.collectAsState(initial = 0)
+    val errors by c.progress.openErrorCount.collectAsState(initial = 0)
+    val idx = course.index
+    val next = idx.course.lessons.filter { it.isWritten }.sortedBy { it.globalIndex }.firstOrNull { progress[it.id]?.passed != true }
+
+    LazyColumn(Modifier.fillMaxWidth().padding(12.dp)) {
+        item {
+            SectionCard("امروز") {
+                next?.let { n ->
+                    Button(onClick = { go(Screen.Lesson(n.id)) }, Modifier.fillMaxWidth()) { Text("ادامه: ${n.termId} · درس ${n.number} — ${n.title.fa}") }
+                }
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    OutlinedButton(onClick = { go(Screen.Review) }) { Text("مرور ($due)") }
+                    OutlinedButton(onClick = { go(Screen.Errors) }) { Text("دفتر خطا ($errors)") }
+                }
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    OutlinedButton(onClick = { go(Screen.Voices) }) { Text("🔊 صداها") }
+                    OutlinedButton(onClick = { go(Screen.Settings) }) { Text("⚙ تنظیمات") }
+                }
+                if (settings.voiceDefault == "system" && !c.installer.isInstalled("thorsten-medium") && !c.installer.isInstalled("kerstin-low"))
+                    Text("پیشنهاد: از «صداها» یک صدای مرد و یک صدای زن نصب کنید تا همه‌چیز آفلاین و طبیعی خوانده شود.", color = Warn,
+                        style = MaterialTheme.typography.bodySmall)
+            }
+        }
+        items(idx.terms) { t ->
+            val lessons = idx.lessonsOf(t.id)
+            val passed = lessons.count { progress[it.id]?.passed == true }
+            SectionCard {
+                Column(Modifier.fillMaxWidth().clickable(enabled = t.isWritten) { go(Screen.Term(t.id)) }) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text("${t.id}  (${t.cefr})", style = MaterialTheme.typography.titleMedium, color = if (t.isWritten) Brand else MaterialTheme.colorScheme.outline)
+                        Text(if (t.isWritten) "   $passed / ${lessons.size} درس" else "   محتوا هنوز نوشته نشده", style = MaterialTheme.typography.bodySmall)
+                    }
+                    if (t.isWritten) LinearProgressIndicator(progress = { passed.toFloat() / lessons.size.coerceAtLeast(1) }, Modifier.fillMaxWidth().padding(top = 6.dp))
+                }
+            }
+        }
+    }
+}
+
+@Composable
+fun TermScreen(course: Course, termId: String, go: (Screen) -> Unit) {
+    val c = LocalContext.current.container
+    val progressList by c.progress.allProgress.collectAsState(initial = emptyList())
+    val progress = remember(progressList) { progressList.associateBy { it.lessonId } }
+    val settings by c.settings.settings.collectAsState(initial = UserSettings())
+    val lessons = course.index.lessonsOf(termId)
+    LazyColumn(Modifier.fillMaxWidth().padding(12.dp)) {
+        items(lessons) { l ->
+            val open = c.progress.isUnlocked(course.index, l, progress, settings.unlockAll)
+            val p = progress[l.id]
+            SectionCard {
+                Row(Modifier.fillMaxWidth().clickable(enabled = open) { go(Screen.Lesson(l.id)) }, verticalAlignment = Alignment.CenterVertically) {
+                    Text(when { p?.passed == true -> "✅"; open -> "▶"; else -> "🔒" } + "  ")
+                    Column {
+                        Text("درس ${l.number}: ${l.title.fa}", style = MaterialTheme.typography.titleSmall)
+                        Text(l.title.de, style = MaterialTheme.typography.bodySmall)
+                        if (p != null && p.masteryBest > 0) Text("بهترین نمرهٔ آزمون: ${p.masteryBest}٪", style = MaterialTheme.typography.labelSmall)
+                    }
+                }
+            }
+        }
+        if (course.index.examOf(termId) != null) item {
+            val allPassed = lessons.all { progress[it.id]?.passed == true } || settings.unlockAll
+            Button(onClick = { go(Screen.Exam(termId)) }, enabled = allPassed, modifier = Modifier.fillMaxWidth()) {
+                Text(if (allPassed) "آزمون پایان ترم" else "آزمون پایان ترم (بعد از قبولی در همهٔ درس‌ها)")
+            }
+        }
+    }
+}

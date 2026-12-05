@@ -1,0 +1,128 @@
+package de.trainer.app
+
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.BackHandler
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
+import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
+import androidx.compose.material3.lightColorScheme
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateListOf
+import androidx.compose.runtime.produceState
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.unit.LayoutDirection
+import de.trainer.app.ui.Brand
+import de.trainer.app.ui.ErrorBookScreen
+import de.trainer.app.ui.ExamScreen
+import de.trainer.app.ui.HomeScreen
+import de.trainer.app.ui.LessonScreen
+import de.trainer.app.ui.ReviewScreen
+import de.trainer.app.ui.SettingsScreen
+import de.trainer.app.ui.TermScreen
+import de.trainer.app.ui.VoicesScreen
+
+/** Screens of the app. A plain back stack: no navigation library needed for 8 screens. */
+sealed interface Screen {
+    data object Home : Screen
+    data class Term(val termId: String) : Screen
+    data class Lesson(val lessonId: String) : Screen
+    data object Review : Screen
+    data object Errors : Screen
+    data object Voices : Screen
+    data object Settings : Screen
+    data class Exam(val termId: String) : Screen
+}
+
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        setContent { TrainerTheme { AppRoot() } }
+    }
+}
+
+@Composable
+fun TrainerTheme(content: @Composable () -> Unit) {
+    MaterialTheme(
+        colorScheme = lightColorScheme(primary = Brand, secondary = Color(0xFF00897B), background = Color(0xFFF6F7FB), surface = Color.White),
+    ) {
+        // Persian UI: right to left. German text switches to LTR inside GermanText.
+        CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl) { content() }
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun AppRoot() {
+    val app = androidx.compose.ui.platform.LocalContext.current.container
+    val course by produceState<Course?>(null) { value = app.course.await() }
+    val stack = remember { mutableStateListOf<Screen>(Screen.Home) }
+    val screen = stack.last()
+    fun go(s: Screen) { app.speech.stop(); stack.add(s) }
+    fun back() { app.speech.stop(); if (stack.size > 1) stack.removeAt(stack.lastIndex) }
+    BackHandler(enabled = stack.size > 1) { back() }
+
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = { Text(titleOf(screen, course)) },
+                navigationIcon = {
+                    if (stack.size > 1) IconButton(onClick = { back() }) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "بازگشت") }
+                },
+                colors = TopAppBarDefaults.topAppBarColors(containerColor = Brand, titleContentColor = Color.White, navigationIconContentColor = Color.White),
+            )
+        },
+    ) { pad ->
+        Box(Modifier.fillMaxSize().padding(pad)) {
+            val c = course
+            if (c == null) {
+                Column(Modifier.fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally) {
+                    CircularProgressIndicator(); Text("بارگذاری محتوای دوره…")
+                }
+                return@Box
+            }
+            when (screen) {
+                Screen.Home -> HomeScreen(c, ::go)
+                is Screen.Term -> TermScreen(c, screen.termId, ::go)
+                is Screen.Lesson -> LessonScreen(c, screen.lessonId) { next -> stack[stack.lastIndex] = Screen.Lesson(next) }
+                Screen.Review -> ReviewScreen(c)
+                Screen.Errors -> ErrorBookScreen(c)
+                Screen.Voices -> VoicesScreen()
+                Screen.Settings -> SettingsScreen(c)
+                is Screen.Exam -> ExamScreen(c, screen.termId)
+            }
+        }
+    }
+}
+
+private fun titleOf(s: Screen, c: Course?): String = when (s) {
+    Screen.Home -> "آلمانی با الگو"
+    is Screen.Term -> "ترم ${s.termId}"
+    is Screen.Lesson -> c?.index?.lessonsById?.get(s.lessonId)?.let { "${it.termId} · درس ${it.number}" } ?: "درس"
+    Screen.Review -> "مرور امروز"
+    Screen.Errors -> "دفتر خطا"
+    Screen.Voices -> "صداهای آلمانی"
+    Screen.Settings -> "تنظیمات"
+    is Screen.Exam -> "آزمون پایان ترم ${s.termId}"
+}

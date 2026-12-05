@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.Trainer" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#1F4E9C</item>
+    </style>
+</resources>
