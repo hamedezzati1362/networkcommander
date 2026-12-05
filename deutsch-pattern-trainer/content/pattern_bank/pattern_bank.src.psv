@@ -1,0 +1,423 @@
+# Pattern bank source: one line = one sentence pattern.
+# id | topic | lesson ("=" means the lesson where the topic is introduced) | formula | example(s) | Persian name
+# New topics (X..) cover structures missing from the course's grammar map; they are defined in topics_new.psv.
+
+## NA: nouns and articles
+NA01-01|NA01|=|Das ist die + Nomen auf -ung/-heit/-keit/-ion/-schaft|Das ist die Wohnung. Das ist die Information.|اسم مؤنث از روی پسوند
+NA01-02|NA01|=|Das ist der + Nomen auf -er/-ling/-ismus|Das ist der Lehrer. Das ist der Computer.|اسم مذکر از روی پسوند
+NA01-03|NA01|=|Das ist das + Nomen auf -chen/-lein/-ment/-um|Das ist das Mädchen. Das ist das Museum.|اسم خنثی از روی پسوند
+NA02-01|NA02|=|Der/Die/Das + Nomen + ist + Adjektiv.|Der Tisch ist groß. Die Lampe ist neu.|حرف تعریف معین + توصیف
+NA03-01|NA03|=|Das ist ein/eine + Nomen.|Das ist ein Stuhl. Das ist eine Uhr.|معرفی با حرف تعریف نامعین
+NA03-02|NA03|A1.1-L13|Ich habe einen/eine/ein + Nomen.|Ich habe einen Bruder und eine Schwester.|داشتن با حرف تعریف نامعین
+NA04-01|NA04|=|Subjekt + ist + Beruf/Nationalität (ohne Artikel).|Ich bin Ingenieur. Sie ist Ärztin.|شغل بدون حرف تعریف
+NA04-02|NA04|=|Subjekt + Verb + Stoffnomen (ohne Artikel).|Ich trinke Wasser. Wir brauchen Milch.|اسم غیرشمارشی بدون حرف تعریف
+NA05-01|NA05|=|ein + Nomen – zwei + Pluralform|ein Buch – zwei Bücher, eine Lampe – zwei Lampen|ساخت جمع
+NA05-02|NA05|=|Die + Plural + sind + Adjektiv.|Die Kinder sind laut. Die Äpfel sind rot.|جمع با die
+NA06-01|NA06|=|mit/von/zu + den + Plural + -n (Dativ Plural)|Ich spiele mit den Kindern. Er erzählt von den Büchern.|n در داتیو جمع
+NA07-01|NA07|=|der/die/das + Nomen + des/der + Nomen(-s)|Das ist das Auto des Lehrers. Das ist die Tasche der Frau.|مالکیت با Genitiv
+NA07-02|NA07|=|Name + -s + Nomen|Annas Bruder wohnt in Köln. Peters Auto ist neu.|مالکیت اسم خاص
+NA08-01|NA08|=|den/dem/des + Nomen (N-Deklination) + -(e)n|Ich frage den Studenten. Ich helfe dem Kollegen.|اسم‌های N-Deklination
+NA09-01|NA09|=|Das + Infinitiv (als Nomen) + ist/macht + …|Das Lesen ist wichtig. Das Schwimmen macht Spaß.|مصدر به‌عنوان اسم
+NA09-02|NA09|B2.1-L04|die + Verbstamm-ung + des/der + Nomen|die Erhöhung der Preise, die Entwicklung des Produkts|اسمی‌سازی با -ung
+NA10-01|NA10|=|Nomen + Nomen = Kompositum (Artikel vom letzten Teil)|die Haustür, der Kinderwagen, das Arbeitszimmer|اسم مرکب
+NA11-01|NA11|=|der/die + Adjektiv-e / ein + Adjektiv-er (als Person)|der Deutsche, ein Deutscher, die Kranken|صفت به‌عنوان اسم شخص
+NA11-02|NA11|=|etwas/nichts/viel + Adjektiv-es|Ich habe etwas Neues gelernt. Nichts Besonderes.|etwas Neues
+NA12-01|NA12|=|Ich komme aus + Land / aus der/dem + Land|Ich komme aus Deutschland. Sie kommt aus der Schweiz.|کشور با و بی حرف تعریف
+NA12-02|NA12|=|Ich spreche + Sprache (ohne Artikel).|Ich spreche Persisch und ein bisschen Deutsch.|نام زبان‌ها
+NA13-01|NA13|=|Dieser/Diese/Dieses + Nomen + ist + Adjektiv.|Dieser Pullover ist schön. Diese Jacke ist teuer.|حرف اشاره dies-
+NA13-02|NA13|=|Der/Die/Das hier (Demonstrativpronomen).|Welcher Pullover? – Der hier. Den nehme ich.|ضمیر اشاره der/die/das
+NA14-01|NA14|=|Das ist mein/meine + Nomen.|Das ist mein Vater. Das ist meine Mutter.|صفت ملکی
+NA14-02|NA14|A1.2-L07|mit meinem/meiner/meinen + Nomen (Possessiv + Dativ)|Ich wohne mit meiner Schwester zusammen.|صفت ملکی در داتیو
+NA14-03|NA14|A1.2-L05|Wem gehört …? – Das ist meiner/meine/meins.|Ist das dein Stift? – Ja, das ist meiner.|ضمیر ملکی (meiner)
+NA15-01|NA15|=|Das ist kein/keine + Nomen.|Das ist kein Tisch. Das ist keine Lampe.|نفی با kein
+NA15-02|NA15|=|Ich habe keinen/keine/kein + Nomen.|Ich habe keine Zeit. Ich habe keinen Hunger.|kein در Akkusativ
+NA16-01|NA16|=|Welcher/Welche/Welches + Nomen + …?|Welcher Bus fährt zum Bahnhof?|سؤال با welch-
+NA16-02|NA16|=|Was für ein/eine + Nomen + …?|Was für ein Auto hast du?|سؤال با was für ein
+NA16-03|NA16|=|Jeder/Jede/Jedes + Nomen + Verb …|Jeder Schüler hat ein Buch.|jed- (هر)
+NA17-01|NA17|=|Menge/Maß + Nomen (ohne Präposition)|ein Kilo Tomaten, eine Flasche Wasser, zwei Stück Kuchen|مقدار و پیمانه
+
+## KS: case system
+KS01-01|KS01|=|Subjekt (Nominativ) + ist + Nomen (Nominativ).|Der Mann ist Lehrer. Das ist mein Freund.|نهاد و مسند
+KS01-02|KS01|=|Wer ist das? – Das ist + Name/Nomen.|Wer ist das? – Das ist Herr Klein.|wer؟
+KS02-01|KS02|=|Subjekt + Verb + den/einen/keinen + Nomen (mask. Akkusativ)|Ich sehe den Mann. Ich kaufe einen Tisch.|مفعول مستقیم مذکر
+KS02-02|KS02|=|Wen/Was + Verb + Subjekt?|Wen besuchst du? Was kaufst du?|wen/was؟
+KS03-01|KS03|=|Subjekt + Verb + dem/der/den + Nomen (Dativ)|Ich danke dem Lehrer. Ich antworte der Frau.|مفعول داتیو
+KS03-02|KS03|=|Wem + Verb + Subjekt?|Wem hilfst du? – Meiner Mutter.|wem؟
+KS04-01|KS04|=|der/die/das + Nomen + des/der + Nomen (Genitiv-Attribut)|die Farbe des Autos, am Ende der Woche|Genitiv پس از اسم
+KS04-02|KS04|=|Wessen + Nomen + ist das?|Wessen Tasche ist das? – Die Tasche meiner Schwester.|wessen؟
+KS04-03|KS04|=|von + Dativ statt Genitiv (gesprochen)|das Auto von meinem Vater, die Wohnung von Anna|von به جای Genitiv
+KS05-01|KS05|=|Subjekt + brauchen/kaufen/suchen/nehmen + Akkusativ|Ich brauche einen Stift. Er sucht seine Brille.|فعل‌های Akkusativ
+KS06-01|KS06|=|Subjekt + helfen/danken/antworten/gratulieren + Dativ|Ich helfe dir. Wir gratulieren unserem Opa.|فعل‌های Dativ
+KS06-02|KS06|=|Dativ + gefällt/gehört/passt/schmeckt + Subjekt|Der Rock gefällt mir. Das Buch gehört meinem Bruder.|gefallen و هم‌خانواده
+KS06-03|KS06|=|Dativ + ist + kalt/warm/schlecht/langweilig|Mir ist kalt. Ist dir langweilig?|Mir ist kalt
+KS07-01|KS07|=|Subjekt + geben/schenken/zeigen + Dativ (Person) + Akkusativ (Sache)|Ich schenke meiner Mutter einen Schal.|دو مفعولی: داتیو + اکوزاتیو
+KS07-02|KS07|=|Subjekt + erklären/empfehlen/bringen + Dativ + Akkusativ|Kannst du mir den Weg erklären?|دو مفعولی با erklären
+KS08-01|KS08|=|Wo? → in/an/auf/unter/über + Dativ|Das Buch liegt auf dem Tisch.|حرف اضافهٔ دوحالته: کجا؟
+KS08-02|KS08|=|Wohin? → in/an/auf/unter/über + Akkusativ|Ich lege das Buch auf den Tisch.|حرف اضافهٔ دوحالته: به کجا؟
+KS09-01|KS09|=|Mit wem / Für wen / Bei wem + Verb + Subjekt?|Mit wem gehst du? – Mit meinem Freund. Für wen ist das?|سؤال با حرف اضافه
+KS10-01|KS10|=|Wegen/Trotz + Genitiv + Verb + Subjekt …|Wegen des Regens bleiben wir zu Hause. Trotz der Kälte gehen wir spazieren.|wegen/trotz + Genitiv
+KS10-02|KS10|=|Während/Statt + Genitiv + …|Während des Urlaubs habe ich viel gelesen.|während/statt + Genitiv
+KS11-01|KS11|=|Verb bestimmt den Kasus: Akkusativ (fragen, anrufen) / Dativ (antworten, helfen)|Ich rufe dich an. – Ich antworte dir.|حالت را فعل تعیین می‌کند
+KS12-01|KS12|=|Subjekt + warten auf / denken an / sich freuen über + Akkusativ|Ich warte auf den Bus. Ich denke an dich.|مفعول حرف‌اضافه‌ای + Akk
+KS12-02|KS12|=|Subjekt + sprechen mit / träumen von / fragen nach + Dativ|Ich spreche mit dem Chef. Er träumt von einem Haus.|مفعول حرف‌اضافه‌ای + Dat
+KS13-01|KS13|=|Verb + mich/dich/ihn/sie/es/uns/euch/Sie (Akkusativ)|Ich liebe dich. Kennst du ihn?|ضمیر مفعولی Akk
+KS13-02|KS13|=|Verb + mir/dir/ihm/ihr/uns/euch/ihnen/Ihnen (Dativ)|Kannst du mir helfen? Das gefällt ihr.|ضمیر مفعولی Dat
+KS14-01|KS14|=|Subjekt + Verb + mich/dich/sich (Akkusativ-Reflexiv)|Ich wasche mich. Er freut sich.|ضمیر انعکاسی Akk
+KS14-02|KS14|=|Subjekt + Verb + mir/dir/sich (Dativ) + Akkusativ|Ich wasche mir die Hände. Putz dir die Zähne!|ضمیر انعکاسی Dat
+KS15-01|KS15|=|jeden/nächsten/letzten + Zeit-Nomen (Akkusativ ohne Präposition)|Jeden Tag lerne ich Deutsch. Nächste Woche fahre ich weg.|قید زمان با Akkusativ
+
+## VB: verbs and conjugation
+VB01-01|VB01|=|ich -e / du -st / er -t / wir -en / ihr -t / sie -en|Ich wohne in Teheran. Wohnst du in Berlin?|صرف حال
+VB01-02|VB01|=|Stamm auf -t/-d: du -est / er -et|Du arbeitest viel. Er findet den Schlüssel.|صرف فعل‌های مختوم به t/d
+VB02-01|VB02|=|du/er: e → i/ie (geben, sprechen, lesen, sehen)|Er spricht Deutsch. Liest du gern?|تغییر مصوت e→i
+VB02-02|VB02|=|du/er: a → ä (fahren, schlafen, tragen)|Er fährt nach Hamburg. Schläfst du schon?|تغییر مصوت a→ä
+VB03-01|VB03|=|starkes Verb: Partizip ge-…-en mit Vokalwechsel|Ich habe getrunken. Er ist geschwommen.|فعل قوی در Perfekt
+VB03-02|VB03|=|starkes Verb: Präteritum mit Vokalwechsel, ohne -te|Er ging nach Hause. Sie sah den Film.|فعل قوی در Präteritum
+VB04-01|VB04|=|gemischtes Verb: Vokalwechsel + -te/-t (denken, bringen, kennen, wissen)|Ich dachte an dich. Er hat das Buch gebracht.|فعل مختلط
+VB05-01|VB05|=|Subjekt + kann/muss/will/möchte + … + Infinitiv (Ende)|Ich kann gut schwimmen. Ich muss heute arbeiten.|فعل وجهی + مصدر
+VB05-02|VB05|=|Kannst/Willst/Musst + du + … + Infinitiv?|Kannst du mir helfen? Willst du mitkommen?|سؤال با فعل وجهی
+VB05-03|VB05|=|Ich möchte + Akkusativ (ohne Infinitiv).|Ich möchte einen Kaffee.|möchte + اسم
+VB06-01|VB06|=|Hier darf man (nicht) + Infinitiv.|Hier darf man nicht rauchen.|dürfen (اجازه)
+VB06-02|VB06|=|Subjekt + soll + … + Infinitiv (Auftrag eines anderen)|Der Arzt sagt, ich soll mehr schlafen.|sollen (دستور دیگری)
+VB06-03|VB06|=|Ich mag + Akkusativ / Ich mag kein + Nomen.|Ich mag Schokolade. Ich mag keinen Fisch.|mögen
+VB07-01|VB07|=|Subjekt + sein + Nomen/Adjektiv/Ort|Ich bin müde. Wir sind in Berlin.|sein
+VB07-02|VB07|=|Subjekt + haben + Akkusativ|Ich habe ein Auto. Hast du Zeit?|haben
+VB07-03|VB07|=|Subjekt + werden + Nomen/Adjektiv (Veränderung)|Ich werde Arzt. Es wird kalt.|werden (شدن)
+VB08-01|VB08|=|Subjekt + Verb (Pos. 2) + … + Präfix (Ende)|Ich stehe um sieben Uhr auf. Der Zug kommt um acht an.|فعل جداشدنی
+VB08-02|VB08|=|Modalverb + … + Präfix+Infinitiv (zusammen am Ende)|Ich muss morgen früh aufstehen.|جداشدنی با فعل وجهی
+VB08-03|VB08|A1.2-L12|hat/ist + … + Präfix-ge-Stamm (Perfekt trennbar)|Ich habe dich angerufen. Er ist eingeschlafen.|جداشدنی در Perfekt
+VB09-01|VB09|=|be-/ver-/er-/ent-/ge-/zer-/emp- + Verb: untrennbar, Partizip ohne ge-|Ich verstehe dich. Ich habe die Rechnung bezahlt.|فعل جدانشدنی
+VB10-01|VB10|=|Subjekt + Verb + sich (sich freuen, sich setzen, sich beeilen)|Ich beeile mich. Setz dich!|فعل انعکاسی
+VB10-02|VB10|=|Subjekt + sich + interessieren für / sich ärgern über + …|Ich interessiere mich für Musik.|انعکاسی + حرف اضافه
+VB11-01|VB11|=|Plural-Subjekt + Verb + sich/uns (einander)|Wir treffen uns morgen. Sie kennen sich seit Jahren.|فعل دوطرفه
+VB12-01|VB12|=|Subjekt + Verb + feste Präposition + Nomen|Ich bitte dich um Hilfe. Er nimmt an dem Kurs teil.|فعل با حرف اضافهٔ ثابت
+VB13-01|VB13|=|Subjekt + Verb + Akkusativ + Präpositionalobjekt|Ich erinnere dich an den Termin.|Akk + مفعول حرف‌اضافه‌ای
+VB13-02|VB13|=|Subjekt + Verb + Dativ + Präpositionalobjekt|Ich danke dir für die Hilfe.|Dat + مفعول حرف‌اضافه‌ای
+VB14-01|VB14|=|Nomen + Funktionsverb (eine Entscheidung treffen, zur Verfügung stehen)|Wir müssen eine Entscheidung treffen. Der Raum steht Ihnen zur Verfügung.|فعل نقش‌مند
+VB14-02|VB14|B2.2-L02|in Kraft treten / zum Abschluss bringen / Kritik üben an|Das Gesetz tritt im Mai in Kraft.|فعل نقش‌مند رسمی
+VB15-01|VB15|=|ge- + Stamm + -t (schwaches Partizip)|Ich habe gekauft, gemacht, gearbeitet.|Partizip ضعیف
+VB15-02|VB15|=|ge- + Stamm + -en (starkes Partizip)|Ich habe gegessen, geschrieben. Ich bin gefahren.|Partizip قوی
+VB15-03|VB15|=|Verben auf -ieren: Partizip ohne ge-|Ich habe studiert. Er hat telefoniert.|-ieren بدون ge
+VB16-01|VB16|=|stellen/legen/hängen + Akkusativ (Wohin?) – stehen/liegen/hängen + Dativ (Wo?)|Ich stelle die Flasche in den Kühlschrank. Die Flasche steht im Kühlschrank.|فعل‌های وضعیت
+VB16-02|VB16|=|sich setzen (Akkusativ) – sitzen (Dativ)|Ich setze mich auf das Sofa. Ich sitze auf dem Sofa.|setzen/sitzen
+VB17-01|VB17|=|Subjekt + lässt + Akkusativ + Infinitiv (veranlassen)|Ich lasse mein Auto reparieren.|lassen (دادن به دیگری)
+VB17-02|VB17|=|Subjekt + braucht nicht/kein + … + zu + Infinitiv|Du brauchst nicht zu kommen.|brauchen nicht zu
+VB17-03|VB17|=|Subjekt + scheint + … + zu + Infinitiv|Er scheint krank zu sein.|scheinen zu
+VB18-01|VB18|=|gehen/kommen + Infinitiv|Ich gehe einkaufen. Kommst du mit essen?|gehen + مصدر
+VB18-02|VB18|=|sehen/hören + Akkusativ + Infinitiv|Ich höre ihn singen. Ich sehe die Kinder spielen.|sehen/hören + مصدر
+VB18-03|VB18|=|bleiben + Infinitiv (sitzen/stehen/liegen)|Bleib bitte sitzen!|bleiben + مصدر
+VB19-01|VB19|=|Subjekt + bedürfen/gedenken + Genitiv (gehoben)|Das bedarf einer Erklärung. Wir gedenken der Opfer.|فعل با Genitiv
+
+## ZF: tenses
+ZF01-01|ZF01|=|Subjekt + Verb (Präsens) + Zeit/Ort|Ich lerne jeden Tag Deutsch.|زمان حال
+ZF02-01|ZF02|=|Morgen/Nächste Woche + Verb (Präsens) = Zukunft|Morgen fahre ich nach Köln.|حال برای آینده
+ZF02-02|ZF02|=|seit + Zeit + Präsens (dauert bis jetzt)|Ich wohne seit drei Jahren in Berlin.|seit + حال
+ZF03-01|ZF03|=|Subjekt + hat + … + Partizip II|Ich habe gestern Pizza gegessen.|Perfekt با haben
+ZF03-02|ZF03|=|Subjekt + ist + … + Partizip II (Bewegung/Veränderung)|Ich bin nach Hause gegangen. Er ist eingeschlafen.|Perfekt با sein
+ZF03-03|ZF03|=|W-Wort + hat/ist + Subjekt + … + Partizip II?|Was hast du am Wochenende gemacht?|سؤال در Perfekt
+ZF04-01|ZF04|=|Subjekt + war/hatte + …|Ich war gestern krank. Wir hatten keine Zeit.|war/hatte
+ZF04-02|ZF04|=|Subjekt + konnte/musste/wollte + … + Infinitiv|Ich konnte nicht kommen.|فعل وجهی گذشته
+ZF04-03|ZF04|A2.1-L10|Subjekt + Präteritum (Erzählung)|Es war einmal ein König. Er lebte in einem Schloss.|Präteritum روایی
+ZF05-01|ZF05|=|Subjekt + hatte/war + … + Partizip II|Ich hatte schon gegessen, als er kam.|گذشتهٔ بعید
+ZF06-01|ZF06|=|Subjekt + wird + … + Infinitiv|Ich werde nächstes Jahr in Deutschland studieren.|آینده با werden
+ZF06-02|ZF06|=|Ich werde + … + Infinitiv (Versprechen)|Ich werde dich morgen anrufen.|قول با werden
+ZF07-01|ZF07|=|Subjekt + wird + … + Partizip II + haben/sein|Bis Freitag werde ich das Projekt abgeschlossen haben.|آیندهٔ کامل
+ZF07-02|ZF07|=|Subjekt + wird + … + Partizip II + haben/sein (Vermutung über Vergangenes)|Er wird den Zug verpasst haben.|حدس دربارهٔ گذشته
+ZF08-01|ZF08|=|Zuerst … danach/dann … zum Schluss … (Reihenfolge)|Zuerst habe ich gefrühstückt, danach bin ich zur Arbeit gefahren.|ترتیب رویدادها
+ZF09-01|ZF09|=|mündlich: Perfekt; sein/haben/Modalverben: Präteritum|Ich bin ins Kino gegangen, aber ich war sehr müde.|Perfekt یا Präteritum
+ZF10-01|ZF10|=|Bericht/Zeitung: durchgehend Präteritum|Am Montag eröffnete die Stadt die neue Bibliothek.|زمان در متن نوشتاری
+ZF11-01|ZF11|=|Zeitangabe (gestern/heute/morgen) + Verb + Subjekt|Heute habe ich keine Zeit.|قید زمان در ابتدا
+
+## MD: mood
+MD01-01|MD01|=|Subjekt + Verb + Ergänzung (Indikativ: Tatsache)|Ich komme aus dem Iran.|جملهٔ خبری
+MD02-01|MD02|=|Verb + Sie + … + bitte!|Kommen Sie bitte herein! Öffnen Sie das Buch!|امر مؤدبانه
+MD02-02|MD02|=|du-Imperativ: Stamm + … !|Komm her! Lies den Text! Fahr langsam!|امر با du
+MD02-03|MD02|=|ihr-Imperativ: Verb-t + … !|Kommt mit! Seid leise!|امر با ihr
+MD02-04|MD02|A1.2-L17|Lass uns + … + Infinitiv! / Gehen wir …!|Lass uns ins Kino gehen! Gehen wir!|پیشنهاد (برویم!)
+MD03-01|MD03|=|er/sie/es + Stamm + -e (Konjunktiv I)|Er sagt, er komme morgen. Sie sagt, sie habe keine Zeit.|Konjunktiv I
+MD03-02|MD03|=|er/sie + sei + …|Er sagt, er sei krank.|sei
+MD04-01|MD04|=|Subjekt + würde + … + Infinitiv|Ich würde gern mehr reisen.|würde + مصدر
+MD04-02|MD04|=|Subjekt + wäre/hätte + …|Ich hätte gern einen Kaffee. Das wäre schön.|wäre/hätte
+MD04-03|MD04|=|Du solltest/könntest + … + Infinitiv (Rat)|Du solltest mehr schlafen. Du könntest den Arzt fragen.|توصیه
+MD04-04|MD04|A2.2-L05|An deiner Stelle würde ich + … / Wenn ich du wäre, …|An deiner Stelle würde ich den Job nehmen.|جای تو بودم…
+MD05-01|MD05|=|Wenn + Subjekt + doch + … + hätte/wäre!|Wenn ich doch mehr Zeit hätte!|آرزو با wenn doch
+MD05-02|MD05|=|Ich wünschte, + Subjekt + hätte/wäre + …|Ich wünschte, ich wäre am Meer.|ich wünschte
+MD06-01|MD06|=|Wenn + … + hätte/wäre/Konj. II, + würde + Subjekt + … + Infinitiv|Wenn ich Zeit hätte, würde ich dich besuchen.|شرط غیرواقعی حال
+MD07-01|MD07|=|Könnten/Würden Sie + mir + bitte + … + Infinitiv?|Könnten Sie mir bitte helfen?|درخواست مؤدبانه
+MD07-02|MD07|=|Hätten Sie + (vielleicht) + Akkusativ?|Hätten Sie kurz Zeit?|hätten Sie…?
+MD08-01|MD08|=|Subjekt + wird + wohl + … + Infinitiv|Er wird wohl krank sein.|حدس با werden
+MD08-02|MD08|=|Vielleicht/Wahrscheinlich/Bestimmt + Verb + Subjekt …|Wahrscheinlich kommt sie später.|قید احتمال
+MD08-03|MD08|=|Es kann/könnte sein, dass + …|Es könnte sein, dass der Zug Verspätung hat.|ممکن است که…
+MD09-01|MD09|=|Er sagt, + Subjekt + Konj. I + …|Sie sagt, sie habe den Brief geschrieben.|نقل قول غیرمستقیم
+MD09-02|MD09|=|Er fragt, ob/W-Wort + … + Konj. I|Er fragt, ob sie morgen komme.|نقل سؤال
+MD09-03|MD09|=|Er sagt, + Subjekt + solle/möge + Infinitiv|Sie sagt, ich solle sofort kommen.|نقل امر
+MD09-04|MD09|B2.2-L01|Laut + Dativ / Nach Angaben + Genitiv + Konj. I|Laut dem Minister sei die Lage stabil.|نقل در رسانه
+MD10-01|MD10|=|Konj. I = Indikativ → Konj. II|Sie sagen, sie hätten keine Zeit.|جایگزین Konjunktiv I
+MD10-02|MD10|=|würde + Infinitiv statt seltener Konj.-II-Formen|Er sagt, er würde später helfen.|würde به‌جای Konj. II
+MD11-01|MD11|=|Subjekt + muss + … (subjektiv: ich bin sicher)|Er muss zu Hause sein, das Licht brennt.|muss (حتماً)
+MD11-02|MD11|=|Subjekt + soll + … (man sagt)|Der Film soll sehr gut sein.|soll (می‌گویند)
+MD11-03|MD11|=|Subjekt + will + … (Behauptung des Subjekts)|Er will Millionär sein.|will (ادعا)
+MD11-04|MD11|=|Subjekt + dürfte + … (wahrscheinlich)|Das dürfte etwa 50 Euro kosten.|dürfte (احتمالاً)
+
+## PS: passive
+PS01-01|PS01|=|Subjekt + wird + … + Partizip II|Das Auto wird repariert.|مجهول حال
+PS01-02|PS01|=|… + wird + von + Dativ + … + Partizip II|Die Pizza wird vom Koch gebacken.|مجهول با کننده
+PS02-01|PS02|=|Subjekt + ist + Partizip II (Zustand)|Die Tür ist geschlossen. Der Laden ist geöffnet.|مجهول حالتی
+PS03-01|PS03|=|Subjekt + wurde + … + Partizip II|Das Haus wurde 1900 gebaut.|مجهول گذشته
+PS03-02|PS03|=|Subjekt + ist + … + Partizip II + worden|Der Brief ist gestern geschickt worden.|مجهول Perfekt
+PS03-03|PS03|B2.2-L03|Subjekt + war + Partizip II + worden / wird + Partizip II + werden|Das Problem war schon gelöst worden. Das Ergebnis wird morgen veröffentlicht werden.|مجهول بعید و آینده
+PS04-01|PS04|=|Subjekt + muss/kann/soll + … + Partizip II + werden|Das Formular muss heute ausgefüllt werden.|مجهول با فعل وجهی
+PS05-01|PS05|=|…, dass/weil + … + Partizip II + wird/wurde|Ich weiß, dass das Paket morgen geliefert wird.|مجهول در جملهٔ پیرو
+PS05-02|PS05|=|…, dass + … + Partizip II + werden + muss/kann|Er sagt, dass das Auto repariert werden muss.|مجهول + وجهی در پیرو
+PS06-01|PS06|=|Subjekt + ist + … + zu + Infinitiv (= muss/kann werden)|Die Rechnung ist bis Freitag zu bezahlen.|sein + zu
+PS06-02|PS06|=|Subjekt + lässt sich + … + Infinitiv (= kann werden)|Das Fenster lässt sich nicht öffnen.|sich lassen
+PS06-03|PS06|=|Subjekt + ist + Verbstamm-bar|Das Wasser ist trinkbar. Das Problem ist lösbar.|-bar
+PS07-01|PS07|=|Man + Verb + Akkusativ (statt Passiv)|Hier spricht man Deutsch.|man به‌جای مجهول
+PS08-01|PS08|=|Subjekt + lässt + sich/Dativ + Akkusativ + Infinitiv|Ich lasse mir die Haare schneiden.|lassen با معنای مجهول
+PS09-01|PS09|=|Vorfeld + wird + (nicht) + Partizip II (ohne Subjekt)|Hier wird nicht geraucht. Am Sonntag wird nicht gearbeitet.|مجهول بی‌نهاد
+PS10-01|PS10|=|Aktiv → Passiv: Akkusativ wird Subjekt + werden + Partizip II|Der Mechaniker repariert das Auto. → Das Auto wird repariert.|تبدیل معلوم به مجهول
+
+## AD: adjectives and adverbs
+AD01-01|AD01|=|Subjekt + ist + Adjektiv|Das Haus ist alt. Der Kaffee ist heiß.|صفت بعد از sein
+AD01-02|AD01|=|Subjekt + findet + Akkusativ + Adjektiv (Meinung)|Ich finde den Film langweilig.|finden + صفت
+AD02-01|AD02|=|Artikel + Adjektiv-e/-en + Nomen (Überblick)|der neue Tisch – die neuen Tische|پایانهٔ صفت: کلیات
+AD03-01|AD03|=|Adjektiv + Artikelendung + Nomen (ohne Artikel)|Ich trinke kalten Kaffee. Frische Milch ist gesund.|صفت بدون حرف تعریف
+AD03-02|AD03|=|Plural ohne Artikel: Adjektiv-e / mit + Adjektiv-en|Ich habe nette Kollegen. Ich arbeite mit netten Kollegen.|صفت جمع بی‌حرف‌تعریف
+AD04-01|AD04|=|der/die/das + Adjektiv-e + Nomen (Nominativ Singular)|Der neue Lehrer ist nett.|صفت بعد از der
+AD04-02|AD04|=|den/dem/der/des + Adjektiv-en + Nomen|Ich kaufe den roten Pullover. Ich fahre mit dem roten Auto.|صفت با -en
+AD05-01|AD05|=|ein + Adjektiv-er (mask.) / ein + Adjektiv-es (neutr.)|Das ist ein guter Film. Das ist ein schönes Haus.|صفت بعد از ein
+AD05-02|AD05|=|einen/einem/meinem + Adjektiv-en + Nomen|Ich suche einen günstigen Laptop. Ich treffe mich mit meinem alten Freund.|صفت بعد از einen/einem
+AD06-01|AD06|=|Ich suche/brauche + Artikel + Adjektiv + Nomen|Ich brauche eine größere Wohnung.|صفت پیش از اسم در جمله
+AD07-01|AD07|=|Subjekt + Verb + Adjektiv (als Adverb, ohne Endung)|Er spricht schnell. Sie singt schön.|صفت به‌عنوان قید
+AD08-01|AD08|=|Subjekt + ist + Adjektiv-er + als + …|Berlin ist größer als Hamburg.|برتر (als)
+AD08-02|AD08|=|Subjekt + ist + so + Adjektiv + wie + …|Mein Bruder ist so groß wie ich.|برابری (so … wie)
+AD08-03|AD08|=|Subjekt + ist/Verb + am + Adjektiv-sten|Im Winter ist es am kältesten.|برترین (am -sten)
+AD08-04|AD08|A2.1-L14|der/die/das + Adjektiv-ste + Nomen|Das ist das billigste Handy.|برترین پیش از اسم
+AD08-05|AD08|=|gern – lieber – am liebsten / gut – besser – am besten|Ich trinke gern Tee, lieber Kaffee und am liebsten Wasser.|صفت‌های بی‌قاعده
+AD09-01|AD09|=|der/die/das + Partizip I (-end) + Nomen|das schlafende Kind, die steigenden Preise|صفت فاعلی
+AD09-02|AD09|=|der/die/das + Partizip II + Nomen|das reparierte Auto, die verlorene Tasche|صفت مفعولی
+AD09-03|AD09|C1.1-L05|der/die/das + erweiterte Ergänzung + Partizip + Nomen|der seit Jahren in Berlin lebende Autor|گروه وصفی گسترده
+AD10-01|AD10|=|sehr/ziemlich/besonders/äußerst + Adjektiv|Der Test war ziemlich schwer.|درجهٔ صفت
+AD10-02|AD10|=|zu + Adjektiv (zu viel)|Die Jacke ist zu teuer.|zu + صفت
+AD11-01|AD11|=|Subjekt + ist + stolz auf / zufrieden mit / interessiert an + …|Ich bin stolz auf dich. Er ist mit dem Ergebnis zufrieden.|صفت + حرف اضافه
+AD12-01|AD12|=|Subjekt + ist + Dativ + dankbar/ähnlich/bekannt|Ich bin dir sehr dankbar. Er ist seinem Vater ähnlich.|صفت + Dativ
+AD12-02|AD12|=|Subjekt + ist + sich + Genitiv + bewusst/sicher|Ich bin mir der Gefahr bewusst.|صفت + Genitiv
+AD13-01|AD13|=|Adverb: hier/dort (Ort), bald/oft (Zeit), gern (Art), darum (Grund)|Ich gehe oft dorthin. Darum bleibe ich hier.|انواع قید
+
+## PR: prepositions
+PR01-01|PR01|=|Subjekt + ist/wohnt + in/bei/neben/vor + Dativ|Ich wohne bei meinen Eltern. Die Bank ist neben der Post.|حرف اضافهٔ مکان
+PR01-02|PR01|=|Ich gehe zu + Dativ / fahre nach + Stadt / nach Hause|Ich gehe zum Arzt. Ich fliege nach Wien.|zu یا nach
+PR02-01|PR02|=|Vor/Nach + Dativ (Zeit) + Verb + Subjekt …|Vor dem Essen wasche ich mir die Hände. Nach der Arbeit gehe ich joggen.|vor/nach زمانی
+PR02-02|PR02|=|seit/ab/von … bis + Zeit|Seit Montag bin ich krank. Von Montag bis Freitag arbeite ich.|seit/ab/von…bis
+PR02-03|PR02|=|vor + Zeitraum (Dativ) = in der Vergangenheit|Vor zwei Jahren bin ich nach Deutschland gekommen.|vor (… پیش)
+PR02-04|PR02|=|innerhalb/außerhalb + Genitiv|Innerhalb einer Woche bekommen Sie eine Antwort.|innerhalb
+PR03-01|PR03|=|aus + Dativ (Motiv) / wegen + Genitiv (Ursache)|Aus Liebe hat er sie geheiratet. Wegen des Staus kam ich zu spät.|حرف اضافهٔ علت
+PR04-01|PR04|=|mit/ohne + Mittel/Art und Weise|Ich schreibe mit dem Kuli. Ohne Brille sehe ich nichts.|حرف اضافهٔ ابزار و حالت
+PR05-01|PR05|=|ins/in die (Wohin?) – im/in der (Wo?)|Ich gehe ins Kino. Ich bin im Kino.|ins یا im
+PR05-02|PR05|=|an den See / auf den Markt / in die Stadt|Wir fahren an den See. Ich gehe auf den Markt.|an/auf/in در مقصد
+PR06-01|PR06|=|für/ohne/durch/gegen/um + Akkusativ|Das ist für dich. Wir gehen durch den Park.|حرف اضافه + Akk
+PR07-01|PR07|=|mit/bei/von/zu/nach/aus/seit + Dativ|Ich fahre mit dem Bus. Ich komme aus der Schule.|حرف اضافه + Dat
+PR08-01|PR08|=|aufgrund/angesichts/hinsichtlich/mittels + Genitiv|Angesichts der Lage müssen wir handeln.|حرف اضافهٔ رسمی + Gen
+PR09-01|PR09|=|hiermit/hierauf/hierfür (Textverweis)|Hiermit bestätige ich den Termin.|hiermit
+PR10-01|PR10|=|da(r) + Präposition (Sache) / Präposition + Pronomen (Person)|Ich denke daran. – Ich denke an ihn.|daran یا an ihn
+PR10-02|PR10|=|Wo(r) + Präposition + …? (Frage nach Sache)|Woran denkst du? Wofür interessierst du dich?|woran/wofür؟
+PR11-01|PR11|=|Nomen + Präposition (Angst vor, Interesse an, Lust auf)|Ich habe Angst vor Prüfungen. Hast du Lust auf Kino?|اسم + حرف اضافه
+PR12-01|PR12|=|im/am/zum/zur/ins/beim/vom (Kontraktion)|Ich gehe zur Post und dann ins Café.|ادغام حرف اضافه
+PR13-01|PR13|=|Wo? (in/bei) – Wohin? (in/zu/nach) – Woher? (aus/von)|Woher kommst du? – Vom Bahnhof. Wohin gehst du? – Zum Bahnhof.|کجا/به کجا/از کجا
+PR14-01|PR14|=|zu Hause / nach Hause / am Wochenende / in der Nacht|Am Wochenende bin ich zu Hause.|عبارت‌های ثابت
+
+## SB: word order
+SB01-01|SB01|=|Subjekt + Verb + Ergänzung|Ich heiße Ali. Ich wohne in Teheran.|جملهٔ ساده
+SB02-01|SB02|=|W-Wort + Verb + Subjekt + …?|Wo wohnst du? Was machst du?|سؤال با کلمهٔ پرسشی
+SB02-02|SB02|=|Verb + Subjekt + …? (Ja/Nein-Frage)|Kommst du aus dem Iran? Hast du Zeit?|سؤال بله/خیر
+SB02-03|SB02|=|Negative Frage → Doch!|Kommst du nicht mit? – Doch, ich komme mit.|doch در جواب
+SB03-01|SB03|=|Position 1 + Verb (Position 2) + Rest|Ich lerne heute Deutsch.|فعل در جایگاه دوم
+SB04-01|SB04|=|Hauptsatz, + Konjunktion + Subjekt + … + Verb (Ende)|Ich bleibe zu Hause, weil ich krank bin.|فعل آخر در پیرو
+SB04-02|SB04|=|Nebensatz, + Verb + Subjekt + … (Nebensatz zuerst)|Weil ich krank bin, bleibe ich zu Hause.|پیرو در ابتدا
+SB05-01|SB05|=|Verb-1 (Frage) – Verb-2 (Aussage) – Verb-Ende (Nebensatz)|Kommst du? – Ich komme. – …, dass ich komme.|جایگاه فعل: مرور
+SB06-01|SB06|=|Verb (Pos. 2) … Infinitiv/Partizip/Präfix (Ende) = Satzklammer|Ich habe gestern einen Film gesehen.|قاب جمله
+SB07-01|SB07|=|Mittelfeld: Subjekt – Zeit – Dativ – Akkusativ|Ich habe heute meinem Freund ein Buch gegeben.|میدان میانی
+SB08-01|SB08|=|Zeit/Objekt im Vorfeld, Subjekt nach dem Verb|Morgen fahre ich nach Berlin. Den Film kenne ich schon.|پیش‌میدان
+SB09-01|SB09|=|… Satzklammer-Ende + Vergleich (Nachfeld)|Er ist größer geworden als sein Bruder.|پس‌میدان
+SB10-01|SB10|=|Zeitangabe + Verb + Subjekt (Inversion)|Heute habe ich frei. Am Abend lese ich.|وارونگی
+SB11-01|SB11|=|Temporal – Kausal – Modal – Lokal|Ich fahre morgen wegen der Arbeit mit dem Zug nach Hamburg.|ترتیب قیدها
+SB12-01|SB12|=|Pronomen vor Nomen im Mittelfeld|Ich gebe ihm das Buch. Ich gebe es meinem Bruder.|ضمیر پیش از اسم
+SB12-02|SB12|=|Akkusativ-Pronomen vor Dativ-Pronomen|Ich gebe es ihm.|es ihm
+SB13-01|SB13|=|Dativ-Nomen vor Akkusativ-Nomen|Ich gebe dem Kind einen Apfel.|Dat پیش از Akk
+SB14-01|SB14|=|nicht am Ende (ganzer Satz) / vor dem verneinten Teil|Ich komme heute nicht. Ich komme nicht heute, sondern morgen.|جای nicht
+SB14-02|SB14|=|nicht vor Adjektiv / Präpositionalgruppe / Infinitiv|Das ist nicht teuer. Ich kann nicht kommen.|nicht پیش از صفت و مصدر
+SB15-01|SB15|=|auch/nur/sogar direkt vor dem betonten Teil|Nur Anna hat das gewusst. Sogar der Chef war da.|جای nur/auch/sogar
+SB16-01|SB16|=|lange Ergänzung nach dem Satzende (Ausklammerung)|Ich habe mich sehr gefreut über deinen Besuch.|بیرون‌گذاری
+SB17-01|SB17|=|Hauptsatz + Nebensatz + eingebetteter Nebensatz|Ich glaube, dass er weiß, wann der Kurs beginnt.|جملهٔ تودرتو
+SB18-01|SB18|=|Hauptsatz + und/oder/aber/sondern + Hauptsatz (Verb Pos. 2)|Ich bin müde, aber ich arbeite weiter.|ربط هم‌پایه
+SB18-02|SB18|=|…, denn + Subjekt + Verb …|Ich bleibe zu Hause, denn ich bin krank.|denn
+SB19-01|SB19|=|Imperativ + doch/mal/bitte + …!|Komm doch mal vorbei!|جملهٔ امری نرم
+SB20-01|SB20|=|Satzglieder verschieben (wer/was/wann/wo)|Am Montag kauft Anna im Supermarkt Brot.|اجزای جمله
+
+## NS: subordinate clauses and connectors
+NS01-01|NS01|=|Hauptsatz, weil + … + Verb|Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.|weil
+NS01-02|NS01|=|Warum …? – Weil + … + Verb.|Warum kommst du nicht? – Weil ich krank bin.|جواب با weil
+NS02-01|NS02|=|Ich glaube/denke/weiß, dass + … + Verb|Ich glaube, dass er recht hat.|dass
+NS02-02|NS02|=|Es ist wichtig/schön, dass + …|Es ist schön, dass du da bist.|es ist …, dass
+NS03-01|NS03|=|Wenn + … + Verb, + Verb + Subjekt …|Wenn es regnet, bleibe ich zu Hause.|wenn
+NS04-01|NS04|=|Als + … + Verb (einmal, Vergangenheit), + Hauptsatz|Als ich zehn war, wohnten wir in Schiras.|als زمانی
+NS05-01|NS05|=|Obwohl + … + Verb, + Hauptsatz|Obwohl es regnet, gehen wir spazieren.|obwohl
+NS06-01|NS06|=|…, damit + Subjekt + … + Verb|Ich spreche langsam, damit du mich verstehst.|damit
+NS07-01|NS07|=|…, um + … + zu + Infinitiv|Ich lerne Deutsch, um in Deutschland zu arbeiten.|um … zu
+NS08-01|NS08|=|…, ohne + … + zu + Infinitiv|Er ging, ohne Tschüss zu sagen.|ohne … zu
+NS09-01|NS09|=|Statt + … + zu + Infinitiv, + Hauptsatz|Statt zu lernen, spielt er Computer.|statt … zu
+NS10-01|NS10|=|Bevor + … + Verb, + Hauptsatz|Bevor ich schlafe, lese ich ein bisschen.|bevor
+NS11-01|NS11|=|Nachdem + … + Partizip + hatte/war, + Präteritum|Nachdem er gegessen hatte, ging er ins Bett.|nachdem (گذشته)
+NS11-02|NS11|=|Nachdem + … + Partizip + hat/ist, + Präsens|Nachdem ich gefrühstückt habe, fahre ich zur Arbeit.|nachdem (حال)
+NS12-01|NS12|=|Während + … + Verb, + Hauptsatz (gleichzeitig)|Während ich koche, hört er Musik.|während زمانی
+NS13-01|NS13|=|Seitdem + … + Verb (Präsens), + Hauptsatz|Seitdem ich in Berlin wohne, spreche ich besser Deutsch.|seitdem
+NS14-01|NS14|=|…, bis + … + Verb|Warte hier, bis ich zurückkomme.|bis
+NS15-01|NS15|=|Sobald + … + Verb, + Hauptsatz|Sobald ich ankomme, rufe ich dich an.|sobald
+NS16-01|NS16|=|Solange + … + Verb, + Hauptsatz|Solange du Fieber hast, bleibst du im Bett.|solange
+NS17-01|NS17|=|Falls + … + Verb, + Hauptsatz|Falls du Hilfe brauchst, ruf mich an.|falls
+NS18-01|NS18|=|Sofern + … + Verb, + Hauptsatz (formell)|Sofern nichts dagegen spricht, beginnen wir um neun.|sofern
+NS19-01|NS19|=|…, indem + … + Verb (Methode)|Man lernt eine Sprache, indem man viel spricht.|indem
+NS20-01|NS20|=|…, sodass + … + Verb (Folge)|Es regnete stark, sodass das Spiel ausfiel.|sodass
+NS20-02|NS20|=|so + Adjektiv, dass + …|Ich war so müde, dass ich sofort eingeschlafen bin.|so …, dass
+NS21-01|NS21|=|Nomen, der/die/das + … + Verb (Relativ Nominativ)|Das ist der Mann, der neben mir wohnt.|موصولی نهادی
+NS21-02|NS21|=|Nomen, den/die/das + Subjekt + … + Verb (Relativ Akkusativ)|Das ist der Film, den ich gestern gesehen habe.|موصولی مفعولی
+NS22-01|NS22|=|Ich weiß nicht, ob + … + Verb|Ich weiß nicht, ob er kommt.|ob
+NS22-02|NS22|=|Können Sie mir sagen, + W-Wort + … + Verb?|Können Sie mir sagen, wo der Bahnhof ist?|سؤال غیرمستقیم
+NS23-01|NS23|=|Ich habe Lust/Zeit/keine Angst, + … + zu + Infinitiv|Ich habe keine Lust, heute zu kochen.|اسم + zu-مصدر
+NS23-02|NS23|=|Ich versuche/vergesse/beginne, + … + zu + Infinitiv|Ich versuche, jeden Tag zu lesen.|فعل + zu-مصدر
+NS23-03|NS23|=|Es ist schwer/wichtig, + … + zu + Infinitiv|Es ist wichtig, Pausen zu machen.|es ist … zu
+NS24-01|NS24|=|…, + Partizip + zu + haben/sein (Infinitiv Perfekt)|Ich freue mich, Sie kennengelernt zu haben.|zu-مصدر گذشته
+NS24-02|NS24|=|…, + Partizip + zu + werden (Infinitiv Passiv)|Er hofft, eingeladen zu werden.|zu-مصدر مجهول
+NS25-01|NS25|=|Hauptsatz. Deshalb/Trotzdem/Außerdem + Verb + Subjekt …|Ich bin krank. Deshalb bleibe ich zu Hause.|deshalb/trotzdem
+NS25-02|NS25|=|Hauptsatz, sonst + Verb + Subjekt …|Beeil dich, sonst verpasst du den Bus.|sonst
+NS26-01|NS26|=|entweder … oder / weder … noch / sowohl … als auch|Ich trinke weder Kaffee noch Tee.|ربط دوقسمتی
+NS26-02|NS26|=|nicht nur …, sondern auch …|Er spricht nicht nur Deutsch, sondern auch Englisch.|nicht nur … sondern auch
+NS26-03|NS26|=|zwar …, aber … / einerseits …, andererseits …|Die Wohnung ist zwar klein, aber sehr gemütlich.|zwar … aber
+NS27-01|NS27|=|…, als ob + … + Konj. II|Er tut so, als ob er nichts wüsste.|als ob
+NS27-02|NS27|=|…, als + Konj. II + Subjekt …|Er tut so, als wüsste er nichts.|als + فعل
+NS28-01|NS28|=|Je + Komparativ + … + Verb, desto + Komparativ + Verb + Subjekt|Je mehr ich übe, desto besser spreche ich.|je … desto
+NS29-01|NS29|=|Nomen, dem/der/denen + … + Verb (Relativ Dativ)|Das ist die Frau, der ich geholfen habe.|موصولی Dativ
+NS29-02|NS29|=|Nomen, dessen/deren + Nomen + … (Relativ Genitiv)|Das ist der Mann, dessen Auto gestohlen wurde.|موصولی Genitiv
+NS29-03|NS29|=|Nomen, Präposition + dem/der/den + … (Präposition + Relativ)|Das ist die Stadt, in der ich geboren bin.|موصولی با حرف اضافه
+NS30-01|NS30|=|Partizipialgruppe statt Nebensatz|In Berlin angekommen, rief er sofort an.|کوتاه‌سازی با Partizip
+NS30-02|NS30|=|Präpositionalgruppe statt Nebensatz (weil … → wegen …)|Weil es regnete, … → Wegen des Regens …|کوتاه‌سازی با حرف اضافه
+NS31-01|NS31|=|Hauptsatz, während + … (Gegensatz)|Ich arbeite gern früh, während mein Mann lieber abends arbeitet.|während تقابلی
+NS31-02|NS31|=|…; dennoch/hingegen + Verb + Subjekt …|Das Angebot war gut; dennoch lehnte er ab.|dennoch/hingegen
+NS31-03|NS31|B2.1-L09|Auch wenn/Selbst wenn + … + Verb, + Hauptsatz|Auch wenn es schwer ist, gebe ich nicht auf.|حتی اگر
+NS32-01|NS32|=|Da + … + Verb, + Hauptsatz (bekannter Grund)|Da das Wetter schlecht war, blieben wir zu Hause.|da (چون)
+NS32-02|NS32|=|…; folglich/somit/demnach + Verb + Subjekt …|Die Kosten sind gestiegen; folglich steigen die Preise.|folglich/somit
+NS32-03|NS32|=|…, zumal + … + Verb|Ich bleibe zu Hause, zumal ich noch arbeiten muss.|zumal
+
+## WB: word formation
+WB01-01|WB01|=|Präfix ändert die Bedeutung (kommen → ankommen, bekommen, mitkommen)|Der Zug kommt an. Ich bekomme ein Paket.|پیشوند و معنا
+WB02-01|WB02|=|Verbstamm + -ung / Adjektiv + -heit/-keit → die + Nomen|wohnen → die Wohnung, frei → die Freiheit|پسوند اسم‌ساز
+WB03-01|WB03|=|Wortfamilie: fahren – die Fahrt – der Fahrer – die Abfahrt|Die Abfahrt ist um acht. Der Fahrer wartet.|خانوادهٔ واژه
+WB04-01|WB04|=|Adjektiv/Verb + Nomen = Kompositum|der Schreibtisch, die Waschmaschine, das Großraumbüro|ترکیب با صفت و فعل
+WB05-01|WB05|=|Verb → Nomen (das Lesen, die Lösung, der Besuch)|Die Lösung des Problems dauert lange.|فعل به اسم
+WB06-01|WB06|=|Nomen → Verb (die Entscheidung → entscheiden)|Die Entscheidung fiel schnell. → Man entschied schnell.|اسم به فعل
+WB07-01|WB07|=|-lich/-ig/-los/-bar/un- → Adjektiv|freundlich, sonnig, arbeitslos, machbar, unmöglich|صفت‌سازی
+WB08-01|WB08|=|Partizip als Nomen (der Reisende, das Gesagte)|Das Gesagte bleibt unter uns.|Partizip به‌عنوان اسم
+WB09-01|WB09|=|Ableitung: lehren → der Lehrer → die Lehrerin|Die Lehrerin lehrt Deutsch.|اشتقاق
+WB10-01|WB10|=|Konversion: das Essen, der Lauf, das Blau|Das Essen ist fertig.|تغییر نوع واژه
+WB11-01|WB11|=|Kurzwort/Abkürzung: die Uni, das Kfz, z. B.|Ich fahre mit der U-Bahn zur Uni.|واژهٔ کوتاه‌شده
+
+## TX: text grammar and style
+TX01-01|TX01|=|Erstens … zweitens … schließlich …|Erstens ist die Wohnung zu teuer, zweitens ist sie zu klein.|ترتیب استدلال
+TX02-01|TX02|=|Rückverweis mit Pronomen / dies- / Synonym|Ich habe ein Buch gekauft. Es ist spannend. Dieses Buch empfehle ich dir.|ارجاع به قبل
+TX03-01|TX03|=|Dabei/Dadurch/Danach + Verb + Subjekt … (Satzverknüpfung)|Er hat viel geübt. Dadurch hat er die Prüfung bestanden.|اتصال جمله‌ها
+TX04-01|TX04|=|Zum einen …, zum anderen … / Darüber hinaus …|Zum einen fehlt die Zeit, zum anderen fehlt das Geld.|ربط متنی
+TX05-01|TX05|=|gleicher Inhalt, anderes Vorfeld (Satzvariation)|Gestern habe ich das Buch gelesen. Das Buch habe ich gestern gelesen.|تنوع جمله
+TX06-01|TX06|=|Bekanntes vorn, Neues hinten|Den Schlüssel hat mein Bruder gefunden.|اطلاع کهنه/نو
+TX07-01|TX07|=|Thema (Pos. 1) – Rhema (Neues am Ende)|Mein Nachbar hat einen Hund. Der Hund heißt Max.|مبتدا و خبر
+TX08-01|TX08|=|Nebensatz → Nominalphrase (Nominalstil)|Weil die Preise steigen, … → Aufgrund des Anstiegs der Preise …|سبک اسمی
+TX08-02|TX08|=|Nomen + Genitiv-Kette|die Verbesserung der Qualität der Produkte|زنجیرهٔ Genitiv
+TX09-01|TX09|=|Nominalphrase → Nebensatz (Verbalstil)|Nach der Ankunft des Zuges … → Nachdem der Zug angekommen war, …|سبک فعلی
+TX10-01|TX10|=|Sehr geehrte/r … / Mit freundlichen Grüßen (Sie-Form)|Sehr geehrte Frau Weber, vielen Dank für Ihre E-Mail.|نامهٔ رسمی
+TX10-02|TX10|=|Ich möchte Sie bitten, + … + zu + Infinitiv|Ich möchte Sie bitten, mir die Unterlagen zu schicken.|درخواست رسمی
+TX11-01|TX11|=|Hallo/Liebe/Lieber … / Liebe Grüße (du-Form)|Liebe Anna, danke für deine Nachricht!|پیام دوستانه
+TX12-01|TX12|=|mündlich: Ellipse, Partikeln – schriftlich: vollständige Sätze|Kommst du mit? – Klar, mach ich. / Ich komme gern mit.|گفتاری و نوشتاری
+TX13-01|TX13|=|Abschwächung: Es scheint, dass … / möglicherweise / gewissermaßen|Es scheint, dass die Methode funktioniert.|ملایم‌سازی ادعا
+TX13-02|TX13|=|Präzisierung: und zwar / genauer gesagt / das heißt|Wir treffen uns am Montag, und zwar um neun Uhr.|دقیق‌سازی
+TX14-01|TX14|=|feste idiomatische Verbindung|Ich drücke dir die Daumen. Das ist nicht mein Bier.|اصطلاح
+TX15-01|TX15|=|E-Mail: Anrede – Anlass – Bitte – Gruß|Liebe Frau Klein, ich schreibe Ihnen, weil ich eine Frage habe.|ساختار ایمیل
+TX16-01|TX16|=|Meiner Meinung nach + Verb + … / Ich bin der Meinung, dass …|Meiner Meinung nach ist das richtig.|بیان نظر
+TX16-02|TX16|=|Dafür/Dagegen spricht, dass + …|Dagegen spricht, dass es zu teuer ist.|دلیل موافق/مخالف
+TX16-03|TX16|=|Zusammenfassend lässt sich sagen, dass + …|Zusammenfassend lässt sich sagen, dass beide Seiten recht haben.|جمع‌بندی
+TX17-01|TX17|=|Laut + Dativ / X zufolge / Wie X schreibt, …|Laut der Studie schlafen viele Menschen zu wenig.|استناد
+TX18-01|TX18|=|Darf ich kurz …? / Ich würde gern ergänzen, dass …|Ich würde gern ergänzen, dass die Kosten steigen.|تعارف در بحث
+TX19-01|TX19|=|Der Text handelt von … / Der Autor vertritt die These, dass …|Der Text handelt von der Digitalisierung.|خلاصه‌نویسی
+TX20-01|TX20|=|Sprichwort als Kommentar|Übung macht den Meister – also weiter üben!|ضرب‌المثل
+
+## PN: pronouns and particles
+PN01-01|PN01|=|ich/du/er/sie/es/wir/ihr/sie/Sie + Verb|Er kommt aus Spanien. Sie wohnen in Wien.|ضمیر شخصی
+PN02-01|PN02|=|Wer/Was/Wo/Woher/Wohin/Wie/Wann/Warum + Verb + Subjekt?|Woher kommen Sie? Wann beginnt der Kurs?|کلمه‌های پرسشی
+PN02-02|PN02|=|Wie viel/Wie viele/Wie lange/Wie oft + …?|Wie oft gehst du ins Kino?|wie + …
+PN03-01|PN03|=|Man + Verb (3. Person Singular)|Man darf hier nicht parken.|man
+PN03-02|PN03|=|Jemand/Niemand/Jeder/Alle + Verb|Hat jemand meinen Schlüssel gesehen? Niemand war da.|ضمیر مبهم شخص
+PN03-03|PN03|=|etwas/nichts/alles + Verb|Ich habe nichts gehört. Alles ist gut.|ضمیر مبهم چیز
+PN06-01|PN06|=|Es regnet / Es schneit / Es ist kalt|Heute regnet es.|es برای هوا
+PN06-02|PN06|=|Es gibt + Akkusativ|In der Stadt gibt es einen großen Park.|es gibt
+PN06-03|PN06|=|Es ist + Adjektiv, dass/zu + …|Es ist wichtig, dass du kommst.|es به‌عنوان جانشین
+PN07-01|PN07|=|Aufforderung + mal/doch|Komm doch mal vorbei! Hilf mir mal!|mal/doch
+PN07-02|PN07|=|Aussage + ja/eben/halt|Das ist ja interessant! Das ist eben so.|ja/eben/halt
+PN07-03|PN07|=|Frage + denn/eigentlich|Wie heißt du denn? Wo wohnst du eigentlich?|denn/eigentlich
+PN08-01|PN08|=|Also … / Na ja … / Eigentlich … (Gesprächssteuerung)|Na ja, eigentlich habe ich keine Zeit.|نشانه‌های گفتمان
+
+## NG: negation
+NG01-01|NG01|=|Subjekt + Verb + … + nicht|Ich komme heute nicht.|nicht در آخر
+NG01-02|NG01|=|nicht + Adjektiv / Ort|Das ist nicht gut. Er ist nicht zu Hause.|nicht پیش از صفت/مکان
+NG02-01|NG02|=|kein + Nomen – nicht + Rest|Ich habe kein Auto. Ich fahre nicht gern.|kein یا nicht
+NG03-01|NG03|=|nie/niemand/nichts/nirgends + Verb|Ich war noch nie in Paris. Niemand hat angerufen.|نفی مطلق
+NG03-02|NG03|=|noch nicht / nicht mehr / kein … mehr|Ich habe noch nicht gegessen. Ich rauche nicht mehr.|هنوز نه / دیگر نه
+NG04-01|NG04|=|nicht/kein …, sondern …|Ich komme nicht heute, sondern morgen.|نه …، بلکه …
+
+## ZM: numbers, time, measure
+ZM01-01|ZM01|=|Ich bin + Zahl + Jahre alt.|Ich bin 35 Jahre alt.|سن
+ZM01-02|ZM01|=|Das kostet + Zahl + Euro.|Das kostet neunzehn Euro neunzig.|قیمت
+ZM02-01|ZM02|=|der/am + Ordinalzahl (-te/-ten)|Heute ist der erste Mai. Am dritten Juni habe ich Geburtstag.|عدد ترتیبی و تاریخ
+ZM03-01|ZM03|=|Es ist + Uhrzeit (halb, Viertel nach/vor)|Es ist halb acht. Es ist Viertel nach zehn.|ساعت
+ZM03-02|ZM03|=|um + Uhrzeit|Der Kurs beginnt um neun Uhr.|um + ساعت
+ZM04-01|ZM04|=|am + Wochentag / im + Monat|Am Freitag habe ich Zeit. Im August fahre ich weg.|روز و ماه
+ZM05-01|ZM05|=|Wie viel kostet …? – Das kostet …|Wie viel kostet das Brot? – Zwei Euro.|پرسیدن قیمت
+ZM06-01|ZM06|=|Zahl + Prozent der + Genitiv + Verb|Etwa 30 Prozent der Befragten sind dagegen.|درصد
+ZM06-02|ZM06|=|die Hälfte / ein Drittel / die Mehrheit + Genitiv|Die Hälfte der Teilnehmer kam zu spät.|کسر و اکثریت
+
+## AS: pronunciation and spelling
+AS01-01|AS01|=|Wie schreibt man …? – Buchstaben einzeln|Wie schreibt man Ihren Namen? – A-L-I.|هجی‌کردن
+AS02-01|AS02|=|Umlaut unterscheidet Wörter|schon – schön, Mutter – Mütter|اومْلاوت
+AS03-01|AS03|=|ch / sch / sp / st / z / pf|ich, Buch, Schule, Sport, Stadt, Zeit, Apfel|حروف ترکیبی
+AS04-01|AS04|=|Betonung: erste Silbe; trennbares Präfix betont|ˈarbeiten, ˈaufstehen, verˈstehen|تکیهٔ واژه
+AS05-01|AS05|=|Aussage ↘ / Ja-Nein-Frage ↗ / W-Frage ↘|Du kommst. ↘ Kommst du? ↗ Woher kommst du? ↘|آهنگ جمله
+AS06-01|AS06|=|Nomen groß; ß nach langem Vokal, ss nach kurzem|die Straße, der Fluss|حرف بزرگ و ß
+AS07-01|AS07|=|Komma vor Nebensatz und Infinitivgruppe|Ich glaube, dass er kommt.|ویرگول
+AS08-01|AS08|=|Zusammen- und Getrenntschreibung|Ich möchte dich kennenlernen. Ich fahre gern Rad.|سرهم و جدانویسی
+
+## X: structures missing from the grammar map (new topics, see topics_new.psv)
+X01-01|X01|B1.1-L12|Subjekt + hat + … + Infinitiv + Modalverb-Infinitiv|Ich habe gestern arbeiten müssen.|فعل وجهی در Perfekt
+X01-02|X01|B1.1-L12|…, dass + Subjekt + … + hat + Infinitiv + Modalverb|Er sagt, dass er nicht hat kommen können.|دو مصدر در پیرو
+X02-01|X02|B1.1-L09|Subjekt + hätte/wäre + … + Partizip II|Ich hätte dich angerufen. Wir wären gekommen.|Konjunktiv II گذشته
+X02-02|X02|B1.1-L09|Wenn + … + Partizip + hätte/wäre, + hätte/wäre + … + Partizip|Wenn ich das gewusst hätte, wäre ich nicht gekommen.|شرط غیرواقعی گذشته
+X02-03|X02|B1.1-L09|Subjekt + hätte + … + Infinitiv + Modalverb|Du hättest mich fragen sollen.|باید می‌کردی
+X03-01|X03|C1.1-L01|Konj. II + Subjekt + …, + Hauptsatz (ohne wenn)|Hätte ich Zeit, käme ich mit.|شرط بدون wenn
+X03-02|X03|C1.1-L01|Sollte + Subjekt + … + Infinitiv, + Hauptsatz|Sollte es regnen, findet das Fest drinnen statt.|شرط با sollte
+X04-01|X04|C1.1-L05|der/die/das + zu + Partizip I + Nomen|die zu lösende Aufgabe, ein nicht zu unterschätzendes Risiko|صفت وظیفه‌ای (zu + -end)
+X05-01|X05|C1.1-L02|Subjekt + muss/kann/dürfte + … + Partizip II + haben/sein|Er muss den Zug verpasst haben.|حدس دربارهٔ گذشته با وجهی
+X05-02|X05|C1.1-L02|Subjekt + soll/will + … + Partizip II + haben/sein|Er will das nicht gewusst haben.|ادعا/شایعه دربارهٔ گذشته
+X06-01|X06|C1.2-L02|Subjekt + bekommt/kriegt + Akkusativ + Partizip II|Ich bekomme das Paket nach Hause geliefert.|مجهول با bekommen
+X07-01|X07|C1.1-L01|Man nehme + Akkusativ … (Anleitung)|Man nehme 200 Gramm Mehl.|Konjunktiv I دستوری
+X07-02|X07|C1.1-L01|Es lebe … / Gott sei Dank (feste Formeln)|Es lebe die Freiheit!|عبارت‌های ثابت Konj. I
+X08-01|X08|C1.2-L06|zu + Adjektiv, als dass + … + Konj. II|Das Wetter ist zu schlecht, als dass wir wandern könnten.|zu …, als dass
+X08-02|X08|C1.2-L06|…, es sei denn, + Hauptsatz|Wir fahren morgen, es sei denn, es regnet.|مگر اینکه
+X08-03|X08|C1.2-L06|…, ohne dass / (an)statt dass + … + Verb|Er hat das Auto genommen, ohne dass ich es wusste.|ohne dass / statt dass
+X09-01|X09|C1.1-L04|im Rahmen / im Hinblick auf / in Bezug auf / mit Hilfe + …|Im Rahmen des Projekts wurden neue Methoden getestet.|گروه حرف اضافه‌ای اسمی
+X10-01|X10|B2.1-L07|alles/etwas/nichts/das, was + … + Verb|Das ist alles, was ich weiß.|موصولی با was
+X10-02|X10|B2.1-L07|Hauptsatz, was + … (auf den ganzen Satz)|Er hat die Prüfung bestanden, was mich sehr freut.|was برای کل جمله
+X10-03|X10|B2.1-L07|Wer + … + Verb, (der) + Verb …|Wer zu spät kommt, muss draußen warten.|wer …, der
+X10-04|X10|B2.1-L07|Ort/Zeit, wo + … + Verb|Das ist die Stadt, wo ich geboren bin.|موصولی با wo
+X11-01|X11|C1.2-L06|Wie + Adjektiv + … auch (immer) + Verb, + Hauptsatz|Wie schwer es auch ist, ich gebe nicht auf.|هرچقدر هم که…
+X11-02|X11|C1.2-L06|Was/Wer/Wo + auch immer + …, + Hauptsatz|Was auch immer passiert, ich bin für dich da.|هر چه که…
+X12-01|X12|B1.2-L10|Verb + da(r)+Präposition, + dass/zu + …|Ich freue mich darauf, dich zu sehen. Er denkt daran, dass morgen Prüfung ist.|darauf, dass …
+X13-01|X13|C1.1-L03|Nomen, + Apposition (gleicher Kasus), + …|Herr Weber, unser neuer Chef, kommt aus Wien. Ich spreche mit Herrn Weber, unserem Chef.|بدل
+X14-01|X14|C1.2-L01|Subjekt + hätte + … + Partizip II + werden + müssen/können|Das Problem hätte früher gelöst werden müssen.|مجهول + Konj. II + وجهی
+X15-01|X15|C1.1-L09|Infinitiv als Anweisung / Jetzt wird + Partizip II!|Bitte nicht rauchen! Jetzt wird geschlafen!|امر غیرمستقیم
+X16-01|X16|B1.2-L10|Subjekt + hat + … + zu + Infinitiv (= muss)|Ich habe heute noch viel zu tun. Sie haben das Formular auszufüllen.|haben + zu

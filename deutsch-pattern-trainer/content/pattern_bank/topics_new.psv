@@ -1,0 +1,18 @@
+# New grammar topics: structures the course's grammar map (grammarTopics) does not cover.
+# id | family | name | prerequisites (comma separated)
+X01|VB|Modalverben im Perfekt (Doppelinfinitiv)|VB05,ZF03
+X02|MD|Konjunktiv II der Vergangenheit|MD04,ZF03
+X03|MD|Konditionalsätze ohne wenn (Verberststellung, sollte)|MD06
+X04|AD|Gerundivum (zu + Partizip I)|AD09,PS06
+X05|MD|Modalverben + Infinitiv Perfekt (subjektiv, Vergangenheit)|MD11,ZF03
+X06|PS|Rezipientenpassiv (bekommen/kriegen + Partizip II)|PS01
+X07|MD|Konjunktiv I als Aufforderung und Wunschformel|MD03
+X08|NS|als dass, es sei denn, ohne dass, anstatt dass|NS08,NS09,MD04
+X09|PR|Nominale Präpositionalgefüge (im Rahmen, im Hinblick auf)|PR08
+X10|NS|Relativsätze mit was, wo, wer|NS21
+X11|NS|Konzessive Verallgemeinerung (wie … auch immer, was auch immer)|NS31
+X12|NS|Korrelat da(r)- + dass/zu-Infinitiv|PR10,NS23
+X13|SB|Apposition|KS01,KS03
+X14|PS|Passiv im Konjunktiv II mit Modalverben|PS04,X02
+X15|MD|Infinitiv und Passiv als Aufforderung|MD02,PS09
+X16|VB|haben + zu + Infinitiv (Notwendigkeit)|NS23
