@@ -5,6 +5,7 @@ import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.floatPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
+import androidx.datastore.preferences.core.stringSetPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
@@ -24,6 +25,8 @@ data class UserSettings(
     val llmProvider: String = "none",
     /** API key for the chosen provider; stays in the app's private storage, never in the repository */
     val llmApiKey: String = "",
+    /** generated-sentence frames the learner marked as odd ("verbId:collocationIndex") */
+    val blockedFrames: Set<String> = emptySet(),
 )
 
 class SettingsRepository(private val context: Context) {
@@ -36,6 +39,7 @@ class SettingsRepository(private val context: Context) {
         val autoPlay = booleanPreferencesKey("autoPlay")
         val llm = stringPreferencesKey("llm")
         val llmKey = stringPreferencesKey("llmKey")
+        val blocked = stringSetPreferencesKey("blockedFrames")
     }
 
     val settings: Flow<UserSettings> = context.dataStore.data.map { p ->
@@ -48,6 +52,7 @@ class SettingsRepository(private val context: Context) {
             autoPlayAnswer = p[K.autoPlay] ?: true,
             llmProvider = p[K.llm] ?: "none",
             llmApiKey = p[K.llmKey] ?: "",
+            blockedFrames = p[K.blocked] ?: emptySet(),
         )
     }
 
@@ -57,10 +62,12 @@ class SettingsRepository(private val context: Context) {
                 voiceDefault = p[K.voiceDefault] ?: "system", voiceSecond = p[K.voiceSecond] ?: "system",
                 speechRate = p[K.rate] ?: 1.0f, grammarCheckOnline = p[K.grammar] ?: true,
                 unlockAll = p[K.unlockAll] ?: false, autoPlayAnswer = p[K.autoPlay] ?: true, llmProvider = p[K.llm] ?: "none", llmApiKey = p[K.llmKey] ?: "",
+                blockedFrames = p[K.blocked] ?: emptySet(),
             )
             val n = transform(cur)
             p[K.voiceDefault] = n.voiceDefault; p[K.voiceSecond] = n.voiceSecond; p[K.rate] = n.speechRate
             p[K.grammar] = n.grammarCheckOnline; p[K.unlockAll] = n.unlockAll; p[K.autoPlay] = n.autoPlayAnswer; p[K.llm] = n.llmProvider; p[K.llmKey] = n.llmApiKey
+            p[K.blocked] = n.blockedFrames
         }
     }
 }

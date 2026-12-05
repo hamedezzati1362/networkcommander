@@ -147,13 +147,17 @@ fun PatternDetailScreen(course: Course, patternId: String, go: (Screen) -> Unit)
     val lessonProgress = remember(progressList) { progressList.associateBy { it.lessonId } }
     val pp = prog[p.id]
     val state = pp?.state ?: PatternState.NEW
-    var drilling by remember { mutableStateOf(false) }
+    var drilling by remember { mutableStateOf<String?>(null) }
+    val frontier = frontierOf(course, lessonProgress, settings.unlockAll)
 
     Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(12.dp)) {
-        if (drilling) {
-            val items = remember(p.id) { practiceItemsFor(course, p.id, 12) }
+        drilling?.let { mode ->
+            val items = remember(p.id, mode) {
+                if (mode == "gen") generatedItemsFor(course, p.id, maxOf(frontier, p.order), 10, settings.blockedFrames)
+                else practiceItemsFor(course, p.id, 12)
+            }
             DrillSession(course, items) { }
-            OutlinedButton(onClick = { drilling = false }) { Text("بازگشت به الگو") }
+            OutlinedButton(onClick = { drilling = null }) { Text("بازگشت به الگو") }
             return@Column
         }
         SectionCard(p.nameFa) {
@@ -167,8 +171,12 @@ fun PatternDetailScreen(course: Course, patternId: String, go: (Screen) -> Unit)
                 Text((if (cr.met) "✔ " else "○ ") + "${cr.labelFa}: ${cr.have} / ${cr.need}", color = if (cr.met) Ok else MaterialTheme.colorScheme.onSurface)
             }
             val n = course.bank.itemsOf[p.id].orEmpty().count { it in course.items }
+            if (course.generator.supports(p.id)) {
+                Button(onClick = { drilling = "gen" }, Modifier.fillMaxWidth()) { Text("✨ جمله‌های تازه با همین الگو") }
+                Text("جمله‌ها هر بار با واژه‌هایی که بلدید ساخته می‌شوند؛ گاهی یک واژهٔ تازه (🆕) هم می‌آید.", style = MaterialTheme.typography.bodySmall)
+            }
             if (n > 0) {
-                Button(onClick = { drilling = true }, Modifier.fillMaxWidth()) { Text("تمرین همین الگو ($n تمرین در دوره)") }
+                OutlinedButton(onClick = { drilling = "course" }, Modifier.fillMaxWidth()) { Text("تمرین‌های دوره برای این الگو ($n)") }
                 Text("برای «پاسخ گفتاری» از دکمهٔ میکروفون استفاده کنید.", style = MaterialTheme.typography.bodySmall)
             } else Text("برای این الگو هنوز تمرینی در درس‌های نوشته‌شده نیست.", color = Warn, style = MaterialTheme.typography.bodySmall)
         }
@@ -183,9 +191,56 @@ fun PatternDetailScreen(course: Course, patternId: String, go: (Screen) -> Unit)
     }
 }
 
+/** global index of the furthest lesson the learner has reached (the first one not yet passed) */
+fun frontierOf(course: Course, progress: Map<String, de.trainer.app.data.LessonProgressEntity>, unlockAll: Boolean): Int {
+    val written = course.index.course.lessons.filter { it.isWritten }.sortedBy { it.globalIndex }
+    if (unlockAll) return written.lastOrNull()?.globalIndex ?: 0
+    return (written.firstOrNull { progress[it.id]?.passed != true } ?: written.lastOrNull())?.globalIndex ?: 0
+}
+
+fun generatedItemsFor(course: Course, patternId: String, frontier: Int, count: Int, blocked: Set<String>) =
+    course.generator.generate(patternId, frontier, count, blocked = blocked)
+        .map { course.generator.toPracticeItem(it, course.bank.byId[patternId]?.lessonId ?: "") }
+
+/** today's pattern practice: the patterns the coach picked, 2 sentences each (fresh ones where possible) */
+fun dailyItems(course: Course, prog: Map<String, PatternProgress>, frontier: Int, blocked: Set<String>): List<de.trainer.core.practice.PracticeItem> {
+    val pats = de.trainer.core.patterns.DailyPatternPlan.pick(course.bank, prog, frontier, 8) { id ->
+        course.generator.supports(id) || course.bank.itemsOf[id].orEmpty().any { it in course.items }
+    }
+    return pats.flatMap { p ->
+        val gen = if (course.generator.supports(p.id)) generatedItemsFor(course, p.id, frontier, 2, blocked) else emptyList()
+        gen + practiceItemsFor(course, p.id, 2 - gen.size)
+    }
+}
+
 /** practice items linked to a pattern, items with this pattern alone first (most focused), shuffled */
 fun practiceItemsFor(course: Course, patternId: String, limit: Int) =
     course.bank.itemsOf[patternId].orEmpty().mapNotNull { course.items[it] }
         .shuffled()
         .sortedBy { course.bank.itemPatterns[it.id].orEmpty().size }
         .take(limit)
+
+/** The coach's daily session: weakest taught patterns first, fresh sentences, mastered ones for upkeep. */
+@Composable
+fun DailyPatternScreen(course: Course) {
+    val c = LocalContext.current.container
+    val prog by c.patternProgress.collectAsState()
+    val settings by c.settings.settings.collectAsState(initial = UserSettings())
+    val progressList by c.progress.allProgress.collectAsState(initial = emptyList())
+    val lessonProgress = remember(progressList) { progressList.associateBy { it.lessonId } }
+    var round by remember { mutableStateOf(0) }
+    Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(12.dp)) {
+        SectionCard("امروز") {
+            Text("مربی الگوهایی را انتخاب می‌کند که هنوز مسلط نشده‌اید یا لغزیده‌اند، و چند الگوی مسلط برای نگهداری. " +
+                "جمله‌ها با واژه‌های خودتان ساخته می‌شوند.", style = MaterialTheme.typography.bodySmall)
+            PatternSummaryLine(course.bank.patterns.filter { it.order <= frontierOf(course, lessonProgress, settings.unlockAll) }, prog)
+        }
+        // computed once per round, so answering (which changes the progress) does not reshuffle the session
+        val items = remember(round, prog.isNotEmpty()) {
+            dailyItems(course, prog, frontierOf(course, lessonProgress, settings.unlockAll), settings.blockedFrames)
+        }
+        if (items.isEmpty()) Text("هنوز الگویی برای تمرین نیست؛ اول درس اول را شروع کنید.")
+        else DrillSession(course, items) { }
+        OutlinedButton(onClick = { round++ }) { Text("دور تازه") }
+    }
+}

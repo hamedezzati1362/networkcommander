@@ -53,6 +53,11 @@ class ProgressRepository(private val dao: ProgressDao, private val fsrs: Fsrs = 
             val streak = old.streak + 1
             dao.upsertError(old.copy(streak = streak, resolved = streak >= RESOLVE_STREAK, lastSeenMs = now))
         }
+        // implicit vocabulary: a new word used correctly in a generated sentence enters the word reviews
+        if (result.isCorrect && p.newWordIds.isNotEmpty()) {
+            val due = now + Fsrs.DAY_MS
+            dao.insertCardsIfAbsent(p.newWordIds.map { CardEntity("vocab:$it", CardKind.VOCAB.name, it, p.lessonId, 0.0, 0.0, 0, 0, 0, due) })
+        }
         // spaced repetition: a wrong item becomes an ERROR card; known cards are rescheduled
         val cardId = "item:${p.id}"
         val existing = dao.card(cardId)?.toCard()
@@ -105,11 +110,11 @@ class ProgressRepository(private val dao: ProgressDao, private val fsrs: Fsrs = 
     }
 
     /** Mastery of every bank pattern, re-derived from the whole answer history whenever it changes. */
-    fun patternProgress(bank: PatternBank): Flow<Map<String, PatternProgress>> =
+    fun patternProgress(bank: PatternBank, patternsOf: (String) -> List<String>): Flow<Map<String, PatternProgress>> =
         combine(dao.answers(), dao.openErrorItemIds()) { rows, open ->
             PatternMastery.compute(
                 bank, rows.map { Answer(it.itemId, it.correct, it.viaSpeech, it.timestampMs) }, open.toSet(),
-                TimeZone.getDefault().getOffset(System.currentTimeMillis()).toLong(),
+                TimeZone.getDefault().getOffset(System.currentTimeMillis()).toLong(), patternsOf,
             )
         }.flowOn(Dispatchers.Default)
 

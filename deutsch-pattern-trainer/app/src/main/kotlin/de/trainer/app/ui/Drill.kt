@@ -157,6 +157,9 @@ fun PracticeCard(course: Course, p: PracticeItem, testMode: Boolean, key: String
                 if (h.any { it in 'ا'..'ی' }) Text(h) else GermanText(h, key = "hint-$key", showIcon = false)
             }
         }
+        if (p.glosses.isNotEmpty()) Column {
+            p.glosses.forEach { g -> Text(g, style = MaterialTheme.typography.bodySmall, color = if (g.startsWith("🆕")) Brand else MaterialTheme.colorScheme.onSurfaceVariant) }
+        }
         if (p.preferSpeech && result == null) Text("🎙 این تمرین شفاهی است: کل جمله را بلند بگویید.", style = MaterialTheme.typography.labelMedium, color = Brand)
         Spacer(Modifier.height(6.dp))
 
@@ -203,6 +206,12 @@ fun PracticeCard(course: Course, p: PracticeItem, testMode: Boolean, key: String
 
         result?.let { r ->
             FeedbackPanel(p, r, testMode, viaSpeech, answer, key)
+            course.generator.frameKey(p.id)?.let { frame ->
+                TextButton(onClick = {
+                    scope.launch { c.settings.update { s -> s.copy(blockedFrames = s.blockedFrames + frame) } }
+                    onDone(true)
+                }) { Text("🚩 این جمله عجیب است؛ دیگر نشان نده") }
+            }
             Button(onClick = { onDone(r.isCorrect) }, modifier = Modifier.fillMaxWidth()) { Text("ادامه") }
         }
     }
@@ -237,5 +246,6 @@ private fun kindTitle(p: PracticeItem) = when (p.kind) {
     "errors" -> "شکار خطا"
     "reading" -> "پرسش متن"
     "mastery" -> "آزمون تسلط"
+    "generated" -> "جملهٔ تازه با الگو"
     else -> p.kind
 }

@@ -30,6 +30,16 @@ import kotlinx.coroutines.launch
 /** Content loaded once: course index, planner, checker, item registry. */
 class Course(val index: CourseIndex, val bank: de.trainer.core.patterns.PatternBank) {
     val planner = LessonPlanner(index)
+    /** fresh sentences for a pattern from the learner's own vocabulary */
+    val generator by lazy { de.trainer.core.gen.SentenceGenerator(index, bank) }
+
+    /** a practice item by id: from the course, or rebuilt from a generated id */
+    fun item(id: String): PracticeItem? = items[id] ?: generator.fromId(id)?.let { g ->
+        generator.toPracticeItem(g, g.patternIds.firstNotNullOfOrNull { bank.byId[it]?.lessonId } ?: "")
+    }
+
+    fun patternsOfItem(id: String): List<String> = if (id.startsWith("gen:")) generator.patternsOfId(id) else bank.itemPatterns[id].orEmpty()
+
     val checker = AnswerChecker(index.course.matching)
     /** every practice item of every written lesson by id — used by reviews and the error book */
     val items: Map<String, PracticeItem> by lazy {
@@ -61,14 +71,14 @@ class AppContainer(context: Context) {
 
     /** per-pattern mastery, shared by every screen (one computation per change of the answer history) */
     val patternProgress: kotlinx.coroutines.flow.StateFlow<Map<String, de.trainer.core.patterns.PatternProgress>> by lazy {
-        kotlinx.coroutines.flow.flow { emitAll(progress.patternProgress(course.await().bank)) }
+        kotlinx.coroutines.flow.flow { val c = course.await(); emitAll(progress.patternProgress(c.bank, c::patternsOfItem)) }
             .stateIn(scope, kotlinx.coroutines.flow.SharingStarted.Eagerly, emptyMap())
     }
 
     val course: Deferred<Course> = scope.async(Dispatchers.IO) {
         val idx = context.assets.open("content/german_course.content.json").use { CourseIndex(CourseLoader.parse(it)) }
         val bank = context.assets.open("content/pattern_bank.json").use { de.trainer.core.patterns.PatternBank.parse(it) }
-        Course(idx, bank).also { c -> scope.launch { c.items.size } } // warm the registry in the background
+        Course(idx, bank).also { c -> scope.launch { c.items.size; c.generator.frames.size } } // warm up in the background
     }
 
     init {

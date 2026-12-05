@@ -72,7 +72,7 @@ private fun ReviewCard(course: Course, card: Card, onNext: () -> Unit) {
     val scope = rememberCoroutineScope()
     when (card.kind) {
         CardKind.ERROR, CardKind.ITEM -> {
-            val p = course.items[card.refId]
+            val p = course.item(card.refId)
             if (p == null) { LaunchedEffect(card.id) { onNext() }; return }
             PracticeCard(course, p, testMode = false, key = "rev-${card.id}") { onNext() }
         }
@@ -86,6 +86,22 @@ private fun ReviewCard(course: Course, card: Card, onNext: () -> Unit) {
             }
         }
         CardKind.PATTERN -> {
+            // a fresh sentence with the same structure (new words each review) when the generator covers it
+            val settings by c.settings.settings.collectAsState(initial = de.trainer.app.data.UserSettings())
+            val fresh = remember(card.id) {
+                val frontier = course.index.lessonsById[card.lessonId]?.globalIndex ?: 0
+                course.bank.forLessonPattern(card.refId).firstNotNullOfOrNull { bp ->
+                    course.generator.generate(bp.id, frontier, 1, blocked = settings.blockedFrames).firstOrNull()
+                        ?.let { course.generator.toPracticeItem(it, card.lessonId) }
+                }
+            }
+            if (fresh != null) {
+                PracticeCard(course, fresh, testMode = false, key = "rev-${card.id}") { ok ->
+                    scope.launch { c.progress.reviewCard(card, ok, false, false) }
+                    onNext()
+                }
+                return
+            }
             val pat = course.index.lessonsById[card.lessonId]?.patterns?.firstOrNull { it.id == card.refId }
             val ex = pat?.examples?.randomOrNull()
             if (pat == null || ex == null) { LaunchedEffect(card.id) { onNext() }; return }
@@ -140,7 +156,7 @@ fun ErrorBookScreen(course: Course) {
     var drilling by remember { mutableStateOf(false) }
     Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(12.dp)) {
         if (drilling) {
-            val items = remember { open.mapNotNull { course.items[it.itemId] } }
+            val items = remember { open.mapNotNull { course.item(it.itemId) } }
             DrillSession(course, items) { }
             OutlinedButton(onClick = { drilling = false }) { Text("بازگشت به فهرست") }
             return@Column

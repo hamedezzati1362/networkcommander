@@ -26,6 +26,9 @@ data class PracticeItem(
     val hint: String? = null,
     /** oral drill: the microphone is the primary input */
     val preferSpeech: Boolean = false,
+    /** "hören = شنیدن" lines shown with generated sentences (🆕 marks a word the learner meets for the first time) */
+    val glosses: List<String> = emptyList(),
+    val newWordIds: List<String> = emptyList(),
 ) {
     val id get() = item.id
     val expected get() = item.answer.primary

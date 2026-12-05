@@ -46,11 +46,14 @@ object PatternMastery {
         answers: List<Answer>,
         openErrorItems: Set<String>,
         dayOffsetMs: Long = 0,
+        /** item id -> patterns; generated items ("gen:…") are resolved by the sentence generator */
+        patternsOf: (String) -> List<String> = { bank.itemPatterns[it].orEmpty() },
     ): Map<String, PatternProgress> {
         val perPattern = HashMap<String, MutableList<Answer>>()
-        for (a in answers) for (p in bank.itemPatterns[a.itemId].orEmpty()) perPattern.getOrPut(p) { mutableListOf() } += a
+        val cache = HashMap<String, List<String>>()
+        for (a in answers) for (p in cache.getOrPut(a.itemId) { patternsOf(a.itemId) }) perPattern.getOrPut(p) { mutableListOf() } += a
         val openPerPattern = HashMap<String, Int>()
-        for (i in openErrorItems) for (p in bank.itemPatterns[i].orEmpty()) openPerPattern.merge(p, 1, Int::plus)
+        for (i in openErrorItems) for (p in cache.getOrPut(i) { patternsOf(i) }) openPerPattern.merge(p, 1, Int::plus)
 
         return bank.patterns.associate { p ->
             val list = perPattern[p.id].orEmpty().sortedBy { it.timestampMs }

@@ -48,6 +48,7 @@ fun HomeScreen(course: Course, go: (Screen) -> Unit) {
                     OutlinedButton(onClick = { go(Screen.Review) }) { Text("مرور ($due)") }
                     OutlinedButton(onClick = { go(Screen.Errors) }) { Text("دفتر خطا ($errors)") }
                 }
+                Button(onClick = { go(Screen.DailyPatterns) }, Modifier.fillMaxWidth()) { Text("🎯 تمرین روزانهٔ الگوها") }
                 OutlinedButton(onClick = { go(Screen.Patterns()) }, Modifier.fillMaxWidth()) { Text("🗺 نقشهٔ الگوها") }
                 PatternSummaryLine(course.bank.patterns, prog)
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {

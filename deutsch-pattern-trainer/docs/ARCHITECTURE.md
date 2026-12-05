@@ -30,6 +30,12 @@ assets/content/german_course.content.json ──► CourseLoader ──► Cours
 * `PatternMastery` (core) derives the state of each pattern from the raw answer history — nothing is stored, so rule changes re-evaluate the past. MASTERED = ≥4 different sentences correct, on ≥3 different days, ≥1 spoken, ≥80 % of the last 10 answers, no open error. Once mastered, a later slip makes it SHAKY (needs review).
 * UI: «نقشهٔ الگوها» (by term, filter by state), pattern detail (examples, checklist of what is missing, targeted drill), the lesson intro lists the structures the lesson introduces.
 
+## Sentence generator (fresh sentences, implicit vocabulary)
+* `SentenceGenerator` (core) takes the course's verb collocations (705 natural verb + complement frames such as "Musik hören", "früh aufstehen") and rebuilds them with grammar only: person, tense (Präsens, Perfekt, Präteritum, Futur), modal verbs, questions, imperative, würde, kein-negation, time-first inversion, weil/dass/ob clauses. `VerbForms` conjugates from the vocabulary data (3rd person, Präteritum, Partizip II, auxiliary, separable prefix) plus a small table of irregular paradigms; unit-tested.
+* Words come from lessons the learner has reached; about one sentence in four may bring one word from the next two lessons (🆕, with gloss). Answering it correctly adds the word to the word reviews.
+* Generated ids encode every choice (`gen:PERF:<verbId>:<collocation>:<person>:<modal>`): items are rebuilt from the id for the error book and reviews, and count for their pattern's mastery. A learner can block an odd sentence (🚩).
+* Used by: pattern detail («جمله‌های تازه»), the daily pattern session (`DailyPatternPlan`: shaky → least mastered → taught-but-new → a few mastered for upkeep), and PATTERN review cards (a new sentence each review instead of the same example).
+
 ## Why substitution drills are rewritten at runtime
 The content often stores the cue already inflected (`[dem Lehrer]`), so the drill required no decision. `PracticeBuilder.baseFormCue` turns it back into a base form using the course vocabulary (`(der Lehrer)`, `(arbeiten)`, `(warm)`, `d- + Stuhl`), forcing article, case and conjugation choices. Items with no decision left become oral drills. Current content: 696 of 1209 substitution items require a decision.
 

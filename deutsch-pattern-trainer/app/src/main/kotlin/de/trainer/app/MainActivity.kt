@@ -56,6 +56,7 @@ sealed interface Screen {
     data class Exam(val termId: String) : Screen
     data class Patterns(val termId: String? = null) : Screen
     data class PatternDetail(val patternId: String) : Screen
+    data object DailyPatterns : Screen
 }
 
 class MainActivity : ComponentActivity() {
@@ -117,6 +118,7 @@ fun AppRoot() {
                 is Screen.Exam -> ExamScreen(c, screen.termId)
                 is Screen.Patterns -> PatternMapScreen(c, screen.termId, ::go)
                 is Screen.PatternDetail -> PatternDetailScreen(c, screen.patternId, ::go)
+                Screen.DailyPatterns -> de.trainer.app.ui.DailyPatternScreen(c)
             }
         }
     }
@@ -133,4 +135,5 @@ private fun titleOf(s: Screen, c: Course?): String = when (s) {
     is Screen.Exam -> "آزمون پایان ترم ${s.termId}"
     is Screen.Patterns -> "نقشهٔ الگوها"
     is Screen.PatternDetail -> "الگو ${s.patternId}"
+    Screen.DailyPatterns -> "تمرین روزانهٔ الگوها"
 }

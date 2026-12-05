@@ -319,6 +319,8 @@ data class VocabEntry(
     val participleII: String? = null,
     val auxiliary: String? = null,
     val government: String? = null,
+    /** r regular, s strong, m mixed, t separable, u inseparable, mod modal */
+    val verbFlags: List<String> = emptyList(),
     // adjectives
     val comparative: String? = null,
     val superlative: String? = null,
