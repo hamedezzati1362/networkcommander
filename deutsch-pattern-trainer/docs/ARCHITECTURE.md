@@ -25,6 +25,11 @@ assets/content/german_course.content.json ──► CourseLoader ──► Cours
 3. **Mastery test** (test mode, weighted) passes → the lesson's new words and patterns become VOCAB/PATTERN cards due tomorrow; the next lesson unlocks.
 4. **Review** replays due cards: items as the original exercise, words as fa→de recall (typed or spoken), patterns as “say this sentence”.
 
+## Pattern bank and per-pattern mastery
+* `assets/content/pattern_bank.json` (built by `content/pattern_bank/build_bank.py` from `pattern_bank.src.psv`) lists every sentence structure of the course (386 in v1) and links each of the ~8,500 practice items to the patterns it exercises (by grammar topic + formula words).
+* `PatternMastery` (core) derives the state of each pattern from the raw answer history — nothing is stored, so rule changes re-evaluate the past. MASTERED = ≥4 different sentences correct, on ≥3 different days, ≥1 spoken, ≥80 % of the last 10 answers, no open error. Once mastered, a later slip makes it SHAKY (needs review).
+* UI: «نقشهٔ الگوها» (by term, filter by state), pattern detail (examples, checklist of what is missing, targeted drill), the lesson intro lists the structures the lesson introduces.
+
 ## Why substitution drills are rewritten at runtime
 The content often stores the cue already inflected (`[dem Lehrer]`), so the drill required no decision. `PracticeBuilder.baseFormCue` turns it back into a base form using the course vocabulary (`(der Lehrer)`, `(arbeiten)`, `(warm)`, `d- + Stuhl`), forcing article, case and conjugation choices. Items with no decision left become oral drills. Current content: 696 of 1209 substitution items require a decision.
 

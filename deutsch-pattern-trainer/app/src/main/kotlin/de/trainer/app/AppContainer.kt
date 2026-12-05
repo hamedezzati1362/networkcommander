@@ -23,10 +23,12 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.async
 import kotlinx.coroutines.flow.collectLatest
+import kotlinx.coroutines.flow.emitAll
+import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 
 /** Content loaded once: course index, planner, checker, item registry. */
-class Course(val index: CourseIndex) {
+class Course(val index: CourseIndex, val bank: de.trainer.core.patterns.PatternBank) {
     val planner = LessonPlanner(index)
     val checker = AnswerChecker(index.course.matching)
     /** every practice item of every written lesson by id — used by reviews and the error book */
@@ -57,9 +59,16 @@ class AppContainer(context: Context) {
     private val llmRouter = de.trainer.app.ai.LlmRouter()
     val ai = AiServices(grammar = LanguageToolChecker(), llm = llmRouter)
 
+    /** per-pattern mastery, shared by every screen (one computation per change of the answer history) */
+    val patternProgress: kotlinx.coroutines.flow.StateFlow<Map<String, de.trainer.core.patterns.PatternProgress>> by lazy {
+        kotlinx.coroutines.flow.flow { emitAll(progress.patternProgress(course.await().bank)) }
+            .stateIn(scope, kotlinx.coroutines.flow.SharingStarted.Eagerly, emptyMap())
+    }
+
     val course: Deferred<Course> = scope.async(Dispatchers.IO) {
         val idx = context.assets.open("content/german_course.content.json").use { CourseIndex(CourseLoader.parse(it)) }
-        Course(idx).also { c -> scope.launch { c.items.size } } // warm the registry in the background
+        val bank = context.assets.open("content/pattern_bank.json").use { de.trainer.core.patterns.PatternBank.parse(it) }
+        Course(idx, bank).also { c -> scope.launch { c.items.size } } // warm the registry in the background
     }
 
     init {

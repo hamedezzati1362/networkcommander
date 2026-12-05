@@ -104,9 +104,15 @@ interface ProgressDao {
     suspend fun errorStats(): List<KindCount>
     @Query("SELECT topicIds AS kinds, COUNT(*) AS n FROM attempt WHERE correct = 0 AND topicIds != '' GROUP BY topicIds ORDER BY n DESC LIMIT 20")
     suspend fun topicErrorStats(): List<KindCount>
+
+    @Query("SELECT itemId, correct, viaSpeech, timestampMs FROM attempt") fun answers(): Flow<List<AnswerRow>>
+    @Query("SELECT itemId FROM error_entry WHERE resolved = 0") fun openErrorItemIds(): Flow<List<String>>
 }
 
 data class KindCount(val kinds: String, val n: Int)
+
+/** the columns per-pattern mastery needs from the answer history */
+data class AnswerRow(val itemId: String, val correct: Boolean, val viaSpeech: Boolean, val timestampMs: Long)
 
 @Database(
     entities = [AttemptEntity::class, ErrorEntity::class, CardEntity::class, LessonProgressEntity::class],

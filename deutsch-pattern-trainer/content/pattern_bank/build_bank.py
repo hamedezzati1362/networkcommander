@@ -2,8 +2,13 @@
 """Builds the pattern bank from pattern_bank.src.psv + topics_new.psv.
 
 Outputs
-  pattern_bank.v1.json   - the bank (patterns, new topics, mapping of lesson patterns)
-  ../../docs/Pattern_Bank.md - review table by term and grammar family
+  app/src/main/assets/content/pattern_bank.json - the bank as the app reads it (patterns, new topics,
+                         lesson-pattern mapping, item -> pattern mapping)
+  docs/Pattern_Bank.md - review table by term and grammar family
+
+Item mapping: every exercise / mastery / error-hunt item of a written lesson is linked, for each of its
+grammar topics, to the bank pattern of that topic (introduced at or before the lesson) whose formula
+words best match the item's answer. The app derives per-pattern mastery from the answers to these items.
 
 Mapping: each existing lesson pattern (mode = introduced) is compared with the bank patterns of
 the topics its lesson introduces or deepens (word overlap of formula + examples). Below the
@@ -99,6 +104,51 @@ for l in course["lessons"]:
         entry = {"lessonPatternId": p["id"], "lessonId": l["id"], "formula": p.get("formula", ""), "bankIds": best}
         (mapping if best else chunks).append(entry)
 
+# ---- map practice items to bank patterns -----------------------------------------------------------
+def toks(s):
+    return set(re.findall(r"[a-zäöüß]+", s.lower()))
+
+
+bank_tok = {b["id"]: (toks(b["formula"]), toks(" ".join(b["examples"]))) for b in bank}
+by_topic = collections.defaultdict(list)
+for b in bank:
+    by_topic[b["topicId"]].append(b)
+
+
+def lesson_items(l):
+    ex = l.get("exercises") or {}
+    for blocks in ex.values():
+        for bl in blocks:
+            for it in bl.get("items", []) + bl.get("steps", []):
+                yield it["id"], it.get("answer", {}).get("primary", ""), it.get("topicIds", [])
+    for p in l.get("patterns", []):
+        for it in p.get("transformations", []):
+            yield it["id"], it.get("answer", {}).get("primary", ""), it.get("topicIds", [])
+    for ce in l.get("commonErrors", []):
+        yield ce["id"], ce.get("right", ""), ce.get("topicIds", [])
+    for sec in (l.get("mastery") or {}).get("sections", []):
+        for it in sec.get("items", []):
+            yield it["id"], it.get("answer", {}).get("primary", ""), it.get("topicIds", [])
+
+
+item_patterns = {}
+for l in course["lessons"]:
+    if l["status"] != "written":
+        continue
+    for iid, ans, tids in lesson_items(l):
+        at = toks(ans)
+        chosen = []
+        for t in tids:
+            cands = [b for b in by_topic.get(t, []) if b["order"] <= l["globalIndex"]]
+            if not cands:
+                continue
+            def score(b):
+                f, e = bank_tok[b["id"]]
+                return (len(f & at) + 0.1 * len(e & at), b["lessonId"] == l["id"], b["order"], b["id"])
+            chosen.append(max(cands, key=score)["id"])
+        if chosen:
+            item_patterns[iid] = sorted(set(chosen))
+
 out = {
     "version": "1.0.0",
     "note": "Sentence-structure patterns of German, A1.1-C1.2. Chunks (fixed phrases) are not counted here.",
@@ -106,8 +156,11 @@ out = {
     "patterns": bank,
     "lessonPatternMapping": mapping,
     "lessonPatternChunks": chunks,
+    "itemPatterns": item_patterns,
 }
-json.dump(out, open(os.path.join(HERE, "pattern_bank.v1.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+ROOT = os.path.join(HERE, "..", "..")
+json.dump(out, open(os.path.join(ROOT, "app", "src", "main", "assets", "content", "pattern_bank.json"), "w", encoding="utf-8"),
+          ensure_ascii=False, separators=(",", ":"))
 
 # ---- review document --------------------------------------------------------------------------
 term_order = [t["id"] for t in sorted(course["terms"], key=lambda t: t["order"])]
@@ -138,8 +191,11 @@ for t in term_order:
         mark = "" if mapped_bank[b["id"]] or not any(l["termId"] == t and l["status"] == "written" for l in course["lessons"]) else " ⚠"
         md.append(f"| {b['id']}{mark} | {b['lessonId'].split('-')[-1]} | {b['formula'].replace('|', '/')} | {b['examples'][0]} | {b['nameFa']} |")
 md += ["", "⚠ = الگو در بانک هست ولی درس‌های نوشته‌شدهٔ همان ترم آن را تمرین نمی‌دهند (کمبود محتوا)."]
-open(os.path.join(HERE, "..", "..", "docs", "Pattern_Bank.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
+open(os.path.join(ROOT, "docs", "Pattern_Bank.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
 
 print(f"bank {len(bank)} | per term", {t: len(by_term[t]) for t in term_order})
 print(f"lesson patterns mapped {len(mapping)}, chunks {len(chunks)} | topics without pattern {missing_topics}")
+practised = collections.Counter(i for v in item_patterns.values() for i in v)
+written_bank = [b for b in bank if b["termId"] in ("A1.1", "A1.2", "A2.1", "A2.2")]
+print(f"items mapped {len(item_patterns)} | written-term patterns with practice items {sum(1 for b in written_bank if practised[b['id']])}/{len(written_bank)}")
 print("written-term bank patterns not practised:", sum(1 for b in bank if b['termId'] in ('A1.1','A1.2','A2.1','A2.2') and not mapped_bank[b['id']]))

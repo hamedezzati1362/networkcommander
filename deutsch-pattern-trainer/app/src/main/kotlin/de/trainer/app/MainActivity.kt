@@ -37,6 +37,8 @@ import de.trainer.app.ui.ErrorBookScreen
 import de.trainer.app.ui.ExamScreen
 import de.trainer.app.ui.HomeScreen
 import de.trainer.app.ui.LessonScreen
+import de.trainer.app.ui.PatternDetailScreen
+import de.trainer.app.ui.PatternMapScreen
 import de.trainer.app.ui.ReviewScreen
 import de.trainer.app.ui.SettingsScreen
 import de.trainer.app.ui.TermScreen
@@ -52,6 +54,8 @@ sealed interface Screen {
     data object Voices : Screen
     data object Settings : Screen
     data class Exam(val termId: String) : Screen
+    data class Patterns(val termId: String? = null) : Screen
+    data class PatternDetail(val patternId: String) : Screen
 }
 
 class MainActivity : ComponentActivity() {
@@ -105,12 +109,14 @@ fun AppRoot() {
             when (screen) {
                 Screen.Home -> HomeScreen(c, ::go)
                 is Screen.Term -> TermScreen(c, screen.termId, ::go)
-                is Screen.Lesson -> LessonScreen(c, screen.lessonId) { next -> stack[stack.lastIndex] = Screen.Lesson(next) }
+                is Screen.Lesson -> LessonScreen(c, screen.lessonId, ::go) { next -> stack[stack.lastIndex] = Screen.Lesson(next) }
                 Screen.Review -> ReviewScreen(c)
                 Screen.Errors -> ErrorBookScreen(c)
                 Screen.Voices -> VoicesScreen()
                 Screen.Settings -> SettingsScreen(c)
                 is Screen.Exam -> ExamScreen(c, screen.termId)
+                is Screen.Patterns -> PatternMapScreen(c, screen.termId, ::go)
+                is Screen.PatternDetail -> PatternDetailScreen(c, screen.patternId, ::go)
             }
         }
     }
@@ -125,4 +131,6 @@ private fun titleOf(s: Screen, c: Course?): String = when (s) {
     Screen.Voices -> "صداهای آلمانی"
     Screen.Settings -> "تنظیمات"
     is Screen.Exam -> "آزمون پایان ترم ${s.termId}"
+    is Screen.Patterns -> "نقشهٔ الگوها"
+    is Screen.PatternDetail -> "الگو ${s.patternId}"
 }

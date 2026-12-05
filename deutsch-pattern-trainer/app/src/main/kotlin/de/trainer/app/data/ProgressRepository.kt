@@ -8,7 +8,15 @@ import de.trainer.core.practice.PracticeItem
 import de.trainer.core.srs.Card
 import de.trainer.core.srs.CardKind
 import de.trainer.core.srs.Fsrs
+import de.trainer.core.patterns.Answer
+import de.trainer.core.patterns.PatternBank
+import de.trainer.core.patterns.PatternMastery
+import de.trainer.core.patterns.PatternProgress
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.flowOn
+import java.util.TimeZone
 
 /**
  * The coach: records every answer, keeps the error book, schedules reviews (FSRS),
@@ -95,6 +103,15 @@ class ProgressRepository(private val dao: ProgressDao, private val fsrs: Fsrs = 
         val prev = index.course.lessons.filter { it.globalIndex < lesson.globalIndex }.maxByOrNull { it.globalIndex } ?: return true
         return progress[prev.id]?.passed == true
     }
+
+    /** Mastery of every bank pattern, re-derived from the whole answer history whenever it changes. */
+    fun patternProgress(bank: PatternBank): Flow<Map<String, PatternProgress>> =
+        combine(dao.answers(), dao.openErrorItemIds()) { rows, open ->
+            PatternMastery.compute(
+                bank, rows.map { Answer(it.itemId, it.correct, it.viaSpeech, it.timestampMs) }, open.toSet(),
+                TimeZone.getDefault().getOffset(System.currentTimeMillis()).toLong(),
+            )
+        }.flowOn(Dispatchers.Default)
 
     suspend fun errorStats() = dao.errorStats()
     suspend fun topicErrorStats() = dao.topicErrorStats()

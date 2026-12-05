@@ -24,6 +24,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -47,7 +48,7 @@ import de.trainer.core.practice.ProductionReport
 import kotlinx.coroutines.launch
 
 @Composable
-fun LessonScreen(course: Course, lessonId: String, onOpenLesson: (String) -> Unit) {
+fun LessonScreen(course: Course, lessonId: String, go: (de.trainer.app.Screen) -> Unit, onOpenLesson: (String) -> Unit) {
     val lesson = course.index.lessonsById[lessonId] ?: return
     val c = LocalContext.current.container
     val steps = remember(lessonId) { course.planner.plan(lesson) }
@@ -69,7 +70,7 @@ fun LessonScreen(course: Course, lessonId: String, onOpenLesson: (String) -> Uni
             Spacer(Modifier.height(8.dp))
             Text(step.titleFa, style = MaterialTheme.typography.titleLarge, color = Brand)
             when (step) {
-                is LessonStep.Intro -> IntroStep(step.lesson)
+                is LessonStep.Intro -> { IntroStep(step.lesson); LessonBankPatterns(course, step.lesson, go) }
                 is LessonStep.Patterns -> PatternsStep(step.lesson)
                 is LessonStep.Drill -> DrillSession(course, step.items) { }
                 is LessonStep.Dialogues -> { DialoguesStep(course, step.lesson); PartnerChat(course, step.lesson) }
@@ -85,6 +86,18 @@ fun LessonScreen(course: Course, lessonId: String, onOpenLesson: (String) -> Uni
                 if (stepIndex < steps.lastIndex) Button(onClick = { stepIndex++ }) { Text("مرحلهٔ بعد: ${steps[stepIndex + 1].titleFa}") }
             }
         }
+    }
+}
+
+/** the structures (bank patterns) this lesson introduces, with the learner's mastery */
+@Composable
+private fun LessonBankPatterns(course: Course, lesson: Lesson, go: (de.trainer.app.Screen) -> Unit) {
+    val list = course.bank.ofLesson(lesson.id)
+    if (list.isEmpty()) return
+    val prog by LocalContext.current.container.patternProgress.collectAsState()
+    SectionCard("ساختارهای جدید این درس (${list.size})") {
+        Text("هر کدام را لمس کنید تا جزئیات و وضعیت تسلط‌تان را ببینید.", style = MaterialTheme.typography.bodySmall)
+        list.forEach { p -> PatternRow(course, p, prog[p.id]) { go(de.trainer.app.Screen.PatternDetail(p.id)) } }
     }
 }
 

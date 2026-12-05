@@ -34,6 +34,7 @@ fun HomeScreen(course: Course, go: (Screen) -> Unit) {
     val settings by c.settings.settings.collectAsState(initial = UserSettings())
     val due by remember { c.progress.dueCount() }.collectAsState(initial = 0)
     val errors by c.progress.openErrorCount.collectAsState(initial = 0)
+    val prog by c.patternProgress.collectAsState()
     val idx = course.index
     val next = idx.course.lessons.filter { it.isWritten }.sortedBy { it.globalIndex }.firstOrNull { progress[it.id]?.passed != true }
 
@@ -47,6 +48,8 @@ fun HomeScreen(course: Course, go: (Screen) -> Unit) {
                     OutlinedButton(onClick = { go(Screen.Review) }) { Text("مرور ($due)") }
                     OutlinedButton(onClick = { go(Screen.Errors) }) { Text("دفتر خطا ($errors)") }
                 }
+                OutlinedButton(onClick = { go(Screen.Patterns()) }, Modifier.fillMaxWidth()) { Text("🗺 نقشهٔ الگوها") }
+                PatternSummaryLine(course.bank.patterns, prog)
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     OutlinedButton(onClick = { go(Screen.Voices) }) { Text("🔊 صداها") }
                     OutlinedButton(onClick = { go(Screen.Settings) }) { Text("⚙ تنظیمات") }
@@ -79,7 +82,14 @@ fun TermScreen(course: Course, termId: String, go: (Screen) -> Unit) {
     val progress = remember(progressList) { progressList.associateBy { it.lessonId } }
     val settings by c.settings.settings.collectAsState(initial = UserSettings())
     val lessons = course.index.lessonsOf(termId)
+    val prog by c.patternProgress.collectAsState()
     LazyColumn(Modifier.fillMaxWidth().padding(12.dp)) {
+        item {
+            SectionCard("الگوهای ترم $termId") {
+                PatternSummaryLine(course.bank.ofTerm(termId), prog)
+                OutlinedButton(onClick = { go(Screen.Patterns(termId)) }) { Text("نقشهٔ الگوهای این ترم") }
+            }
+        }
         items(lessons) { l ->
             val open = c.progress.isUnlocked(course.index, l, progress, settings.unlockAll)
             val p = progress[l.id]
