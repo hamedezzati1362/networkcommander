@@ -180,6 +180,8 @@ data class ExerciseBlock(
     val frame: String? = null,
     val base: String? = null,
     val patternRef: String? = null,
+    /** what to do in this block (expansion blocks) */
+    val taskFa: String = "",
     val items: List<ExerciseItem> = emptyList(),
     val steps: List<ExerciseItem> = emptyList(),
     // production (free) blocks

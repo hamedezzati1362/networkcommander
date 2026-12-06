@@ -5,6 +5,8 @@ import de.trainer.core.content.CourseIndex
 import de.trainer.core.content.CourseLoader
 import de.trainer.core.practice.LessonPlanner
 import de.trainer.core.practice.LessonStep
+import de.trainer.core.practice.ExerciseGuide
+import de.trainer.core.practice.sections
 import de.trainer.core.practice.PracticeBuilder
 import de.trainer.core.practice.PracticeMode
 import de.trainer.core.practice.ProductionEvaluator
@@ -49,6 +51,30 @@ class CourseContentTest {
         val at = index.course.vocabulary.first { it.lemma == "Paradeiser" }
         assertEquals("Tomate", at.standardDe)
         assertTrue(de.trainer.core.practice.VocabPractice(index).question(at).contains("اتریشی"))
+    }
+
+    @Test fun everyLessonSplitsIntoClearSections() {
+        val planner = LessonPlanner(index)
+        for (lesson in index.course.lessons.filter { it.isWritten }) {
+            val secs = planner.sections(lesson)
+            // nothing from the plan gets lost, and sections come in the fixed order
+            assertEquals(planner.plan(lesson).map { it.key }.toSet(), secs.flatMap { s -> s.parts.map { it.key } }.toSet(), lesson.id)
+            val order = listOf("start", "words", "patterns", "practice", "use", "test")
+            assertEquals(secs.map { it.key }, order.filter { k -> secs.any { it.key == k } }, lesson.id)
+            secs.forEach { s -> assertTrue(s.whatFa.isNotBlank() && s.howFa.isNotEmpty() && s.parts.isNotEmpty(), "${lesson.id}/${s.key}") }
+            // every exercise explains itself with a worked example from its own items
+            secs.flatMap { it.parts }.filter { it.step is LessonStep.Drill }.forEach { p ->
+                val g = p.guide!!
+                assertTrue(g.howFa.isNotEmpty() && g.example != null && g.example!!.answer.isNotBlank(), "${lesson.id}/${p.key}")
+            }
+            // every question carries a plain instruction
+            planner.plan(lesson).filterIsInstance<LessonStep.Drill>().flatMap { it.items }
+                .forEach { assertTrue(ExerciseGuide.instruction(it).isNotBlank()) }
+        }
+        // transformation tasks reach the question (e.g. "حال ← Perfekt")
+        val tr = index.course.lessons.filter { it.isWritten }.flatMap { planner.plan(it) }
+            .filterIsInstance<LessonStep.Drill>().filter { it.key == "transformation" }.flatMap { it.items }
+        assertTrue(tr.count { !it.taskFa.isNullOrBlank() } * 10 >= tr.size * 8, "${tr.count { !it.taskFa.isNullOrBlank() }} of ${tr.size} transformations have a task")
     }
 
     @Test fun everyA1A2LessonHasCanDoStatements() {

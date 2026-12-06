@@ -33,6 +33,8 @@ data class BackupFile(
     val settings: BackupSettings = BackupSettings(),
     /** ÖSD mock-exam histories: DataStore key -> JSON */
     val osd: Map<String, String> = emptyMap(),
+    /** finished lesson parts: "<lessonId>/<partKey>" -> best percent */
+    val parts: Map<String, Int> = emptyMap(),
 ) {
     val summaryFa get() = "${lessons.count { it.passed }} درس قبول‌شده، ${attempts.size} پاسخ، ${cards.size} کارت مرور، ${errors.count { !it.resolved }} خطای باز، ${osd.size} آزمون ÖSD"
 
@@ -60,6 +62,7 @@ class BackupRepository(
     private val db: AppDatabase,
     private val settings: SettingsRepository,
     private val osd: OsdResultsRepository,
+    private val parts: LessonPartsRepository? = null,
     private val appVersion: String,
     private val contentVersion: suspend () -> String,
 ) {
@@ -71,6 +74,7 @@ class BackupRepository(
             attempts = d.allAttempts(), errors = d.allErrors(), cards = d.allCards(), lessons = d.allProgressOnce(),
             settings = BackupSettings(s.voiceDefault, s.voiceSecond, s.speechRate, s.grammarCheckOnline, s.unlockAll, s.autoPlayAnswer, s.llmProvider, s.blockedFrames),
             osd = osd.dump(),
+            parts = parts?.dump().orEmpty(),
         )
         return BackupCodec.encode(b)
     }
@@ -89,6 +93,7 @@ class BackupRepository(
                 llmProvider = b.settings.llmProvider, blockedFrames = b.settings.blockedFrames) // the API key stays as it is on this phone
         }
         osd.restore(b.osd)
+        parts?.restore(b.parts)
         return b
     }
 }

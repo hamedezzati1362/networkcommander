@@ -1,5 +1,7 @@
 package de.trainer.app.ui
 
+import de.trainer.core.practice.ExerciseGuide
+
 import androidx.compose.foundation.clickable
 import de.trainer.core.check.PronunciationCheck
 import androidx.compose.foundation.background
@@ -96,11 +98,13 @@ fun DrillSession(
             progress = { state.position.toFloat() / state.queue.size.coerceAtLeast(1) },
             modifier = Modifier.fillMaxWidth().padding(vertical = 8.dp),
         )
-        Text(
-            if (testMode) "سؤال ${state.position + 1} از ${state.queue.size}"
-            else "${state.position + 1} / ${state.queue.size}   ·   درست در بار اول: ${state.firstTry.values.count { it }}",
-            style = MaterialTheme.typography.labelMedium,
-        )
+        Row(Modifier.fillMaxWidth()) {
+            Text("سؤال ${(state.position + 1).coerceAtMost(state.queue.size).fa()} از ${state.queue.size.fa()}",
+                style = MaterialTheme.typography.labelLarge, modifier = Modifier.weight(1f))
+            if (!testMode) Text("✔ ${state.firstTry.values.count { it }.fa()} درست", style = MaterialTheme.typography.labelLarge, color = Ok)
+        }
+        if (!testMode && state.queue.size > state.total) Text("سؤال‌هایی که اشتباه شد، چند سؤال بعد دوباره می‌آیند.",
+            style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         val cur = state.current
         if (cur == null) {
             LaunchedEffect(Unit) { onFinished(state.percent) }
@@ -145,21 +149,32 @@ fun PracticeCard(course: Course, p: PracticeItem, testMode: Boolean, key: String
         if (p.mode == PracticeMode.LISTEN_AND_REPRODUCE) c.speech.speak(p.expected, "target-$key")
     }
 
-    SectionCard(title = kindTitle(p)) {
-        when (p.mode) {
-            PracticeMode.LISTEN_AND_REPRODUCE -> {
-                Text("جمله را بشنوید، بعد بدون نگاه آن را بگویید یا بنویسید.", style = MaterialTheme.typography.bodyMedium)
-                GermanText(p.promptDe, key = "prompt-$key", style = MaterialTheme.typography.titleMedium)
+    SectionCard {
+        // 1) what to do, in one plain sentence (+ the block's own task, e.g. "حال ← Perfekt")
+        Text("📝 " + ExerciseGuide.instruction(p), style = MaterialTheme.typography.bodyMedium,
+            modifier = Modifier.fillMaxWidth().background(InfoBg, RoundedCornerShape(8.dp)).padding(8.dp))
+        p.taskFa?.takeIf { it.isNotBlank() && p.mode != PracticeMode.CHOICE }?.let {
+            Text("دستور: " + stripMarkup(it), style = MaterialTheme.typography.titleSmall, color = Brand)
+        }
+        Spacer(Modifier.height(4.dp))
+        // 2) the question, labelled
+        ExerciseGuide.promptLabel(p)?.let { Text(it, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant) }
+        val prompt = ExerciseGuide.promptWithoutCue(p)
+        when {
+            p.mode == PracticeMode.LISTEN_AND_REPRODUCE -> {
+                GermanText(prompt, key = "prompt-$key", style = MaterialTheme.typography.titleMedium)
                 OutlinedButton(onClick = { c.speech.speak(p.expected, "target-$key") }) { Text("🔊 شنیدن جملهٔ هدف") }
             }
-            else -> if (p.promptDe.any { it in 'ا'..'ی' } && p.kind == "vocab" && p.mode != PracticeMode.CHOICE)
-                Text(p.promptDe, style = MaterialTheme.typography.titleLarge)   // Persian prompt: nothing to play
-            else GermanText(p.promptDe, key = "prompt-$key", style = MaterialTheme.typography.titleLarge)
+            prompt.any { it in 'ا'..'ی' } && p.kind == "vocab" && p.mode != PracticeMode.CHOICE ->
+                Text(prompt, style = MaterialTheme.typography.titleLarge)   // Persian prompt: nothing to play
+            else -> GermanText(prompt, key = "prompt-$key", style = MaterialTheme.typography.titleLarge)
         }
+        // 3) the cue, labelled by what to do with it
         p.hint?.takeIf { it.isNotBlank() && p.mode != PracticeMode.CHOICE }?.let { h ->
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Text("نشانه: ", style = MaterialTheme.typography.labelLarge)
-                if (h.any { it in 'ا'..'ی' }) Text(h) else GermanText(h, key = "hint-$key", showIcon = false)
+                Text(ExerciseGuide.cueLabel(p) + "  ", style = MaterialTheme.typography.labelLarge, color = Brand)
+                if (h.any { it in 'ا'..'ی' }) Text(h, style = MaterialTheme.typography.titleMedium)
+                else GermanText(h, key = "hint-$key", showIcon = false, style = MaterialTheme.typography.titleMedium)
             }
         }
         if (p.glosses.isNotEmpty()) Column {
@@ -187,7 +202,7 @@ fun PracticeCard(course: Course, p: PracticeItem, testMode: Boolean, key: String
                     value = answer, onValueChange = { if (result == null) answer = it },
                     modifier = Modifier.weight(1f),
                     textStyle = MaterialTheme.typography.bodyLarge.copy(textDirection = TextDirection.Ltr),
-                    placeholder = { Text("جواب آلمانی…") },
+                    placeholder = { Text(if (p.kind == "vocab") "واژهٔ آلمانی…" else "جملهٔ کامل آلمانی…") },
                     keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences, imeAction = ImeAction.Done, autoCorrectEnabled = false),
                     keyboardActions = KeyboardActions(onDone = { submit(listOf(answer), false) }),
                     readOnly = result != null,
@@ -245,19 +260,6 @@ private fun FeedbackPanel(
             p.item.feedbackFa?.takeIf { it.isNotBlank() }?.let { Text("💡 $it", style = MaterialTheme.typography.bodyMedium) }
         }
     }
-}
-
-private fun kindTitle(p: PracticeItem) = when (p.kind) {
-    "substitution" -> "جایگزینی"
-    "expansion" -> "گسترش جمله"
-    "transformation" -> "تبدیل"
-    "controlled" -> "انتخاب"
-    "errors" -> "شکار خطا"
-    "reading" -> "پرسش متن"
-    "mastery" -> "آزمون تسلط"
-    "generated" -> "جملهٔ تازه با الگو"
-    "vocab" -> "واژه"
-    else -> p.kind
 }
 
 /**

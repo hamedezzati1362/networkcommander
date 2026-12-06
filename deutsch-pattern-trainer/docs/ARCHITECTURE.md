@@ -21,6 +21,11 @@ assets/content/german_course.content.json ──► CourseLoader ──► Cours
 
 ## Learning loop
 1. **Lesson steps** come from the content in a fixed pedagogical order; drills before the optional explanation (“pattern first, rule later”).
+   The learner does not see the raw steps: `LessonPlanner.sections()` groups them into six sections (start, words, patterns, practice, use, test),
+   each with a one-line *what* and numbered *how*. Every exercise gets an `ExerciseGuide` (what / how / a worked example taken from its own
+   first item), and every question a plain instruction (`ExerciseGuide.instruction`), a labelled prompt and cue, and the block's task (`taskFa`,
+   e.g. “حال ← Perfekt”). UI: overview → section → part (guide → questions → result → next). Finished parts are kept in the `lesson_parts`
+   DataStore (included in backups). `cleanFa()` removes internal topic codes (SB01 …) from learner-facing text.
 2. **Every answer** → `ProgressRepository.record`: attempt row; on error an `error_entry` (resolved after 3 correct in a row) and an ERROR card in FSRS.
 3. **Mastery test** (test mode, weighted) passes → the lesson's new words and patterns become VOCAB/PATTERN cards due tomorrow; the next lesson unlocks.
 4. **Review** replays due cards: items as the original exercise, words as fa→de recall (typed or spoken), patterns as “say this sentence”.

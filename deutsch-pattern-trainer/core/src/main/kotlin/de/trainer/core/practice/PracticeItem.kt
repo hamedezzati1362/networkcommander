@@ -29,6 +29,8 @@ data class PracticeItem(
     /** "hören = شنیدن" lines shown with generated sentences (🆕 marks a word the learner meets for the first time) */
     val glosses: List<String> = emptyList(),
     val newWordIds: List<String> = emptyList(),
+    /** the instruction of the block this item belongs to ("حال ← Perfekt"), shown above the question */
+    val taskFa: String? = null,
 ) {
     val id get() = item.id
     val expected get() = item.answer.primary
@@ -36,8 +38,23 @@ data class PracticeItem(
 
 class PracticeBuilder(private val index: CourseIndex) {
 
-    fun fromBlock(block: ExerciseBlock, kind: String, lessonId: String): List<PracticeItem> =
-        block.allItems.map { build(it, kind, lessonId, block) }
+    fun fromBlock(block: ExerciseBlock, kind: String, lessonId: String): List<PracticeItem> {
+        val task = blockTask(block, kind)
+        return block.allItems.map { build(it, kind, lessonId, block).let { p -> if (task != null) p.copy(taskFa = task) else p } }
+    }
+
+    /**
+     * The block's own instruction, without the bookkeeping prefixes of the content
+     * ("انتخابی | ch: …" -> "ch: …", "گسترش ۱ | Perfekt" -> "Perfekt"). An expansion block's taskFa is a separate
+     * free follow-up task ("سه جمله با … بنویسید"), not the instruction of its steps, so it is not attached there.
+     */
+    fun blockTask(block: ExerciseBlock, kind: String = ""): String? {
+        if (kind == "expansion") return null   // its title is a topic label ("بازتابی"), each step carries its own cue
+        val title = block.title.substringAfterLast("|").trim()
+            .removePrefix("الگو:").trim()
+            .takeUnless { it.isBlank() || it.matches(Regex("(تمرین|گسترش|تبدیل).*[0-9۰-۹]+")) }
+        return listOfNotNull(title, block.taskFa.takeIf { it.isNotBlank() && kind != "expansion" }).joinToString(" — ").ifBlank { null }
+    }
 
     fun build(item: ExerciseItem, kind: String, lessonId: String, block: ExerciseBlock? = null): PracticeItem {
         if (item.type == "single-choice") return PracticeItem(item, kind, lessonId, PracticeMode.CHOICE, item.prompt)

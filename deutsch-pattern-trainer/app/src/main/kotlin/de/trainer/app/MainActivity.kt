@@ -36,7 +36,9 @@ import de.trainer.app.ui.Brand
 import de.trainer.app.ui.ErrorBookScreen
 import de.trainer.app.ui.ExamScreen
 import de.trainer.app.ui.HomeScreen
-import de.trainer.app.ui.LessonScreen
+import de.trainer.app.ui.LessonOverviewScreen
+import de.trainer.app.ui.LessonPartScreen
+import de.trainer.app.ui.LessonSectionScreen
 import de.trainer.app.ui.PatternDetailScreen
 import de.trainer.app.ui.PatternMapScreen
 import de.trainer.app.ui.ReviewScreen
@@ -49,6 +51,8 @@ sealed interface Screen {
     data object Home : Screen
     data class Term(val termId: String) : Screen
     data class Lesson(val lessonId: String) : Screen
+    data class LessonSection(val lessonId: String, val sectionKey: String) : Screen
+    data class LessonPart(val lessonId: String, val partKey: String) : Screen
     data object Review : Screen
     data object Errors : Screen
     data object Voices : Screen
@@ -112,7 +116,16 @@ fun AppRoot() {
             when (screen) {
                 Screen.Home -> HomeScreen(c, ::go)
                 is Screen.Term -> TermScreen(c, screen.termId, ::go)
-                is Screen.Lesson -> LessonScreen(c, screen.lessonId, ::go) { next -> stack[stack.lastIndex] = Screen.Lesson(next) }
+                is Screen.Lesson -> LessonOverviewScreen(c, screen.lessonId, ::go)
+                is Screen.LessonSection -> LessonSectionScreen(c, screen.lessonId, screen.sectionKey, ::go) { s -> stack[stack.lastIndex] = s }
+                is Screen.LessonPart -> LessonPartScreen(c, screen.lessonId, screen.partKey,
+                    go = ::go,
+                    replace = { s -> stack[stack.lastIndex] = s },
+                    backToLesson = { while (stack.size > 1 && stack.last() !is Screen.Lesson) stack.removeAt(stack.lastIndex) },
+                    openLesson = { next ->
+                        while (stack.size > 1 && stack.last() !is Screen.Lesson) stack.removeAt(stack.lastIndex)
+                        stack[stack.lastIndex] = Screen.Lesson(next)
+                    })
                 Screen.Review -> ReviewScreen(c)
                 Screen.Errors -> ErrorBookScreen(c)
                 Screen.Voices -> VoicesScreen()
@@ -132,6 +145,8 @@ private fun titleOf(s: Screen, c: Course?): String = when (s) {
     Screen.Home -> "آلمانی با الگو"
     is Screen.Term -> "ترم ${s.termId}"
     is Screen.Lesson -> c?.index?.lessonsById?.get(s.lessonId)?.let { "${it.termId} · درس ${it.number}" } ?: "درس"
+    is Screen.LessonSection -> c?.let { de.trainer.app.ui.sectionsOf(it, s.lessonId).firstOrNull { x -> x.key == s.sectionKey }?.titleFa } ?: "بخش"
+    is Screen.LessonPart -> c?.let { de.trainer.app.ui.sectionsOf(it, s.lessonId).flatMap { x -> x.parts }.firstOrNull { x -> x.key == s.partKey }?.titleFa } ?: "تمرین"
     Screen.Review -> "مرور امروز"
     Screen.Errors -> "دفتر خطا"
     Screen.Voices -> "صداهای آلمانی"

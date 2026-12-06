@@ -14,8 +14,8 @@ android {
         applicationId = "de.trainer.app"
         minSdk = 26          // Android 8.0: AudioTrack float PCM, TTS onRangeStart
         targetSdk = 36
-        versionCode = 2
-        versionName = "0.2.0"
+        versionCode = 3
+        versionName = "0.3.0"
         // only 64-bit ARM phones: keeps the APK small (sherpa-onnx ships native libs per ABI)
         ndk { abiFilters += listOf("arm64-v8a") }
     }
@@ -33,6 +33,7 @@ android {
     }
     buildFeatures { compose = true }
     androidResources { noCompress += "json" }
+    testOptions { unitTests { isIncludeAndroidResources = true } }
     packaging { resources { excludes += "/META-INF/{AL2.0,LGPL2.1}" } }
 }
 
@@ -60,4 +61,18 @@ dependencies {
     implementation(libs.sherpa.onnx)
     testImplementation(libs.junit)
     testImplementation(kotlin("test"))
+    // screenshots of real screens on the JVM (no emulator needed): ./gradlew :app:testDebugUnitTest -Pscreens
+    testImplementation(libs.robolectric)
+    testImplementation(libs.roborazzi)
+    testImplementation(libs.roborazzi.compose)
+    testImplementation(platform(libs.compose.bom))
+    testImplementation(libs.compose.ui.test)
+    debugImplementation(libs.compose.ui.test.manifest)
+}
+
+tasks.withType<Test>().configureEach {
+    systemProperty("screens", (project.findProperty("screens") ?: "false").toString())
+    systemProperty("screensDir", layout.buildDirectory.dir("screens").get().asFile.absolutePath)
+    if (project.findProperty("screens") == "true") systemProperty("roborazzi.test.record", "true")
+    maxHeapSize = "3g"
 }

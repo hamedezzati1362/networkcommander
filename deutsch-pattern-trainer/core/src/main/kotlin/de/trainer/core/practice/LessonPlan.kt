@@ -61,7 +61,7 @@ class LessonPlanner(index: CourseIndex) {
             ex.expansion.flatMap { builder.fromBlock(it, "expansion", lesson.id) })
         drill("transformation", "تبدیل جمله",
             ex.transformation.flatMap { builder.fromBlock(it, "transformation", lesson.id) } +
-                lesson.patterns.flatMap { p -> p.transformations.map { builder.build(it, "transformation", lesson.id) } })
+                lesson.patterns.flatMap { p -> p.transformations.map { t -> builder.build(t, "transformation", lesson.id).copy(taskFa = t.feedbackFa?.takeIf { it.isNotBlank() }) } })
         drill("controlled", "انتخاب درست",
             ex.controlled.flatMap { builder.fromBlock(it, "controlled", lesson.id) })
         if (lesson.commonErrors.isNotEmpty()) steps += LessonStep.Drill("errors", "شکار خطا: جملهٔ غلط را درست کن",

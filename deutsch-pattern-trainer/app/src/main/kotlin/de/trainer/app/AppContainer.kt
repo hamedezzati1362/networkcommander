@@ -1,5 +1,6 @@
 package de.trainer.app
 
+import de.trainer.core.practice.sections
 import android.app.Application
 import android.content.Context
 import de.trainer.app.ai.LanguageToolChecker
@@ -35,6 +36,12 @@ class Course(
     val osd: de.trainer.core.osd.OsdFile = de.trainer.core.osd.OsdFile("0"),
 ) {
     val planner = LessonPlanner(index)
+    private val sectionCache = java.util.concurrent.ConcurrentHashMap<String, List<de.trainer.core.practice.LessonSection>>()
+    /** the six learner-facing sections of a lesson (computed once per lesson) */
+    fun sections(lessonId: String): List<de.trainer.core.practice.LessonSection> =
+        index.lessonsById[lessonId]?.takeIf { it.isWritten }?.let { l ->
+            sectionCache.getOrPut(lessonId) { planner.sections(l) }
+        }.orEmpty()
     /** fresh sentences for a pattern from the learner's own vocabulary */
     val generator by lazy { de.trainer.core.gen.SentenceGenerator(index, bank) }
 
@@ -68,8 +75,9 @@ class AppContainer(context: Context) {
     val progress = ProgressRepository(db.progress())
     val settings = SettingsRepository(context)
     val osdResults = de.trainer.app.data.OsdResultsRepository(context)
+    val lessonParts = de.trainer.app.data.LessonPartsRepository(context)
     val backup by lazy {
-        de.trainer.app.data.BackupRepository(db, settings, osdResults,
+        de.trainer.app.data.BackupRepository(db, settings, osdResults, lessonParts,
             appVersion = runCatching { context.packageManager.getPackageInfo(context.packageName, 0).versionName }.getOrNull().orEmpty(),
             contentVersion = { course.await().index.course.content.contentVersion })
     }

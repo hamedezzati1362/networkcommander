@@ -47,52 +47,9 @@ import de.trainer.core.practice.ProductionEvaluator
 import de.trainer.core.practice.ProductionReport
 import kotlinx.coroutines.launch
 
-@Composable
-fun LessonScreen(course: Course, lessonId: String, go: (de.trainer.app.Screen) -> Unit, onOpenLesson: (String) -> Unit) {
-    val lesson = course.index.lessonsById[lessonId] ?: return
-    val c = LocalContext.current.container
-    val steps = remember(lessonId) { course.planner.plan(lesson) }
-    var stepIndex by rememberSaveable(lessonId) { mutableIntStateOf(0) }
-    val step = steps[stepIndex]
-    val scroll = rememberScrollState()
-    LaunchedEffect(stepIndex) { scroll.scrollTo(0); c.progress.stepReached(lessonId, stepIndex) }
-
-    Column(Modifier.fillMaxWidth()) {
-        Row(Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = 8.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-            steps.forEachIndexed { i, s ->
-                FilterChip(selected = i == stepIndex, onClick = { stepIndex = i }, label = { Text("${i + 1}. ${s.titleFa}") })
-            }
-        }
-        Column(Modifier.verticalScroll(scroll).padding(12.dp)) {
-            Text("${lesson.termId} · درس ${lesson.number}", style = MaterialTheme.typography.labelLarge)
-            GermanText(lesson.title.de, style = MaterialTheme.typography.headlineSmall)
-            Text(lesson.title.fa, style = MaterialTheme.typography.titleMedium)
-            Spacer(Modifier.height(8.dp))
-            Text(step.titleFa, style = MaterialTheme.typography.titleLarge, color = Brand)
-            when (step) {
-                is LessonStep.Intro -> { IntroStep(step.lesson); LessonBankPatterns(course, step.lesson, go) }
-                is LessonStep.Vocabulary -> VocabularyStep(step.words)
-                is LessonStep.Patterns -> PatternsStep(step.lesson)
-                is LessonStep.Drill -> DrillSession(course, step.items) { }
-                is LessonStep.Dialogues -> { DialoguesStep(course, step.lesson); PartnerChat(course, step.lesson) }
-                is LessonStep.ReadingListening -> ReadingStep(course, step)
-                is LessonStep.Production -> ProductionStep(step.lesson)
-                is LessonStep.Summary -> SummaryStep(step.lesson)
-                is LessonStep.MasteryTest -> MasteryStep(course, step, onOpenLesson)
-            }
-            Spacer(Modifier.height(12.dp))
-            Row {
-                if (stepIndex > 0) OutlinedButton(onClick = { stepIndex-- }) { Text("مرحلهٔ قبل") }
-                Spacer(Modifier.width(8.dp))
-                if (stepIndex < steps.lastIndex) Button(onClick = { stepIndex++ }) { Text("مرحلهٔ بعد: ${steps[stepIndex + 1].titleFa}") }
-            }
-        }
-    }
-}
-
 /** the structures (bank patterns) this lesson introduces, with the learner's mastery */
 @Composable
-private fun LessonBankPatterns(course: Course, lesson: Lesson, go: (de.trainer.app.Screen) -> Unit) {
+internal fun LessonBankPatterns(course: Course, lesson: Lesson, go: (de.trainer.app.Screen) -> Unit) {
     val list = course.bank.ofLesson(lesson.id)
     if (list.isEmpty()) return
     val prog by LocalContext.current.container.patternProgress.collectAsState()
@@ -104,9 +61,9 @@ private fun LessonBankPatterns(course: Course, lesson: Lesson, go: (de.trainer.a
 
 /** the lesson's new words: headword (tap = hear), plural, Persian, German definition, example; Austrian words marked */
 @Composable
-private fun VocabularyStep(words: List<de.trainer.core.content.VocabEntry>) {
-    Text("${words.size} واژهٔ تازه. هر واژه و مثالش را لمس کنید و بلند تکرار کنید؛ اسم‌ها را همیشه با آرتیکل یاد بگیرید. " +
-        "تمرین واژه‌ها بعد از الگوها می‌آید و هر واژه پس از قبولی درس وارد مرور فاصله‌دار می‌شود.", style = MaterialTheme.typography.bodySmall)
+internal fun VocabularyStep(words: List<de.trainer.core.content.VocabEntry>) {
+    Text("${words.size.fa()} واژهٔ تازه. روی هر واژه و مثالش بزنید تا بشنوید، و بلند تکرار کنید. " +
+        "بعد از این فهرست، «تمرین واژه» می‌آید. بعد از قبولی در آزمون درس، هر واژه وارد مرور روزانه می‌شود.", style = MaterialTheme.typography.bodyMedium)
     words.forEach { v ->
         SectionCard {
             Row(verticalAlignment = Alignment.CenterVertically) {
@@ -132,8 +89,10 @@ internal fun skillIcon(skill: String) = when (skill) {
 }
 
 @Composable
-private fun IntroStep(lesson: Lesson) {
-    SectionCard("هدف‌های این درس") { lesson.goalsFa.forEach { Text("• " + stripMarkup(it)) } }
+internal fun IntroStep(lesson: Lesson) {
+    SectionCard("هدف‌های این درس") {
+        lesson.goalsFa.forEach { g -> FaWithGerman("• " + stripMarkup(g)) }
+    }
     if (lesson.canDo.isNotEmpty()) SectionCard("بعد از این درس می‌توانم … (چارچوب اروپایی ${lesson.cefr})") {
         lesson.canDo.forEach { c ->
             Text("${skillIcon(c.skill)} ${c.fa}", style = MaterialTheme.typography.bodyMedium)
@@ -157,7 +116,7 @@ private fun IntroStep(lesson: Lesson) {
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun PatternsStep(lesson: Lesson) {
+internal fun PatternsStep(lesson: Lesson) {
     val c = LocalContext.current.container
     lesson.patterns.forEach { p ->
         SectionCard(p.title.ifBlank { p.id }) {
@@ -208,7 +167,7 @@ private fun ShadowingRow(p: Pattern) {
 }
 
 @Composable
-private fun DialoguesStep(course: Course, lesson: Lesson) {
+internal fun DialoguesStep(course: Course, lesson: Lesson) {
     val c = LocalContext.current.container
     lesson.dialogues.forEach { d ->
         SectionCard(stripMarkup(d.sceneFa)) {
@@ -267,7 +226,7 @@ private fun RolePlay(course: Course, id: String, lines: List<Pair<String, String
 }
 
 @Composable
-private fun ReadingStep(course: Course, step: LessonStep.ReadingListening) {
+internal fun ReadingContent(step: LessonStep.ReadingListening) {
     val c = LocalContext.current.container
     val lesson = step.lesson
     lesson.reading?.let { r ->
@@ -284,11 +243,10 @@ private fun ReadingStep(course: Course, step: LessonStep.ReadingListening) {
             if (showText) l.script.forEachIndexed { i, s -> BilingualLine(s.de, null, key = "${l.id}#$i", prefix = s.speaker) }
         }
     }
-    SectionCard("پرسش‌ها") { DrillSession(course, step.items) { } }
 }
 
 @Composable
-private fun ProductionStep(lesson: Lesson) {
+internal fun ProductionStep(lesson: Lesson) {
     val tasks = lesson.exercises.production.map { ProdTask(it.id, it.title, it.promptFa, it.cue, it.minSentences, it.checkCriteriaFa, it.modelAnswers) } +
         lesson.writing.map { ProdTask(it.id, it.title, it.promptFa, "", 3, it.criteria, listOf(it.modelAnswer)) } +
         lesson.speaking.map { ProdTask(it.id, it.title, it.promptFa, "", 2, emptyList(), listOf(it.modelAnswer), speaking = true) }
@@ -342,7 +300,7 @@ private fun ProductionCard(lesson: Lesson, t: ProdTask) {
 }
 
 @Composable
-private fun SummaryStep(lesson: Lesson) {
+internal fun SummaryStep(lesson: Lesson) {
     Text("این بخش اختیاری است: الگوها را با تمرین یاد گرفته‌اید؛ اینجا فقط «چرا» را می‌بینید.", style = MaterialTheme.typography.bodySmall)
     lesson.explanations.forEach { e ->
         SectionCard(stripMarkup(e.title)) {
@@ -365,7 +323,7 @@ private fun SummaryStep(lesson: Lesson) {
 }
 
 @Composable
-private fun MasteryStep(course: Course, step: LessonStep.MasteryTest, onOpenLesson: (String) -> Unit) {
+internal fun MasteryStep(course: Course, step: LessonStep.MasteryTest, onResult: (Int) -> Unit, onOpenLesson: (String) -> Unit) {
     val c = LocalContext.current.container
     val scope = rememberCoroutineScope()
     var started by remember(step.lesson.id) { mutableStateOf(false) }
@@ -389,10 +347,21 @@ private fun MasteryStep(course: Course, step: LessonStep.MasteryTest, onOpenLess
         }
         !started -> Button(onClick = { started = true }) { Text("شروع آزمون (${step.items.size} سؤال)") }
         else -> DrillSession(course, step.items, testMode = true) { pct ->
-            scope.launch { result = pct to c.progress.masteryResult(step.lesson, pct, step.minPercent) }
+            onResult(pct); scope.launch { result = pct to c.progress.masteryResult(step.lesson, pct, step.minPercent) }
         }
     }
 }
 
 /** Content uses light markup (`code`, <b>, **bold**); the UI shows plain text. */
-fun stripMarkup(s: String): String = s.replace(Regex("<[^>]+>"), "").replace("`", "").replace("**", "")
+fun stripMarkup(s: String): String = de.trainer.core.practice.cleanFa(s)
+
+/** Persian sentence with a German tail ("…: Ich freue mich.") -> Persian line + German line laid out left-to-right */
+@Composable
+internal fun FaWithGerman(s: String) {
+    val split = de.trainer.core.practice.splitGermanTail(s)
+    if (split == null) { Text(s, style = MaterialTheme.typography.bodyLarge); return }
+    Column(Modifier.padding(bottom = 4.dp)) {
+        Text(split.first, style = MaterialTheme.typography.bodyLarge)
+        GermanText(split.second, key = "goal-${split.second.hashCode()}", style = MaterialTheme.typography.bodyMedium, showIcon = false)
+    }
+}
