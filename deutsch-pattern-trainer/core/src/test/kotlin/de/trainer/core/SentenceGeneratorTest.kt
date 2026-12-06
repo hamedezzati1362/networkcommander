@@ -32,6 +32,9 @@ class SentenceGeneratorTest {
         assertEquals("gib", verb("geben").imperativeDu())
         assertEquals("lies", verb("lesen").imperativeDu())
         assertEquals("fahr", verb("fahren").imperativeDu())
+        assertEquals("fahre", verb("fahren").imperativeDuAlternative())
+        assertEquals("erziehe", verb("erziehen").imperativeDu())
+        assertEquals(null, verb("geben").imperativeDuAlternative())
         assertEquals("arbeite", verb("arbeiten").imperativeDu())
         assertEquals("nimm", verb("nehmen").imperativeDu())
     }
@@ -58,6 +61,13 @@ class SentenceGeneratorTest {
             gen.generate(p.id, frontier = 80, count = 8, random = r).forEach { out.appendLine("${it.cueDe}  =>  ${it.answer}   ${if (it.newWordIds.isNotEmpty()) "[NEW ${it.newWordIds}]" else ""}") }
         }
         out.appendLine("frames: ${gen.frames.values.sumOf { it.size }} verbs: ${gen.frames.size}")
+        // every frame once per template (rotating persons) for an external grammar check
+        val all = StringBuilder()
+        var k = 0
+        for (f in gen.frames.values.flatten()) for (t in Template.entries) {
+            gen.build(t, f, Person.entries[k++ % Person.entries.size], k)?.let { all.appendLine(it.answer) }
+        }
+        File(System.getProperty("java.io.tmpdir"), "generated_all.txt").writeText(all.toString())
         File(System.getProperty("java.io.tmpdir"), "generated_samples.txt").writeText(out.toString())
     }
 }

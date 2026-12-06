@@ -136,6 +136,10 @@ for l in course["lessons"]:
     if l["status"] != "written":
         continue
     for iid, ans, tids in lesson_items(l):
+        m = re.search(r"-bank-([A-Z]+[0-9]+-[0-9]+)-", iid)
+        if m and m.group(1) in bank_tok:          # supplement items (fix_103): written for one pattern
+            item_patterns[iid] = [m.group(1)]
+            continue
         at = toks(ans)
         chosen = []
         for t in tids:
@@ -163,6 +167,7 @@ json.dump(out, open(os.path.join(ROOT, "app", "src", "main", "assets", "content"
           ensure_ascii=False, separators=(",", ":"))
 
 # ---- review document --------------------------------------------------------------------------
+supplemented = collections.Counter(v[0] for k, v in item_patterns.items() if "-bank-" in k)
 term_order = [t["id"] for t in sorted(course["terms"], key=lambda t: t["order"])]
 by_term = collections.defaultdict(list)
 for b in bank:
@@ -188,7 +193,7 @@ md += [f"| {t['id']} | {t['name']} |" for t in new_topics.values()]
 for t in term_order:
     md += ["", f"## {t}", "", "| شناسه | درس | الگو | مثال | نام |", "|---|---|---|---|---|"]
     for b in by_term[t]:
-        mark = "" if mapped_bank[b["id"]] or not any(l["termId"] == t and l["status"] == "written" for l in course["lessons"]) else " ⚠"
+        mark = "" if mapped_bank[b["id"]] or supplemented[b["id"]] or not any(l["termId"] == t and l["status"] == "written" for l in course["lessons"]) else " ⚠"
         md.append(f"| {b['id']}{mark} | {b['lessonId'].split('-')[-1]} | {b['formula'].replace('|', '/')} | {b['examples'][0]} | {b['nameFa']} |")
 md += ["", "⚠ = الگو در بانک هست ولی درس‌های نوشته‌شدهٔ همان ترم آن را تمرین نمی‌دهند (کمبود محتوا)."]
 open(os.path.join(ROOT, "docs", "Pattern_Bank.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
@@ -198,4 +203,4 @@ print(f"lesson patterns mapped {len(mapping)}, chunks {len(chunks)} | topics wit
 practised = collections.Counter(i for v in item_patterns.values() for i in v)
 written_bank = [b for b in bank if b["termId"] in ("A1.1", "A1.2", "A2.1", "A2.2")]
 print(f"items mapped {len(item_patterns)} | written-term patterns with practice items {sum(1 for b in written_bank if practised[b['id']])}/{len(written_bank)}")
-print("written-term bank patterns not practised:", sum(1 for b in bank if b['termId'] in ('A1.1','A1.2','A2.1','A2.2') and not mapped_bank[b['id']]))
+print("written-term bank patterns not practised:", sum(1 for b in bank if b['termId'] in ('A1.1','A1.2','A2.1','A2.2') and not mapped_bank[b['id']] and not supplemented[b['id']]))

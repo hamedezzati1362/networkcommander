@@ -91,8 +91,20 @@ class VerbForms(val entry: VocabEntry) {
             eToI -> p3Base                     // gibt -> gib, liest -> lies, isst -> iss, nimmt -> nimm
             elnErn -> present(Person.ICH)
             needsE -> stem + "e"
-            stem.endsWith("ig") || stem.last() in "sßzx" -> stem + "e"   // entschuldige, reise
+            // the -e form is the standard written one after inseparable prefixes and vowel/h stems
+            stem.endsWith("ig") || stem.last() in "sßzxhaeiouäöü" || INSEPARABLE.any { base.startsWith(it) && base.length > it.length + 3 } -> stem + "e"
             else -> stem
+        }
+    }
+
+    /** the other accepted du-imperative (hör ↔ höre), or null when only one form exists (gib, lies) */
+    fun imperativeDuAlternative(): String? {
+        val main = imperativeDu() ?: return null
+        if (base in IRREGULAR_PRESENT || base in IRREGULAR_IMPERATIVE || elnErn || needsE) return null
+        return when {
+            main == stem + "e" -> stem
+            main == stem -> stem + "e"
+            else -> null
         }
     }
 
@@ -107,6 +119,7 @@ class VerbForms(val entry: VocabEntry) {
             "wissen" to listOf("weiß", "weißt", "weiß", "wissen", "wisst", "wissen"),
             "tun" to listOf("tue", "tust", "tut", "tun", "tut", "tun"),
         )
+        private val INSEPARABLE = listOf("be", "er", "ver", "ent", "zer", "ge", "emp", "miss")
         private val IRREGULAR_IMPERATIVE = mapOf("sein" to "sei", "haben" to "hab", "tun" to "tu")
 
         val MODALS: Map<String, List<String>> = mapOf(

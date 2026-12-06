@@ -62,105 +62,105 @@
 | شناسه | درس | الگو | مثال | نام |
 |---|---|---|---|---|
 | AS01-01 | L01 | Wie schreibt man …? – Buchstaben einzeln | Wie schreibt man Ihren Namen? – A-L-I. | هجی‌کردن |
-| AS02-01 ⚠ | L01 | Umlaut unterscheidet Wörter | schon – schön, Mutter – Mütter | اومْلاوت |
-| AS03-01 ⚠ | L01 | ch / sch / sp / st / z / pf | ich, Buch, Schule, Sport, Stadt, Zeit, Apfel | حروف ترکیبی |
-| AS04-01 ⚠ | L01 | Betonung: erste Silbe; trennbares Präfix betont | ˈarbeiten, ˈaufstehen, verˈstehen | تکیهٔ واژه |
-| AS06-01 ⚠ | L01 | Nomen groß; ß nach langem Vokal, ss nach kurzem | die Straße, der Fluss | حرف بزرگ و ß |
-| MD01-01 ⚠ | L02 | Subjekt + Verb + Ergänzung (Indikativ: Tatsache) | Ich komme aus dem Iran. | جملهٔ خبری |
+| AS02-01 | L01 | Umlaut unterscheidet Wörter | schon – schön, Mutter – Mütter | اومْلاوت |
+| AS03-01 | L01 | ch / sch / sp / st / z / pf | ich, Buch, Schule, Sport, Stadt, Zeit, Apfel | حروف ترکیبی |
+| AS04-01 | L01 | Betonung: erste Silbe; trennbares Präfix betont | ˈarbeiten, ˈaufstehen, verˈstehen | تکیهٔ واژه |
+| AS06-01 | L01 | Nomen groß; ß nach langem Vokal, ss nach kurzem | die Straße, der Fluss | حرف بزرگ و ß |
+| MD01-01 | L02 | Subjekt + Verb + Ergänzung (Indikativ: Tatsache) | Ich komme aus dem Iran. | جملهٔ خبری |
 | ZM01-01 | L02 | Ich bin + Zahl + Jahre alt. | Ich bin 35 Jahre alt. | سن |
 | ZM01-02 | L02 | Das kostet + Zahl + Euro. | Das kostet neunzehn Euro neunzig. | قیمت |
 | PN01-01 | L03 | ich/du/er/sie/es/wir/ihr/sie/Sie + Verb | Er kommt aus Spanien. | ضمیر شخصی |
 | VB01-01 | L04 | ich -e / du -st / er -t / wir -en / ihr -t / sie -en | Ich wohne in Teheran. | صرف حال |
 | VB01-02 | L04 | Stamm auf -t/-d: du -est / er -et | Du arbeitest viel. | صرف فعل‌های مختوم به t/d |
-| ZF01-01 ⚠ | L04 | Subjekt + Verb (Präsens) + Zeit/Ort | Ich lerne jeden Tag Deutsch. | زمان حال |
+| ZF01-01 | L04 | Subjekt + Verb (Präsens) + Zeit/Ort | Ich lerne jeden Tag Deutsch. | زمان حال |
 | AD01-01 | L05 | Subjekt + ist + Adjektiv | Das Haus ist alt. | صفت بعد از sein |
-| AD01-02 ⚠ | L05 | Subjekt + findet + Akkusativ + Adjektiv (Meinung) | Ich finde den Film langweilig. | finden + صفت |
-| KS01-01 ⚠ | L05 | Subjekt (Nominativ) + ist + Nomen (Nominativ). | Der Mann ist Lehrer. | نهاد و مسند |
+| AD01-02 | L05 | Subjekt + findet + Akkusativ + Adjektiv (Meinung) | Ich finde den Film langweilig. | finden + صفت |
+| KS01-01 | L05 | Subjekt (Nominativ) + ist + Nomen (Nominativ). | Der Mann ist Lehrer. | نهاد و مسند |
 | KS01-02 | L05 | Wer ist das? – Das ist + Name/Nomen. | Wer ist das? – Das ist Herr Klein. | wer؟ |
 | VB07-01 | L05 | Subjekt + sein + Nomen/Adjektiv/Ort | Ich bin müde. | sein |
 | VB07-02 | L05 | Subjekt + haben + Akkusativ | Ich habe ein Auto. | haben |
 | VB07-03 | L05 | Subjekt + werden + Nomen/Adjektiv (Veränderung) | Ich werde Arzt. | werden (شدن) |
-| NA12-01 ⚠ | L06 | Ich komme aus + Land / aus der/dem + Land | Ich komme aus Deutschland. | کشور با و بی حرف تعریف |
+| NA12-01 | L06 | Ich komme aus + Land / aus der/dem + Land | Ich komme aus Deutschland. | کشور با و بی حرف تعریف |
 | NA12-02 | L06 | Ich spreche + Sprache (ohne Artikel). | Ich spreche Persisch und ein bisschen Deutsch. | نام زبان‌ها |
 | SB01-01 | L06 | Subjekt + Verb + Ergänzung | Ich heiße Ali. | جملهٔ ساده |
 | SB03-01 | L06 | Position 1 + Verb (Position 2) + Rest | Ich lerne heute Deutsch. | فعل در جایگاه دوم |
-| SB08-01 ⚠ | L06 | Zeit/Objekt im Vorfeld, Subjekt nach dem Verb | Morgen fahre ich nach Berlin. | پیش‌میدان |
-| SB10-01 ⚠ | L06 | Zeitangabe + Verb + Subjekt (Inversion) | Heute habe ich frei. | وارونگی |
+| SB08-01 | L06 | Zeit/Objekt im Vorfeld, Subjekt nach dem Verb | Morgen fahre ich nach Berlin. | پیش‌میدان |
+| SB10-01 | L06 | Zeitangabe + Verb + Subjekt (Inversion) | Heute habe ich frei. | وارونگی |
 | SB18-01 | L06 | Hauptsatz + und/oder/aber/sondern + Hauptsatz (Verb Pos. 2) | Ich bin müde, aber ich arbeite weiter. | ربط هم‌پایه |
 | SB18-02 | L06 | …, denn + Subjekt + Verb … | Ich bleibe zu Hause, denn ich bin krank. | denn |
-| SB20-01 ⚠ | L06 | Satzglieder verschieben (wer/was/wann/wo) | Am Montag kauft Anna im Supermarkt Brot. | اجزای جمله |
-| PN02-01 ⚠ | L07 | Wer/Was/Wo/Woher/Wohin/Wie/Wann/Warum + Verb + Subjekt? | Woher kommen Sie? | کلمه‌های پرسشی |
+| SB20-01 | L06 | Satzglieder verschieben (wer/was/wann/wo) | Am Montag kauft Anna im Supermarkt Brot. | اجزای جمله |
+| PN02-01 | L07 | Wer/Was/Wo/Woher/Wohin/Wie/Wann/Warum + Verb + Subjekt? | Woher kommen Sie? | کلمه‌های پرسشی |
 | PN02-02 | L07 | Wie viel/Wie viele/Wie lange/Wie oft + …? | Wie oft gehst du ins Kino? | wie + … |
 | SB02-01 | L07 | W-Wort + Verb + Subjekt + …? | Wo wohnst du? | سؤال با کلمهٔ پرسشی |
 | SB02-02 | L07 | Verb + Subjekt + …? (Ja/Nein-Frage) | Kommst du aus dem Iran? | سؤال بله/خیر |
-| SB02-03 ⚠ | L07 | Negative Frage → Doch! | Kommst du nicht mit? – Doch, ich komme mit. | doch در جواب |
+| SB02-03 | L07 | Negative Frage → Doch! | Kommst du nicht mit? – Doch, ich komme mit. | doch در جواب |
 | ZM03-01 | L07 | Es ist + Uhrzeit (halb, Viertel nach/vor) | Es ist halb acht. | ساعت |
 | ZM03-02 | L07 | um + Uhrzeit | Der Kurs beginnt um neun Uhr. | um + ساعت |
 | AS05-01 | L08 | Aussage ↘ / Ja-Nein-Frage ↗ / W-Frage ↘ | Du kommst. ↘ Kommst du? ↗ Woher kommst du? ↘ | آهنگ جمله |
-| NA01-01 ⚠ | L09 | Das ist die + Nomen auf -ung/-heit/-keit/-ion/-schaft | Das ist die Wohnung. | اسم مؤنث از روی پسوند |
-| NA01-02 ⚠ | L09 | Das ist der + Nomen auf -er/-ling/-ismus | Das ist der Lehrer. | اسم مذکر از روی پسوند |
-| NA01-03 ⚠ | L09 | Das ist das + Nomen auf -chen/-lein/-ment/-um | Das ist das Mädchen. | اسم خنثی از روی پسوند |
+| NA01-01 | L09 | Das ist die + Nomen auf -ung/-heit/-keit/-ion/-schaft | Das ist die Wohnung. | اسم مؤنث از روی پسوند |
+| NA01-02 | L09 | Das ist der + Nomen auf -er/-ling/-ismus | Das ist der Lehrer. | اسم مذکر از روی پسوند |
+| NA01-03 | L09 | Das ist das + Nomen auf -chen/-lein/-ment/-um | Das ist das Mädchen. | اسم خنثی از روی پسوند |
 | NA02-01 | L10 | Der/Die/Das + Nomen + ist + Adjektiv. | Der Tisch ist groß. | حرف تعریف معین + توصیف |
-| NA03-01 ⚠ | L11 | Das ist ein/eine + Nomen. | Das ist ein Stuhl. | معرفی با حرف تعریف نامعین |
+| NA03-01 | L11 | Das ist ein/eine + Nomen. | Das ist ein Stuhl. | معرفی با حرف تعریف نامعین |
 | NA04-01 | L11 | Subjekt + ist + Beruf/Nationalität (ohne Artikel). | Ich bin Ingenieur. | شغل بدون حرف تعریف |
 | NA04-02 | L11 | Subjekt + Verb + Stoffnomen (ohne Artikel). | Ich trinke Wasser. | اسم غیرشمارشی بدون حرف تعریف |
-| NA05-01 ⚠ | L12 | ein + Nomen – zwei + Pluralform | ein Buch – zwei Bücher, eine Lampe – zwei Lampen | ساخت جمع |
+| NA05-01 | L12 | ein + Nomen – zwei + Pluralform | ein Buch – zwei Bücher, eine Lampe – zwei Lampen | ساخت جمع |
 | NA05-02 | L12 | Die + Plural + sind + Adjektiv. | Die Kinder sind laut. | جمع با die |
 | KS02-01 | L13 | Subjekt + Verb + den/einen/keinen + Nomen (mask. Akkusativ) | Ich sehe den Mann. | مفعول مستقیم مذکر |
 | KS02-02 | L13 | Wen/Was + Verb + Subjekt? | Wen besuchst du? | wen/was؟ |
-| KS05-01 ⚠ | L13 | Subjekt + brauchen/kaufen/suchen/nehmen + Akkusativ | Ich brauche einen Stift. | فعل‌های Akkusativ |
+| KS05-01 | L13 | Subjekt + brauchen/kaufen/suchen/nehmen + Akkusativ | Ich brauche einen Stift. | فعل‌های Akkusativ |
 | NA03-02 | L13 | Ich habe einen/eine/ein + Nomen. | Ich habe einen Bruder und eine Schwester. | داشتن با حرف تعریف نامعین |
 | NA15-01 | L14 | Das ist kein/keine + Nomen. | Das ist kein Tisch. | نفی با kein |
 | NA15-02 | L14 | Ich habe keinen/keine/kein + Nomen. | Ich habe keine Zeit. | kein در Akkusativ |
 | NG01-01 | L14 | Subjekt + Verb + … + nicht | Ich komme heute nicht. | nicht در آخر |
 | NG01-02 | L14 | nicht + Adjektiv / Ort | Das ist nicht gut. | nicht پیش از صفت/مکان |
-| NG02-01 ⚠ | L14 | kein + Nomen – nicht + Rest | Ich habe kein Auto. | kein یا nicht |
+| NG02-01 | L14 | kein + Nomen – nicht + Rest | Ich habe kein Auto. | kein یا nicht |
 | SB14-01 | L14 | nicht am Ende (ganzer Satz) / vor dem verneinten Teil | Ich komme heute nicht. | جای nicht |
 | SB14-02 | L14 | nicht vor Adjektiv / Präpositionalgruppe / Infinitiv | Das ist nicht teuer. | nicht پیش از صفت و مصدر |
 | NA14-01 | L15 | Das ist mein/meine + Nomen. | Das ist mein Vater. | صفت ملکی |
-| SB06-01 ⚠ | L16 | Verb (Pos. 2) … Infinitiv/Partizip/Präfix (Ende) = Satzklammer | Ich habe gestern einen Film gesehen. | قاب جمله |
+| SB06-01 | L16 | Verb (Pos. 2) … Infinitiv/Partizip/Präfix (Ende) = Satzklammer | Ich habe gestern einen Film gesehen. | قاب جمله |
 | VB05-01 | L16 | Subjekt + kann/muss/will/möchte + … + Infinitiv (Ende) | Ich kann gut schwimmen. | فعل وجهی + مصدر |
 | VB05-02 | L16 | Kannst/Willst/Musst + du + … + Infinitiv? | Kannst du mir helfen? | سؤال با فعل وجهی |
 | VB05-03 | L16 | Ich möchte + Akkusativ (ohne Infinitiv). | Ich möchte einen Kaffee. | möchte + اسم |
-| SB07-01 ⚠ | L17 | Mittelfeld: Subjekt – Zeit – Dativ – Akkusativ | Ich habe heute meinem Freund ein Buch gegeben. | میدان میانی |
+| SB07-01 | L17 | Mittelfeld: Subjekt – Zeit – Dativ – Akkusativ | Ich habe heute meinem Freund ein Buch gegeben. | میدان میانی |
 | VB08-01 | L18 | Subjekt + Verb (Pos. 2) + … + Präfix (Ende) | Ich stehe um sieben Uhr auf. | فعل جداشدنی |
-| VB08-02 ⚠ | L18 | Modalverb + … + Präfix+Infinitiv (zusammen am Ende) | Ich muss morgen früh aufstehen. | جداشدنی با فعل وجهی |
+| VB08-02 | L18 | Modalverb + … + Präfix+Infinitiv (zusammen am Ende) | Ich muss morgen früh aufstehen. | جداشدنی با فعل وجهی |
 | PR06-01 | L19 | für/ohne/durch/gegen/um + Akkusativ | Das ist für dich. | حرف اضافه + Akk |
 | PR14-01 | L19 | zu Hause / nach Hause / am Wochenende / in der Nacht | Am Wochenende bin ich zu Hause. | عبارت‌های ثابت |
 | ZM04-01 | L19 | am + Wochentag / im + Monat | Am Freitag habe ich Zeit. | روز و ماه |
-| MD02-01 ⚠ | L20 | Verb + Sie + … + bitte! | Kommen Sie bitte herein! | امر مؤدبانه |
+| MD02-01 | L20 | Verb + Sie + … + bitte! | Kommen Sie bitte herein! | امر مؤدبانه |
 | MD02-02 | L20 | du-Imperativ: Stamm + … ! | Komm her! | امر با du |
-| MD02-03 ⚠ | L20 | ihr-Imperativ: Verb-t + … ! | Kommt mit! | امر با ihr |
+| MD02-03 | L20 | ihr-Imperativ: Verb-t + … ! | Kommt mit! | امر با ihr |
 | SB19-01 | L20 | Imperativ + doch/mal/bitte + …! | Komm doch mal vorbei! | جملهٔ امری نرم |
 
 ## A1.2
 
 | شناسه | درس | الگو | مثال | نام |
 |---|---|---|---|---|
-| VB02-01 ⚠ | L01 | du/er: e → i/ie (geben, sprechen, lesen, sehen) | Er spricht Deutsch. | تغییر مصوت e→i |
-| VB02-02 ⚠ | L01 | du/er: a → ä (fahren, schlafen, tragen) | Er fährt nach Hamburg. | تغییر مصوت a→ä |
+| VB02-01 | L01 | du/er: e → i/ie (geben, sprechen, lesen, sehen) | Er spricht Deutsch. | تغییر مصوت e→i |
+| VB02-02 | L01 | du/er: a → ä (fahren, schlafen, tragen) | Er fährt nach Hamburg. | تغییر مصوت a→ä |
 | ZM02-01 | L02 | der/am + Ordinalzahl (-te/-ten) | Heute ist der erste Mai. | عدد ترتیبی و تاریخ |
 | KS15-01 | L03 | jeden/nächsten/letzten + Zeit-Nomen (Akkusativ ohne Präposition) | Jeden Tag lerne ich Deutsch. | قید زمان با Akkusativ |
 | SB11-01 | L03 | Temporal – Kausal – Modal – Lokal | Ich fahre morgen wegen der Arbeit mit dem Zug nach Hamburg. | ترتیب قیدها |
-| ZF11-01 ⚠ | L03 | Zeitangabe (gestern/heute/morgen) + Verb + Subjekt | Heute habe ich keine Zeit. | قید زمان در ابتدا |
+| ZF11-01 | L03 | Zeitangabe (gestern/heute/morgen) + Verb + Subjekt | Heute habe ich keine Zeit. | قید زمان در ابتدا |
 | NA17-01 | L04 | Menge/Maß + Nomen (ohne Präposition) | ein Kilo Tomaten, eine Flasche Wasser, zwei Stück Kuchen | مقدار و پیمانه |
 | VB06-01 | L04 | Hier darf man (nicht) + Infinitiv. | Hier darf man nicht rauchen. | dürfen (اجازه) |
 | VB06-02 | L04 | Subjekt + soll + … + Infinitiv (Auftrag eines anderen) | Der Arzt sagt, ich soll mehr schlafen. | sollen (دستور دیگری) |
 | VB06-03 | L04 | Ich mag + Akkusativ / Ich mag kein + Nomen. | Ich mag Schokolade. | mögen |
 | NA13-01 | L05 | Dieser/Diese/Dieses + Nomen + ist + Adjektiv. | Dieser Pullover ist schön. | حرف اشاره dies- |
-| NA13-02 ⚠ | L05 | Der/Die/Das hier (Demonstrativpronomen). | Welcher Pullover? – Der hier. | ضمیر اشاره der/die/das |
+| NA13-02 | L05 | Der/Die/Das hier (Demonstrativpronomen). | Welcher Pullover? – Der hier. | ضمیر اشاره der/die/das |
 | NA14-03 | L05 | Wem gehört …? – Das ist meiner/meine/meins. | Ist das dein Stift? – Ja, das ist meiner. | ضمیر ملکی (meiner) |
 | NA16-01 | L05 | Welcher/Welche/Welches + Nomen + …? | Welcher Bus fährt zum Bahnhof? | سؤال با welch- |
 | NA16-02 | L05 | Was für ein/eine + Nomen + …? | Was für ein Auto hast du? | سؤال با was für ein |
-| NA16-03 ⚠ | L05 | Jeder/Jede/Jedes + Nomen + Verb … | Jeder Schüler hat ein Buch. | jed- (هر) |
+| NA16-03 | L05 | Jeder/Jede/Jedes + Nomen + Verb … | Jeder Schüler hat ein Buch. | jed- (هر) |
 | ZM05-01 | L05 | Wie viel kostet …? – Das kostet … | Wie viel kostet das Brot? – Zwei Euro. | پرسیدن قیمت |
 | KS13-01 | L06 | Verb + mich/dich/ihn/sie/es/uns/euch/Sie (Akkusativ) | Ich liebe dich. | ضمیر مفعولی Akk |
 | KS13-02 | L06 | Verb + mir/dir/ihm/ihr/uns/euch/ihnen/Ihnen (Dativ) | Kannst du mir helfen? | ضمیر مفعولی Dat |
 | KS03-01 | L07 | Subjekt + Verb + dem/der/den + Nomen (Dativ) | Ich danke dem Lehrer. | مفعول داتیو |
 | KS03-02 | L07 | Wem + Verb + Subjekt? | Wem hilfst du? – Meiner Mutter. | wem؟ |
-| KS09-01 ⚠ | L07 | Mit wem / Für wen / Bei wem + Verb + Subjekt? | Mit wem gehst du? – Mit meinem Freund. | سؤال با حرف اضافه |
-| NA06-01 ⚠ | L07 | mit/von/zu + den + Plural + -n (Dativ Plural) | Ich spiele mit den Kindern. | n در داتیو جمع |
-| NA14-02 ⚠ | L07 | mit meinem/meiner/meinen + Nomen (Possessiv + Dativ) | Ich wohne mit meiner Schwester zusammen. | صفت ملکی در داتیو |
+| KS09-01 | L07 | Mit wem / Für wen / Bei wem + Verb + Subjekt? | Mit wem gehst du? – Mit meinem Freund. | سؤال با حرف اضافه |
+| NA06-01 | L07 | mit/von/zu + den + Plural + -n (Dativ Plural) | Ich spiele mit den Kindern. | n در داتیو جمع |
+| NA14-02 | L07 | mit meinem/meiner/meinen + Nomen (Possessiv + Dativ) | Ich wohne mit meiner Schwester zusammen. | صفت ملکی در داتیو |
 | PR07-01 | L07 | mit/bei/von/zu/nach/aus/seit + Dativ | Ich fahre mit dem Bus. | حرف اضافه + Dat |
 | PR12-01 | L07 | im/am/zum/zur/ins/beim/vom (Kontraktion) | Ich gehe zur Post und dann ins Café. | ادغام حرف اضافه |
 | KS06-01 | L08 | Subjekt + helfen/danken/antworten/gratulieren + Dativ | Ich helfe dir. | فعل‌های Dativ |
@@ -169,22 +169,22 @@
 | KS08-01 | L09 | Wo? → in/an/auf/unter/über + Dativ | Das Buch liegt auf dem Tisch. | حرف اضافهٔ دوحالته: کجا؟ |
 | KS08-02 | L09 | Wohin? → in/an/auf/unter/über + Akkusativ | Ich lege das Buch auf den Tisch. | حرف اضافهٔ دوحالته: به کجا؟ |
 | PR13-01 | L09 | Wo? (in/bei) – Wohin? (in/zu/nach) – Woher? (aus/von) | Woher kommst du? – Vom Bahnhof. | کجا/به کجا/از کجا |
-| PR05-01 ⚠ | L10 | ins/in die (Wohin?) – im/in der (Wo?) | Ich gehe ins Kino. | ins یا im |
-| PR05-02 ⚠ | L10 | an den See / auf den Markt / in die Stadt | Wir fahren an den See. | an/auf/in در مقصد |
-| VB16-01 ⚠ | L10 | stellen/legen/hängen + Akkusativ (Wohin?) – stehen/liegen/hängen + Dativ (Wo?) | Ich stelle die Flasche in den Kühlschrank. | فعل‌های وضعیت |
+| PR05-01 | L10 | ins/in die (Wohin?) – im/in der (Wo?) | Ich gehe ins Kino. | ins یا im |
+| PR05-02 | L10 | an den See / auf den Markt / in die Stadt | Wir fahren an den See. | an/auf/in در مقصد |
+| VB16-01 | L10 | stellen/legen/hängen + Akkusativ (Wohin?) – stehen/liegen/hängen + Dativ (Wo?) | Ich stelle die Flasche in den Kühlschrank. | فعل‌های وضعیت |
 | VB16-02 | L10 | sich setzen (Akkusativ) – sitzen (Dativ) | Ich setze mich auf das Sofa. | setzen/sitzen |
-| PR01-01 ⚠ | L11 | Subjekt + ist/wohnt + in/bei/neben/vor + Dativ | Ich wohne bei meinen Eltern. | حرف اضافهٔ مکان |
-| PR01-02 ⚠ | L11 | Ich gehe zu + Dativ / fahre nach + Stadt / nach Hause | Ich gehe zum Arzt. | zu یا nach |
+| PR01-01 | L11 | Subjekt + ist/wohnt + in/bei/neben/vor + Dativ | Ich wohne bei meinen Eltern. | حرف اضافهٔ مکان |
+| PR01-02 | L11 | Ich gehe zu + Dativ / fahre nach + Stadt / nach Hause | Ich gehe zum Arzt. | zu یا nach |
 | VB08-03 | L12 | hat/ist + … + Präfix-ge-Stamm (Perfekt trennbar) | Ich habe dich angerufen. | جداشدنی در Perfekt |
 | VB15-01 | L12 | ge- + Stamm + -t (schwaches Partizip) | Ich habe gekauft, gemacht, gearbeitet. | Partizip ضعیف |
 | VB15-02 | L12 | ge- + Stamm + -en (starkes Partizip) | Ich habe gegessen, geschrieben. | Partizip قوی |
-| VB15-03 ⚠ | L12 | Verben auf -ieren: Partizip ohne ge- | Ich habe studiert. | -ieren بدون ge |
+| VB15-03 | L12 | Verben auf -ieren: Partizip ohne ge- | Ich habe studiert. | -ieren بدون ge |
 | ZF03-01 | L12 | Subjekt + hat + … + Partizip II | Ich habe gestern Pizza gegessen. | Perfekt با haben |
 | ZF03-02 | L12 | Subjekt + ist + … + Partizip II (Bewegung/Veränderung) | Ich bin nach Hause gegangen. | Perfekt با sein |
 | ZF03-03 | L12 | W-Wort + hat/ist + Subjekt + … + Partizip II? | Was hast du am Wochenende gemacht? | سؤال در Perfekt |
-| VB03-01 ⚠ | L13 | starkes Verb: Partizip ge-…-en mit Vokalwechsel | Ich habe getrunken. | فعل قوی در Perfekt |
+| VB03-01 | L13 | starkes Verb: Partizip ge-…-en mit Vokalwechsel | Ich habe getrunken. | فعل قوی در Perfekt |
 | VB03-02 | L13 | starkes Verb: Präteritum mit Vokalwechsel, ohne -te | Er ging nach Hause. | فعل قوی در Präteritum |
-| VB04-01 ⚠ | L14 | gemischtes Verb: Vokalwechsel + -te/-t (denken, bringen, kennen, wissen) | Ich dachte an dich. | فعل مختلط |
+| VB04-01 | L14 | gemischtes Verb: Vokalwechsel + -te/-t (denken, bringen, kennen, wissen) | Ich dachte an dich. | فعل مختلط |
 | VB09-01 | L14 | be-/ver-/er-/ent-/ge-/zer-/emp- + Verb: untrennbar, Partizip ohne ge- | Ich verstehe dich. | فعل جدانشدنی |
 | ZF04-01 | L15 | Subjekt + war/hatte + … | Ich war gestern krank. | war/hatte |
 | ZF04-02 | L15 | Subjekt + konnte/musste/wollte + … + Infinitiv | Ich konnte nicht kommen. | فعل وجهی گذشته |
@@ -196,14 +196,14 @@
 | NG04-01 | L17 | nicht/kein …, sondern … | Ich komme nicht heute, sondern morgen. | نه …، بلکه … |
 | NS25-01 | L17 | Hauptsatz. Deshalb/Trotzdem/Außerdem + Verb + Subjekt … | Ich bin krank. | deshalb/trotzdem |
 | NS25-02 | L17 | Hauptsatz, sonst + Verb + Subjekt … | Beeil dich, sonst verpasst du den Bus. | sonst |
-| AD07-01 ⚠ | L18 | Subjekt + Verb + Adjektiv (als Adverb, ohne Endung) | Er spricht schnell. | صفت به‌عنوان قید |
+| AD07-01 | L18 | Subjekt + Verb + Adjektiv (als Adverb, ohne Endung) | Er spricht schnell. | صفت به‌عنوان قید |
 | AD08-01 | L18 | Subjekt + ist + Adjektiv-er + als + … | Berlin ist größer als Hamburg. | برتر (als) |
 | AD08-02 | L18 | Subjekt + ist + so + Adjektiv + wie + … | Mein Bruder ist so groß wie ich. | برابری (so … wie) |
 | AD08-03 | L18 | Subjekt + ist/Verb + am + Adjektiv-sten | Im Winter ist es am kältesten. | برترین (am -sten) |
 | AD08-05 | L18 | gern – lieber – am liebsten / gut – besser – am besten | Ich trinke gern Tee, lieber Kaffee und am liebsten Wasser. | صفت‌های بی‌قاعده |
 | PN06-01 | L18 | Es regnet / Es schneit / Es ist kalt | Heute regnet es. | es برای هوا |
-| PN06-02 ⚠ | L18 | Es gibt + Akkusativ | In der Stadt gibt es einen großen Park. | es gibt |
-| PN06-03 ⚠ | L18 | Es ist + Adjektiv, dass/zu + … | Es ist wichtig, dass du kommst. | es به‌عنوان جانشین |
+| PN06-02 | L18 | Es gibt + Akkusativ | In der Stadt gibt es einen großen Park. | es gibt |
+| PN06-03 | L18 | Es ist + Adjektiv, dass/zu + … | Es ist wichtig, dass du kommst. | es به‌عنوان جانشین |
 | TX15-01 | L19 | E-Mail: Anrede – Anlass – Bitte – Gruß | Liebe Frau Klein, ich schreibe Ihnen, weil ich eine Frage habe. | ساختار ایمیل |
 
 ## A2.1
@@ -215,23 +215,23 @@
 | KS07-02 | L02 | Subjekt + erklären/empfehlen/bringen + Dativ + Akkusativ | Kannst du mir den Weg erklären? | دو مفعولی با erklären |
 | SB13-01 | L02 | Dativ-Nomen vor Akkusativ-Nomen | Ich gebe dem Kind einen Apfel. | Dat پیش از Akk |
 | AD02-01 | L04 | Artikel + Adjektiv-e/-en + Nomen (Überblick) | der neue Tisch – die neuen Tische | پایانهٔ صفت: کلیات |
-| AD04-01 ⚠ | L04 | der/die/das + Adjektiv-e + Nomen (Nominativ Singular) | Der neue Lehrer ist nett. | صفت بعد از der |
+| AD04-01 | L04 | der/die/das + Adjektiv-e + Nomen (Nominativ Singular) | Der neue Lehrer ist nett. | صفت بعد از der |
 | AD04-02 | L04 | den/dem/der/des + Adjektiv-en + Nomen | Ich kaufe den roten Pullover. | صفت با -en |
-| AD06-01 ⚠ | L04 | Ich suche/brauche + Artikel + Adjektiv + Nomen | Ich brauche eine größere Wohnung. | صفت پیش از اسم در جمله |
-| AD05-01 ⚠ | L05 | ein + Adjektiv-er (mask.) / ein + Adjektiv-es (neutr.) | Das ist ein guter Film. | صفت بعد از ein |
+| AD06-01 | L04 | Ich suche/brauche + Artikel + Adjektiv + Nomen | Ich brauche eine größere Wohnung. | صفت پیش از اسم در جمله |
+| AD05-01 | L05 | ein + Adjektiv-er (mask.) / ein + Adjektiv-es (neutr.) | Das ist ein guter Film. | صفت بعد از ein |
 | AD05-02 | L05 | einen/einem/meinem + Adjektiv-en + Nomen | Ich suche einen günstigen Laptop. | صفت بعد از einen/einem |
-| AS07-01 ⚠ | L07 | Komma vor Nebensatz und Infinitivgruppe | Ich glaube, dass er kommt. | ویرگول |
+| AS07-01 | L07 | Komma vor Nebensatz und Infinitivgruppe | Ich glaube, dass er kommt. | ویرگول |
 | NS01-01 | L07 | Hauptsatz, weil + … + Verb | Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte. | weil |
-| NS01-02 ⚠ | L07 | Warum …? – Weil + … + Verb. | Warum kommst du nicht? – Weil ich krank bin. | جواب با weil |
+| NS01-02 | L07 | Warum …? – Weil + … + Verb. | Warum kommst du nicht? – Weil ich krank bin. | جواب با weil |
 | NS02-01 | L07 | Ich glaube/denke/weiß, dass + … + Verb | Ich glaube, dass er recht hat. | dass |
-| NS02-02 ⚠ | L07 | Es ist wichtig/schön, dass + … | Es ist schön, dass du da bist. | es ist …, dass |
+| NS02-02 | L07 | Es ist wichtig/schön, dass + … | Es ist schön, dass du da bist. | es ist …, dass |
 | SB04-01 | L07 | Hauptsatz, + Konjunktion + Subjekt + … + Verb (Ende) | Ich bleibe zu Hause, weil ich krank bin. | فعل آخر در پیرو |
 | SB04-02 | L07 | Nebensatz, + Verb + Subjekt + … (Nebensatz zuerst) | Weil ich krank bin, bleibe ich zu Hause. | پیرو در ابتدا |
 | SB05-01 | L07 | Verb-1 (Frage) – Verb-2 (Aussage) – Verb-Ende (Nebensatz) | Kommst du? – Ich komme. – …, dass ich komme. | جایگاه فعل: مرور |
 | NS03-01 | L08 | Wenn + … + Verb, + Verb + Subjekt … | Wenn es regnet, bleibe ich zu Hause. | wenn |
 | NS04-01 | L09 | Als + … + Verb (einmal, Vergangenheit), + Hauptsatz | Als ich zehn war, wohnten wir in Schiras. | als زمانی |
 | ZF04-03 | L10 | Subjekt + Präteritum (Erzählung) | Es war einmal ein König. | Präteritum روایی |
-| ZF09-01 ⚠ | L11 | mündlich: Perfekt; sein/haben/Modalverben: Präteritum | Ich bin ins Kino gegangen, aber ich war sehr müde. | Perfekt یا Präteritum |
+| ZF09-01 | L11 | mündlich: Perfekt; sein/haben/Modalverben: Präteritum | Ich bin ins Kino gegangen, aber ich war sehr müde. | Perfekt یا Präteritum |
 | ZF10-01 | L11 | Bericht/Zeitung: durchgehend Präteritum | Am Montag eröffnete die Stadt die neue Bibliothek. | زمان در متن نوشتاری |
 | KS12-01 | L13 | Subjekt + warten auf / denken an / sich freuen über + Akkusativ | Ich warte auf den Bus. | مفعول حرف‌اضافه‌ای + Akk |
 | KS12-02 | L13 | Subjekt + sprechen mit / träumen von / fragen nach + Dativ | Ich spreche mit dem Chef. | مفعول حرف‌اضافه‌ای + Dat |
@@ -240,8 +240,8 @@
 | VB12-01 | L13 | Subjekt + Verb + feste Präposition + Nomen | Ich bitte dich um Hilfe. | فعل با حرف اضافهٔ ثابت |
 | AD08-04 | L14 | der/die/das + Adjektiv-ste + Nomen | Das ist das billigste Handy. | برترین پیش از اسم |
 | ZF02-01 | L15 | Morgen/Nächste Woche + Verb (Präsens) = Zukunft | Morgen fahre ich nach Köln. | حال برای آینده |
-| ZF02-02 ⚠ | L15 | seit + Zeit + Präsens (dauert bis jetzt) | Ich wohne seit drei Jahren in Berlin. | seit + حال |
-| ZF06-01 ⚠ | L15 | Subjekt + wird + … + Infinitiv | Ich werde nächstes Jahr in Deutschland studieren. | آینده با werden |
+| ZF02-02 | L15 | seit + Zeit + Präsens (dauert bis jetzt) | Ich wohne seit drei Jahren in Berlin. | seit + حال |
+| ZF06-01 | L15 | Subjekt + wird + … + Infinitiv | Ich werde nächstes Jahr in Deutschland studieren. | آینده با werden |
 | ZF06-02 | L15 | Ich werde + … + Infinitiv (Versprechen) | Ich werde dich morgen anrufen. | قول با werden |
 | MD07-01 | L16 | Könnten/Würden Sie + mir + bitte + … + Infinitiv? | Könnten Sie mir bitte helfen? | درخواست مؤدبانه |
 | MD07-02 | L16 | Hätten Sie + (vielleicht) + Akkusativ? | Hätten Sie kurz Zeit? | hätten Sie…? |
@@ -251,26 +251,26 @@
 | NS23-01 | L18 | Ich habe Lust/Zeit/keine Angst, + … + zu + Infinitiv | Ich habe keine Lust, heute zu kochen. | اسم + zu-مصدر |
 | NS23-02 | L18 | Ich versuche/vergesse/beginne, + … + zu + Infinitiv | Ich versuche, jeden Tag zu lesen. | فعل + zu-مصدر |
 | NS23-03 | L18 | Es ist schwer/wichtig, + … + zu + Infinitiv | Es ist wichtig, Pausen zu machen. | es ist … zu |
-| AS08-01 ⚠ | L19 | Zusammen- und Getrenntschreibung | Ich möchte dich kennenlernen. | سرهم و جدانویسی |
+| AS08-01 | L19 | Zusammen- und Getrenntschreibung | Ich möchte dich kennenlernen. | سرهم و جدانویسی |
 | NA10-01 | L19 | Nomen + Nomen = Kompositum (Artikel vom letzten Teil) | die Haustür, der Kinderwagen, das Arbeitszimmer | اسم مرکب |
 | WB02-01 | L19 | Verbstamm + -ung / Adjektiv + -heit/-keit → die + Nomen | wohnen → die Wohnung, frei → die Freiheit | پسوند اسم‌ساز |
-| WB04-01 ⚠ | L19 | Adjektiv/Verb + Nomen = Kompositum | der Schreibtisch, die Waschmaschine, das Großraumbüro | ترکیب با صفت و فعل |
-| WB09-01 ⚠ | L19 | Ableitung: lehren → der Lehrer → die Lehrerin | Die Lehrerin lehrt Deutsch. | اشتقاق |
+| WB04-01 | L19 | Adjektiv/Verb + Nomen = Kompositum | der Schreibtisch, die Waschmaschine, das Großraumbüro | ترکیب با صفت و فعل |
+| WB09-01 | L19 | Ableitung: lehren → der Lehrer → die Lehrerin | Die Lehrerin lehrt Deutsch. | اشتقاق |
 
 ## A2.2
 
 | شناسه | درس | الگو | مثال | نام |
 |---|---|---|---|---|
-| KS04-01 ⚠ | L01 | der/die/das + Nomen + des/der + Nomen (Genitiv-Attribut) | die Farbe des Autos, am Ende der Woche | Genitiv پس از اسم |
+| KS04-01 | L01 | der/die/das + Nomen + des/der + Nomen (Genitiv-Attribut) | die Farbe des Autos, am Ende der Woche | Genitiv پس از اسم |
 | KS04-02 | L01 | Wessen + Nomen + ist das? | Wessen Tasche ist das? – Die Tasche meiner Schwester. | wessen؟ |
-| KS04-03 ⚠ | L01 | von + Dativ statt Genitiv (gesprochen) | das Auto von meinem Vater, die Wohnung von Anna | von به جای Genitiv |
+| KS04-03 | L01 | von + Dativ statt Genitiv (gesprochen) | das Auto von meinem Vater, die Wohnung von Anna | von به جای Genitiv |
 | NA07-01 | L01 | der/die/das + Nomen + des/der + Nomen(-s) | Das ist das Auto des Lehrers. | مالکیت با Genitiv |
 | NA07-02 | L01 | Name + -s + Nomen | Annas Bruder wohnt in Köln. | مالکیت اسم خاص |
 | NA08-01 | L01 | den/dem/des + Nomen (N-Deklination) + -(e)n | Ich frage den Studenten. | اسم‌های N-Deklination |
 | AD03-01 | L02 | Adjektiv + Artikelendung + Nomen (ohne Artikel) | Ich trinke kalten Kaffee. | صفت بدون حرف تعریف |
 | AD03-02 | L02 | Plural ohne Artikel: Adjektiv-e / mit + Adjektiv-en | Ich habe nette Kollegen. | صفت جمع بی‌حرف‌تعریف |
-| NA11-01 ⚠ | L03 | der/die + Adjektiv-e / ein + Adjektiv-er (als Person) | der Deutsche, ein Deutscher, die Kranken | صفت به‌عنوان اسم شخص |
-| NA11-02 ⚠ | L03 | etwas/nichts/viel + Adjektiv-es | Ich habe etwas Neues gelernt. | etwas Neues |
+| NA11-01 | L03 | der/die + Adjektiv-e / ein + Adjektiv-er (als Person) | der Deutsche, ein Deutscher, die Kranken | صفت به‌عنوان اسم شخص |
+| NA11-02 | L03 | etwas/nichts/viel + Adjektiv-es | Ich habe etwas Neues gelernt. | etwas Neues |
 | MD04-01 | L04 | Subjekt + würde + … + Infinitiv | Ich würde gern mehr reisen. | würde + مصدر |
 | MD04-02 | L04 | Subjekt + wäre/hätte + … | Ich hätte gern einen Kaffee. | wäre/hätte |
 | MD04-03 | L04 | Du solltest/könntest + … + Infinitiv (Rat) | Du solltest mehr schlafen. | توصیه |
@@ -284,30 +284,30 @@
 | NS12-01 | L07 | Während + … + Verb, + Hauptsatz (gleichzeitig) | Während ich koche, hört er Musik. | während زمانی |
 | NS14-01 | L07 | …, bis + … + Verb | Warte hier, bis ich zurückkomme. | bis |
 | ZF05-01 | L08 | Subjekt + hatte/war + … + Partizip II | Ich hatte schon gegessen, als er kam. | گذشتهٔ بعید |
-| ZF08-01 ⚠ | L08 | Zuerst … danach/dann … zum Schluss … (Reihenfolge) | Zuerst habe ich gefrühstückt, danach bin ich zur Arbeit gefahren. | ترتیب رویدادها |
+| ZF08-01 | L08 | Zuerst … danach/dann … zum Schluss … (Reihenfolge) | Zuerst habe ich gefrühstückt, danach bin ich zur Arbeit gefahren. | ترتیب رویدادها |
 | NS11-01 | L09 | Nachdem + … + Partizip + hatte/war, + Präteritum | Nachdem er gegessen hatte, ging er ins Bett. | nachdem (گذشته) |
 | NS11-02 | L09 | Nachdem + … + Partizip + hat/ist, + Präsens | Nachdem ich gefrühstückt habe, fahre ich zur Arbeit. | nachdem (حال) |
 | NS13-01 | L09 | Seitdem + … + Verb (Präsens), + Hauptsatz | Seitdem ich in Berlin wohne, spreche ich besser Deutsch. | seitdem |
-| SB12-01 ⚠ | L11 | Pronomen vor Nomen im Mittelfeld | Ich gebe ihm das Buch. | ضمیر پیش از اسم |
+| SB12-01 | L11 | Pronomen vor Nomen im Mittelfeld | Ich gebe ihm das Buch. | ضمیر پیش از اسم |
 | SB12-02 | L11 | Akkusativ-Pronomen vor Dativ-Pronomen | Ich gebe es ihm. | es ihm |
 | SB15-01 | L13 | auch/nur/sogar direkt vor dem betonten Teil | Nur Anna hat das gewusst. | جای nur/auch/sogar |
 | NS08-01 | L14 | …, ohne + … + zu + Infinitiv | Er ging, ohne Tschüss zu sagen. | ohne … zu |
 | NS09-01 | L14 | Statt + … + zu + Infinitiv, + Hauptsatz | Statt zu lernen, spielt er Computer. | statt … zu |
-| NG03-01 ⚠ | L15 | nie/niemand/nichts/nirgends + Verb | Ich war noch nie in Paris. | نفی مطلق |
-| NG03-02 ⚠ | L15 | noch nicht / nicht mehr / kein … mehr | Ich habe noch nicht gegessen. | هنوز نه / دیگر نه |
-| PN03-01 ⚠ | L15 | Man + Verb (3. Person Singular) | Man darf hier nicht parken. | man |
-| PN03-02 ⚠ | L15 | Jemand/Niemand/Jeder/Alle + Verb | Hat jemand meinen Schlüssel gesehen? | ضمیر مبهم شخص |
+| NG03-01 | L15 | nie/niemand/nichts/nirgends + Verb | Ich war noch nie in Paris. | نفی مطلق |
+| NG03-02 | L15 | noch nicht / nicht mehr / kein … mehr | Ich habe noch nicht gegessen. | هنوز نه / دیگر نه |
+| PN03-01 | L15 | Man + Verb (3. Person Singular) | Man darf hier nicht parken. | man |
+| PN03-02 | L15 | Jemand/Niemand/Jeder/Alle + Verb | Hat jemand meinen Schlüssel gesehen? | ضمیر مبهم شخص |
 | PN03-03 | L15 | etwas/nichts/alles + Verb | Ich habe nichts gehört. | ضمیر مبهم چیز |
-| PR02-01 ⚠ | L16 | Vor/Nach + Dativ (Zeit) + Verb + Subjekt … | Vor dem Essen wasche ich mir die Hände. | vor/nach زمانی |
+| PR02-01 | L16 | Vor/Nach + Dativ (Zeit) + Verb + Subjekt … | Vor dem Essen wasche ich mir die Hände. | vor/nach زمانی |
 | PR02-02 | L16 | seit/ab/von … bis + Zeit | Seit Montag bin ich krank. | seit/ab/von…bis |
 | PR02-03 | L16 | vor + Zeitraum (Dativ) = in der Vergangenheit | Vor zwei Jahren bin ich nach Deutschland gekommen. | vor (… پیش) |
 | PR02-04 | L16 | innerhalb/außerhalb + Genitiv | Innerhalb einer Woche bekommen Sie eine Antwort. | innerhalb |
 | ZM06-01 | L16 | Zahl + Prozent der + Genitiv + Verb | Etwa 30 Prozent der Befragten sind dagegen. | درصد |
 | ZM06-02 | L16 | die Hälfte / ein Drittel / die Mehrheit + Genitiv | Die Hälfte der Teilnehmer kam zu spät. | کسر و اکثریت |
 | PR03-01 | L17 | aus + Dativ (Motiv) / wegen + Genitiv (Ursache) | Aus Liebe hat er sie geheiratet. | حرف اضافهٔ علت |
-| PR04-01 ⚠ | L17 | mit/ohne + Mittel/Art und Weise | Ich schreibe mit dem Kuli. | حرف اضافهٔ ابزار و حالت |
-| WB01-01 ⚠ | L18 | Präfix ändert die Bedeutung (kommen → ankommen, bekommen, mitkommen) | Der Zug kommt an. | پیشوند و معنا |
-| WB03-01 ⚠ | L18 | Wortfamilie: fahren – die Fahrt – der Fahrer – die Abfahrt | Die Abfahrt ist um acht. | خانوادهٔ واژه |
+| PR04-01 | L17 | mit/ohne + Mittel/Art und Weise | Ich schreibe mit dem Kuli. | حرف اضافهٔ ابزار و حالت |
+| WB01-01 | L18 | Präfix ändert die Bedeutung (kommen → ankommen, bekommen, mitkommen) | Der Zug kommt an. | پیشوند و معنا |
+| WB03-01 | L18 | Wortfamilie: fahren – die Fahrt – der Fahrer – die Abfahrt | Die Abfahrt ist um acht. | خانوادهٔ واژه |
 | TX10-01 | L19 | Sehr geehrte/r … / Mit freundlichen Grüßen (Sie-Form) | Sehr geehrte Frau Weber, vielen Dank für Ihre E-Mail. | نامهٔ رسمی |
 | TX10-02 | L19 | Ich möchte Sie bitten, + … + zu + Infinitiv | Ich möchte Sie bitten, mir die Unterlagen zu schicken. | درخواست رسمی |
 | TX11-01 | L19 | Hallo/Liebe/Lieber … / Liebe Grüße (du-Form) | Liebe Anna, danke für deine Nachricht! | پیام دوستانه |

@@ -1,0 +1,296 @@
+# Practice for A1–A2 bank patterns that the written lessons did not practise (Pattern_Bank.md ⚠).
+# Written for content v1.0.3; added to the lesson that introduces the pattern (fix_103.py).
+# pattern | kind (t = type the sentence, c = single choice) | prompt | cue | answer | alternatives (;) | options (; , choice only) | feedback (fa)
+## AS — Aussprache und Schreibung
+AS02-01|c|Plural von „die Mutter“: zwei ___||Mütter||Mutter;Mütter;Muttern|اومْلاوت معنا را عوض می‌کند: Mutter (مفرد) ← Mütter (جمع).
+AS02-01|c|„Das Essen ist sehr ___.“ (خوب، زیبا)||schön||schon;schön|schon = «قبلاً/دیگر»، schön = «زیبا/خوب».
+AS02-01|c|„Ich habe ___ gegessen.“ (قبلاً)||schon||schon;schön|schon بدون اومْلاوت یعنی «قبلاً».
+AS02-01|c|„Ich ___ Deutsch lernen.“ (باید)||muss||muss;muß;müss|muss با u؛ müssen (مصدر) اومْلاوت دارد.
+AS03-01|c|Welches Wort hat den Laut [ʃ] (ش) am Anfang?||Sport||Sport;Spaß;Zeit;Buch|sp و st در ابتدای واژه «شپ/شت» تلفظ می‌شوند: Sport, Stadt.
+AS03-01|c|Welches Wort beginnt mit dem Laut [ts] (تس)?||Zeit||Zeit;Sohn;Sie;Saft|z همیشه «تس» است: Zeit, Zug.
+AS03-01|c|In welchem Wort klingt „ch“ wie in „ich“ (خ نرم)?||Milch||Milch;Buch;acht;Koch|بعد از e, i, ä, ö, ü و بعد از l/n/r: ch نرم (ich-Laut).
+AS03-01|c|Welches Wort hat „pf“?||Apfel||Apfel;Affe;Kopf­hörer;Hafen|pf با هم تلفظ می‌شود: Apfel, Kopf.
+AS04-01|c|Wo liegt die Betonung in „aufstehen“?||AUF-stehen||AUF-stehen;auf-STE-hen;auf-ste-HEN|پیشوند جداشدنی تکیه می‌گیرد: ˈaufstehen.
+AS04-01|c|Wo liegt die Betonung in „verstehen“?||ver-STE-hen||VER-stehen;ver-STE-hen;ver-ste-HEN|پیشوند جدانشدنی (ver-, be-, er-) تکیه نمی‌گیرد.
+AS04-01|c|Wo liegt die Betonung in „arbeiten“?||AR-bei-ten||AR-bei-ten;ar-BEI-ten;ar-bei-TEN|واژه‌های آلمانی بیشتر روی هجای اول تکیه دارند.
+AS06-01|c|Welche Schreibung ist richtig?||die Straße||die Straße;die strasse;die Strasse;die straße|اسم با حرف بزرگ؛ بعد از مصوت بلند (aa) → ß.
+AS06-01|c|Welche Schreibung ist richtig?||der Fluss||der Fluss;der Fluß;der fluss|بعد از مصوت کوتاه → ss: Fluss, Kuss, muss.
+AS06-01|t|ich wohne in der schillerstraße.||Ich wohne in der Schillerstraße.|||اول جمله و همهٔ اسم‌ها (Schillerstraße) با حرف بزرگ.
+AS06-01|t|das kind isst einen apfel.||Das Kind isst einen Apfel.|||اسم‌ها در آلمانی همیشه با حرف بزرگ نوشته می‌شوند.
+AS07-01|t|Ich glaube dass er kommt.||Ich glaube, dass er kommt.|||قبل از جملهٔ پیرو (dass, weil, ob, wenn) ویرگول می‌آید.
+AS07-01|t|Ich bleibe zu Hause weil ich krank bin.||Ich bleibe zu Hause, weil ich krank bin.|||ویرگول قبل از weil.
+AS07-01|t|Ich habe keine Zeit ins Kino zu gehen.||Ich habe keine Zeit, ins Kino zu gehen.|||گروه مصدری با zu بعد از اسم (Zeit) با ویرگول جدا می‌شود.
+AS07-01|t|Wenn es regnet nehme ich den Bus.||Wenn es regnet, nehme ich den Bus.|||جملهٔ پیرو در ابتدا: ویرگول قبل از فعل جملهٔ اصلی.
+AS08-01|c|Welche Schreibung ist richtig?||Ich möchte dich kennenlernen.||Ich möchte dich kennenlernen.;Ich möchte dich kennen lernen.;Ich möchte dich Kennenlernen.|kennenlernen سرهم نوشته می‌شود (هر دو شکل مجاز است، ولی سرهم رایج‌تر است).
+AS08-01|c|Welche Schreibung ist richtig?||Wir gehen spazieren.||Wir gehen spazieren.;Wir gehenspazieren.;Wir gehen Spazieren.|فعل + فعل جدا نوشته می‌شود: spazieren gehen.
+AS08-01|c|Welche Schreibung ist richtig?||Ich fahre Rad.||Ich fahre Rad.;Ich fahre rad.;Ich radfahre.|Rad fahren: اسم + فعل، جدا و Rad با حرف بزرگ.
+## MD01 / ZF01 / KS01 — einfache Aussagen
+MD01-01|t|Ich komme aus dem Iran.|(er)|Er kommt aus dem Iran.|||جملهٔ خبری: نهاد + فعل (جایگاه ۲) + بقیه.
+MD01-01|t|Ich wohne in Teheran.|(wir)|Wir wohnen in Teheran.|||فعل با نهاد هماهنگ می‌شود: wir wohnen.
+MD01-01|t|Ich heiße Sara.|(sie)|Sie heißt Sara.|||sie (او، زن) → heißt.
+MD01-01|t|Ich spreche Persisch.|(du)|Du sprichst Persisch.|||sprechen: du sprichst (e → i).
+ZF01-01|t|Ich lerne Deutsch.|(jeden Tag)|Ich lerne jeden Tag Deutsch.|Jeden Tag lerne ich Deutsch.||قید زمان معمولاً قبل از مفعول می‌آید.
+ZF01-01|t|Wir arbeiten.|(in Berlin)|Wir arbeiten in Berlin.|||مکان بعد از فعل.
+ZF01-01|t|Er trinkt Kaffee.|(am Morgen)|Er trinkt am Morgen Kaffee.|Am Morgen trinkt er Kaffee.||زمان قبل از مفعول: am Morgen Kaffee.
+ZF01-01|t|Sie spielt Tennis.|(heute)|Sie spielt heute Tennis.|Heute spielt sie Tennis.||heute قبل از مفعول.
+KS01-01|t|Der Mann ___ Lehrer.|(sein)|Der Mann ist Lehrer.|||شغل بدون حرف تعریف: Er ist Lehrer.
+KS01-01|t|Meine Mutter ___ Ärztin.|(sein)|Meine Mutter ist Ärztin.|||Nominativ + ist + Nominativ.
+KS01-01|t|Das ___ mein Bruder.|(sein)|Das ist mein Bruder.|||Das ist + Nominativ.
+KS01-01|t|Wir ___ Studenten.|(sein)|Wir sind Studenten.|||wir sind.
+## AD01 / AD04–AD07 — Adjektive
+AD01-02|t|Der Film ist langweilig.|(ich finde …)|Ich finde den Film langweilig.|||finden + Akkusativ + صفت: der Film → den Film.
+AD01-02|t|Die Wohnung ist schön.|(ich finde …)|Ich finde die Wohnung schön.|||مؤنث در Akkusativ تغییر نمی‌کند.
+AD01-02|t|Das Buch ist interessant.|(wir finden …)|Wir finden das Buch interessant.|||خنثی در Akkusativ: das.
+AD01-02|t|Der Kaffee ist zu stark.|(er findet …)|Er findet den Kaffee zu stark.|||der → den.
+AD04-01|t|Der Lehrer ist nett.|(neu)|Der neue Lehrer ist nett.|||بعد از der/die/das در Nominativ مفرد: صفت + e.
+AD04-01|t|Die Lampe ist teuer.|(groß)|Die große Lampe ist teuer.|||die + صفت-e.
+AD04-01|t|Das Auto ist schnell.|(rot)|Das rote Auto ist schnell.|||das + صفت-e.
+AD04-01|t|Der Tisch ist kaputt.|(alt)|Der alte Tisch ist kaputt.|||der + صفت-e.
+AD05-01|t|Das ist ein Film.|(gut)|Das ist ein guter Film.|||ein + صفت-er برای مذکر.
+AD05-01|t|Das ist ein Auto.|(neu)|Das ist ein neues Auto.|||ein + صفت-es برای خنثی.
+AD05-01|t|Das ist eine Stadt.|(schön)|Das ist eine schöne Stadt.|||eine + صفت-e برای مؤنث.
+AD05-01|t|Das ist ein Tisch.|(klein)|Das ist ein kleiner Tisch.|||مذکر: ein kleiner.
+AD06-01|t|Ich brauche eine Wohnung.|(groß)|Ich brauche eine große Wohnung.|||Akkusativ مؤنث: eine große.
+AD06-01|t|Ich suche einen Job.|(neu)|Ich suche einen neuen Job.|||Akkusativ مذکر: einen neuen.
+AD06-01|t|Wir kaufen ein Sofa.|(bequem)|Wir kaufen ein bequemes Sofa.|||Akkusativ خنثی: ein bequemes.
+AD06-01|t|Er hat einen Hund.|(klein)|Er hat einen kleinen Hund.|||einen + صفت-en.
+AD07-01|t|Er spricht.|(schnell)|Er spricht schnell.|||صفت به‌عنوان قید بدون پسوند می‌آید.
+AD07-01|t|Sie singt.|(schön)|Sie singt schön.|||قید بدون پسوند: schön.
+AD07-01|t|Wir arbeiten.|(gut)|Wir arbeiten gut.|||gut به‌عنوان قید: بدون پسوند.
+AD07-01|t|Du fährst.|(zu schnell)|Du fährst zu schnell.|||zu + صفت: «بیش از حد».
+## NA — Nomen, Artikel
+NA12-01|t|Ich komme aus ___.|(Deutschland)|Ich komme aus Deutschland.|||بیشتر کشورها بدون حرف تعریف.
+NA12-01|t|Ich komme aus ___.|(die Türkei)|Ich komme aus der Türkei.|||کشورهای مؤنث با حرف تعریف: aus der Türkei (Dativ).
+NA12-01|t|Er kommt aus ___.|(der Iran)|Er kommt aus dem Iran.|Er kommt aus Iran.||der Iran → aus dem Iran (Dativ).
+NA12-01|t|Sie kommt aus ___.|(die Schweiz)|Sie kommt aus der Schweiz.|||die Schweiz → aus der Schweiz.
+NA01-01|c|___ Wohnung||die||der;die;das|اسم‌های با -ung همیشه مؤنث‌اند.
+NA01-01|c|___ Freiheit||die||der;die;das|-heit / -keit → die.
+NA01-01|c|___ Information||die||der;die;das|-ion → die.
+NA01-01|c|___ Freundschaft||die||der;die;das|-schaft → die.
+NA01-02|c|___ Lehrer||der||der;die;das|-er (برای شخص/ابزار) معمولاً der.
+NA01-02|c|___ Frühling||der||der;die;das|-ling → der.
+NA01-02|c|___ Tourismus||der||der;die;das|-ismus → der.
+NA01-03|c|___ Mädchen||das||der;die;das|-chen همیشه das (حتی برای دختر!).
+NA01-03|c|___ Dokument||das||der;die;das|-ment → das.
+NA01-03|c|___ Zentrum||das||der;die;das|-um → das.
+NA01-03|c|___ Brötchen||das||der;die;das|-chen → das.
+NA03-01|t|Das ist ___ Stuhl.|(ein)|Das ist ein Stuhl.|||مذکر: ein.
+NA03-01|t|Das ist ___ Lampe.|(ein)|Das ist eine Lampe.|||مؤنث: eine.
+NA03-01|t|Das ist ___ Buch.|(ein)|Das ist ein Buch.|||خنثی: ein.
+NA03-01|t|Das ist ___ Tasche.|(ein)|Das ist eine Tasche.|||مؤنث: eine.
+NA05-01|t|ein Buch – zwei ___|(Buch)|zwei Bücher|||-er با اومْلاوت: Buch → Bücher.
+NA05-01|t|eine Lampe – zwei ___|(Lampe)|zwei Lampen|||مؤنث‌های -e: + n.
+NA05-01|t|ein Tisch – zwei ___|(Tisch)|zwei Tische|||بسیاری از مذکرها: + e.
+NA05-01|t|ein Auto – zwei ___|(Auto)|zwei Autos|||واژه‌های مختوم به مصوت (-o, -a): + s.
+NA13-02|t|Welcher Pullover? – ___ hier.|(der)|Der hier.|||ضمیر اشاره = حرف تعریف: der hier.
+NA13-02|t|Welche Jacke? – ___ hier.|(die)|Die hier.|||die Jacke → die hier.
+NA13-02|t|Welches Hemd? – ___ da.|(das)|Das da.|||das Hemd → das da.
+NA13-02|t|Welche Schuhe? – ___ hier.|(Plural)|Die hier.|||جمع: die.
+NA16-03|t|___ Schüler hat ein Buch.|(jed-)|Jeder Schüler hat ein Buch.|||jed- مثل der: der Schüler → jeder.
+NA16-03|t|___ Woche spiele ich Fußball.|(jed-)|Jede Woche spiele ich Fußball.|||die Woche → jede (Akkusativ زمان).
+NA16-03|t|___ Kind bekommt ein Eis.|(jed-)|Jedes Kind bekommt ein Eis.|||das Kind → jedes.
+NA16-03|t|Ich trinke ___ Morgen Kaffee.|(jed-, der Morgen)|Ich trinke jeden Morgen Kaffee.|||زمان در Akkusativ: jeden Morgen.
+NA06-01|t|Ich spiele mit den ___.|(die Kinder)|Ich spiele mit den Kindern.|||Dativ جمع: + n.
+NA06-01|t|Er spricht mit den ___.|(die Freunde)|Er spricht mit den Freunden.|||Freunde → Freunden.
+NA06-01|t|Wir fahren zu den ___.|(die Großeltern)|Wir fahren zu den Großeltern.|||مختوم به -n: n اضافه نمی‌شود.
+NA06-01|t|Sie hilft den ___.|(die Schüler)|Sie hilft den Schülern.|||helfen + Dativ: den Schülern.
+NA14-02|t|Ich wohne mit ___ Schwester zusammen.|(mein)|Ich wohne mit meiner Schwester zusammen.|||mit + Dativ مؤنث: meiner.
+NA14-02|t|Er spielt mit ___ Bruder.|(sein)|Er spielt mit seinem Bruder.|||Dativ مذکر: seinem.
+NA14-02|t|Wir fahren mit ___ Auto.|(unser)|Wir fahren mit unserem Auto.|||Dativ خنثی: unserem.
+NA14-02|t|Sie spricht mit ___ Eltern.|(ihr)|Sie spricht mit ihren Eltern.|||Dativ جمع: ihren.
+NA11-01|t|Er ist ___.|(deutsch → Person)|Er ist Deutscher.|||ein Deutscher / der Deutsche: صفت به‌عنوان اسم.
+NA11-01|t|Sie ist ___.|(deutsch → Person)|Sie ist Deutsche.|||زن: Deutsche.
+NA11-01|t|Der Arzt hilft den ___.|(krank → Plural)|Der Arzt hilft den Kranken.|||Dativ جمع: den Kranken.
+NA11-02|t|Ich habe etwas gelernt.|(neu)|Ich habe etwas Neues gelernt.|||etwas + صفت با حرف بزرگ و -es.
+NA11-02|t|Er sagt nichts.|(gut)|Er sagt nichts Gutes.|||nichts + Adjektiv-es.
+NA11-02|t|Ich wünsche dir alles.|(gut)|Ich wünsche dir alles Gute.|||بعد از alles: -e (alles Gute).
+## Satzbau
+SB08-01|t|Ich fahre morgen nach Berlin.|(Morgen …)|Morgen fahre ich nach Berlin.|||قید در ابتدا → فعل جایگاه ۲، نهاد بعد از فعل.
+SB08-01|t|Ich kaufe den Kuchen im Supermarkt.|(Den Kuchen …)|Den Kuchen kaufe ich im Supermarkt.|||مفعول در ابتدا برای تأکید؛ فعل همچنان دوم.
+SB08-01|t|Wir essen um sieben Uhr.|(Um sieben Uhr …)|Um sieben Uhr essen wir.|||فعل دوم، نهاد سوم.
+SB10-01|t|Ich habe heute frei.|(Heute …)|Heute habe ich frei.|||Inversion: Heute + habe + ich.
+SB10-01|t|Er arbeitet am Montag.|(Am Montag …)|Am Montag arbeitet er.|||Am Montag + فعل + نهاد.
+SB10-01|t|Wir gehen am Abend ins Kino.|(Am Abend …)|Am Abend gehen wir ins Kino.|||فعل جایگاه ۲.
+SB10-01|t|Ich habe jetzt keine Zeit.|(Jetzt …)|Jetzt habe ich keine Zeit.|||Jetzt + habe + ich.
+ZF11-01|t|Ich habe heute keine Zeit.|(Heute …)|Heute habe ich keine Zeit.|||قید زمان در ابتدا: فعل دوم.
+ZF11-01|t|Er war gestern krank.|(Gestern …)|Gestern war er krank.|||Gestern + war + er.
+ZF11-01|t|Wir besuchen morgen Oma.|(Morgen …)|Morgen besuchen wir Oma.|||Morgen + فعل + wir.
+ZF11-01|t|Ich habe am Wochenende Deutsch gelernt.|(Am Wochenende …)|Am Wochenende habe ich Deutsch gelernt.|||فعل کمکی دوم، Partizip آخر.
+SB20-01|c|Am Montag kauft Anna im Supermarkt Brot. – Wann kauft Anna Brot?||Am Montag.||Am Montag.;Im Supermarkt.;Brot.;Anna.|Wann؟ = زمان.
+SB20-01|c|Am Montag kauft Anna im Supermarkt Brot. – Wo kauft Anna Brot?||Im Supermarkt.||Am Montag.;Im Supermarkt.;Brot.;Anna.|Wo؟ = مکان.
+SB20-01|c|Am Montag kauft Anna im Supermarkt Brot. – Was kauft Anna?||Brot.||Am Montag.;Im Supermarkt.;Brot.;Anna.|Was؟ = مفعول.
+SB20-01|t|Anna kauft am Montag im Supermarkt Brot.|(Im Supermarkt …)|Im Supermarkt kauft Anna am Montag Brot.|||هر جزء می‌تواند اول بیاید؛ فعل همیشه دوم.
+SB06-01|t|Ich sehe einen Film.|(Perfekt, gestern)|Ich habe gestern einen Film gesehen.|||قاب جمله: habe … gesehen.
+SB06-01|t|Ich stehe um sechs Uhr auf.|(müssen)|Ich muss um sechs Uhr aufstehen.|||muss … aufstehen: مصدر در آخر.
+SB06-01|t|Er ruft seine Mutter an.|(Perfekt)|Er hat seine Mutter angerufen.|||hat … angerufen.
+SB06-01|t|Wir kaufen heute ein.|(wollen)|Wir wollen heute einkaufen.|||wollen … einkaufen.
+SB07-01|t|Ich gebe meinem Freund ein Buch.|(Perfekt, heute)|Ich habe heute meinem Freund ein Buch gegeben.|||ترتیب: نهاد – زمان – Dativ – Akkusativ.
+SB07-01|t|Er schenkt seiner Frau Blumen.|(morgen)|Er schenkt seiner Frau morgen Blumen.|Er schenkt morgen seiner Frau Blumen.||زمان معمولاً قبل از Akkusativ.
+SB07-01|t|Sie zeigt dem Gast das Zimmer.|(jetzt)|Sie zeigt dem Gast jetzt das Zimmer.|Sie zeigt jetzt dem Gast das Zimmer.||Dativ-اسم پیش از Akkusativ-اسم.
+SB12-01|t|Ich gebe dem Kind das Buch.|(dem Kind → ihm)|Ich gebe ihm das Buch.|||ضمیر قبل از اسم.
+SB12-01|t|Er zeigt der Frau den Weg.|(der Frau → ihr)|Er zeigt ihr den Weg.|||ihr (ضمیر Dativ) قبل از den Weg.
+SB12-01|t|Ich gebe dem Kind das Buch.|(das Buch → es)|Ich gebe es dem Kind.|||ضمیر Akkusativ (es) قبل از اسم Dativ.
+SB12-01|t|Wir schenken den Eltern eine Reise.|(den Eltern → ihnen)|Wir schenken ihnen eine Reise.|||ihnen قبل از eine Reise.
+## Fragen
+PN02-01|t|___ kommen Sie? – Aus Spanien.|(woher)|Woher kommen Sie?|||Woher = از کجا.
+PN02-01|t|___ wohnst du? – In Hamburg.|(wo)|Wo wohnst du?|||Wo = کجا (مکان).
+PN02-01|t|___ fährst du? – Nach Wien.|(wohin)|Wohin fährst du?|||Wohin = به کجا.
+PN02-01|t|___ beginnt der Kurs? – Um neun Uhr.|(wann)|Wann beginnt der Kurs?|||Wann = کی.
+PN02-01|t|___ lernst du Deutsch? – Weil ich in Wien arbeite.|(warum)|Warum lernst du Deutsch?|||Warum = چرا.
+SB02-03|c|Kommst du nicht mit? – ___, ich komme mit.||Doch||Ja;Doch;Nein|جواب مثبت به سؤال منفی: Doch!
+SB02-03|c|Hast du keinen Hunger? – ___, ich habe Hunger.||Doch||Ja;Doch;Nein|سؤال منفی + جواب مثبت = Doch.
+SB02-03|c|Hast du Hunger? – ___, ich habe Hunger.||Ja||Ja;Doch;Nein|سؤال مثبت + جواب مثبت = Ja.
+SB02-03|c|Bist du nicht müde? – ___, ich bin nicht müde.||Nein||Ja;Doch;Nein|تأیید منفی = Nein.
+KS09-01|t|Ich gehe mit meinem Freund ins Kino. – ___ gehst du ins Kino?|(mit …)|Mit wem gehst du ins Kino?|||mit + wem (Dativ).
+KS09-01|t|Das Geschenk ist für meine Mutter. – ___ ist das Geschenk?|(für …)|Für wen ist das Geschenk?|||für + wen (Akkusativ).
+KS09-01|t|Ich wohne bei meiner Tante. – ___ wohnst du?|(bei …)|Bei wem wohnst du?|||bei + wem.
+KS09-01|t|Ich spreche mit dem Lehrer. – ___ sprichst du?|(mit …)|Mit wem sprichst du?|||mit wem؟
+NS01-02|t|Warum kommst du nicht? – ___|(ich bin krank)|Weil ich krank bin.|||جواب با weil: فعل در آخر.
+NS01-02|t|Warum lernst du Deutsch? – ___|(ich möchte in Deutschland arbeiten)|Weil ich in Deutschland arbeiten möchte.|||فعل صرف‌شده (möchte) آخر.
+NS01-02|t|Warum bist du müde? – ___|(ich habe schlecht geschlafen)|Weil ich schlecht geschlafen habe.|||habe در آخر.
+NS01-02|t|Warum gehst du zum Arzt? – ___|(ich habe Kopfschmerzen)|Weil ich Kopfschmerzen habe.|||weil … habe.
+NS02-02|t|Du bist da. Das ist schön.|(Es ist schön, dass …)|Es ist schön, dass du da bist.|||es ist + صفت + dass: فعل آخر.
+NS02-02|t|Du lernst jeden Tag. Das ist wichtig.|(Es ist wichtig, dass …)|Es ist wichtig, dass du jeden Tag lernst.|||dass … lernst.
+NS02-02|t|Ihr kommt mit. Das ist toll.|(Es ist toll, dass …)|Es ist toll, dass ihr mitkommt.|||جداشدنی در پیرو سرهم: mitkommt.
+NS02-02|t|Er hat keine Zeit. Das ist schade.|(Es ist schade, dass …)|Es ist schade, dass er keine Zeit hat.|||hat در آخر.
+## Verben
+VB02-01|t|Ich spreche Deutsch.|(er)|Er spricht Deutsch.|||e → i: er spricht.
+VB02-01|t|Ich lese ein Buch.|(du)|Du liest ein Buch.|||e → ie: du liest.
+VB02-01|t|Ich gebe dir das Geld.|(er)|Er gibt dir das Geld.|||geben: er gibt.
+VB02-01|t|Ich sehe den Bus.|(sie, Sing.)|Sie sieht den Bus.|||sehen: sie sieht.
+VB02-02|t|Ich fahre nach Hamburg.|(er)|Er fährt nach Hamburg.|||a → ä: er fährt.
+VB02-02|t|Ich schlafe lange.|(du)|Du schläfst lange.|||du schläfst.
+VB02-02|t|Ich trage eine Jacke.|(sie, Sing.)|Sie trägt eine Jacke.|||tragen: sie trägt.
+VB02-02|t|Wir waschen das Auto.|(er)|Er wäscht das Auto.|||waschen: er wäscht.
+VB03-01|t|Ich trinke Wasser.|(Perfekt)|Ich habe Wasser getrunken.|||trinken → getrunken (i → u).
+VB03-01|t|Er schreibt einen Brief.|(Perfekt)|Er hat einen Brief geschrieben.|||schreiben → geschrieben.
+VB03-01|t|Wir finden den Schlüssel.|(Perfekt)|Wir haben den Schlüssel gefunden.|||finden → gefunden.
+VB03-01|t|Sie spricht mit dem Chef.|(Perfekt)|Sie hat mit dem Chef gesprochen.|||sprechen → gesprochen.
+VB04-01|t|Ich denke an dich.|(Präteritum)|Ich dachte an dich.|||denken → dachte (فعل مختلط).
+VB04-01|t|Er bringt Blumen.|(Perfekt)|Er hat Blumen gebracht.|||bringen → gebracht.
+VB04-01|t|Kennst du den Mann?|(Präteritum)|Kanntest du den Mann?|||kennen → kannte.
+VB04-01|t|Ich weiß das nicht.|(Perfekt)|Ich habe das nicht gewusst.|||wissen → gewusst.
+VB08-02|t|Ich stehe morgen früh auf.|(müssen)|Ich muss morgen früh aufstehen.|||با فعل وجهی، پیشوند و فعل سرهم در آخر: aufstehen.
+VB08-02|t|Er kauft am Samstag ein.|(wollen)|Er will am Samstag einkaufen.|||will … einkaufen.
+VB08-02|t|Wir kommen mit.|(können)|Wir können mitkommen.|||können … mitkommen.
+VB08-02|t|Du rufst deine Mutter an.|(sollen)|Du sollst deine Mutter anrufen.|||sollst … anrufen.
+VB15-03|t|Ich studiere Medizin.|(Perfekt)|Ich habe Medizin studiert.|||-ieren بدون ge-: studiert.
+VB15-03|t|Er telefoniert mit Anna.|(Perfekt)|Er hat mit Anna telefoniert.|||telefoniert.
+VB15-03|t|Wir reparieren das Fahrrad.|(Perfekt)|Wir haben das Fahrrad repariert.|||repariert.
+VB15-03|t|Sie fotografiert die Stadt.|(Perfekt)|Sie hat die Stadt fotografiert.|||fotografiert.
+VB16-01|t|Ich ___ die Flasche in den Kühlschrank.|(stellen)|Ich stelle die Flasche in den Kühlschrank.|||stellen (Wohin? + Akkusativ).
+VB16-01|t|Die Flasche ___ im Kühlschrank.|(stehen)|Die Flasche steht im Kühlschrank.|||stehen (Wo? + Dativ).
+VB16-01|t|Ich ___ das Buch auf den Tisch.|(legen)|Ich lege das Buch auf den Tisch.|||legen + auf den (Akkusativ).
+VB16-01|t|Das Buch ___ auf dem Tisch.|(liegen)|Das Buch liegt auf dem Tisch.|||liegen + auf dem (Dativ).
+## Imperativ
+MD02-01|t|Sie kommen herein.|(Imperativ)|Kommen Sie bitte herein!|Kommen Sie herein!||امر مؤدبانه: فعل + Sie (+ bitte).
+MD02-01|t|Sie nehmen Platz.|(Imperativ)|Nehmen Sie bitte Platz!|Nehmen Sie Platz!||Nehmen Sie Platz!
+MD02-01|t|Sie warten einen Moment.|(Imperativ)|Warten Sie bitte einen Moment!|Warten Sie einen Moment!||فعل اول، Sie دوم.
+MD02-01|t|Sie füllen das Formular aus.|(Imperativ)|Füllen Sie bitte das Formular aus!|Füllen Sie das Formular aus!||پیشوند در آخر: aus.
+MD02-03|t|Ihr kommt mit.|(Imperativ)|Kommt mit!|Kommt bitte mit!||امر با ihr = شکل ihr بدون ضمیر.
+MD02-03|t|Ihr seid leise.|(Imperativ)|Seid leise!|Seid bitte leise!||sein → Seid!
+MD02-03|t|Ihr macht die Hausaufgaben.|(Imperativ)|Macht die Hausaufgaben!|Macht bitte die Hausaufgaben!||Macht …!
+MD02-03|t|Ihr hört gut zu.|(Imperativ)|Hört gut zu!|Hört bitte gut zu!||پیشوند در آخر: zu.
+## Negation
+NG02-01|t|Ich habe ein Auto.|(verneinen)|Ich habe kein Auto.|||اسم با ein → kein.
+NG02-01|t|Ich komme heute.|(verneinen)|Ich komme heute nicht.|||فعل/جمله → nicht.
+NG02-01|t|Das ist mein Buch.|(verneinen)|Das ist nicht mein Buch.|||اسم با mein/der → nicht.
+NG02-01|t|Er trinkt Kaffee.|(verneinen)|Er trinkt keinen Kaffee.|||اسم بدون حرف تعریف → kein (Akkusativ: keinen).
+NG03-01|t|Ich war schon einmal in Paris.|(nie)|Ich war noch nie in Paris.|||schon einmal ↔ noch nie.
+NG03-01|t|Jemand ist zu Hause.|(niemand)|Niemand ist zu Hause.|||jemand ↔ niemand.
+NG03-01|t|Ich habe etwas gekauft.|(nichts)|Ich habe nichts gekauft.|||etwas ↔ nichts.
+NG03-01|t|Er geht immer ins Kino.|(nie)|Er geht nie ins Kino.|||immer ↔ nie.
+NG03-02|t|Hast du schon gegessen? – Nein, ___|(noch nicht)|Nein, ich habe noch nicht gegessen.|||schon ↔ noch nicht.
+NG03-02|t|Wohnst du noch in Berlin? – Nein, ___|(nicht mehr)|Nein, ich wohne nicht mehr in Berlin.|||noch ↔ nicht mehr.
+NG03-02|t|Hast du noch Geld? – Nein, ___|(kein … mehr)|Nein, ich habe kein Geld mehr.|||noch + اسم ↔ kein … mehr.
+NG03-02|t|Rauchst du noch? – Nein, ___|(nicht mehr)|Nein, ich rauche nicht mehr.|||nicht mehr = دیگر نه.
+## Pronomen
+PN03-01|t|Hier darf ___ nicht parken.|(man)|Hier darf man nicht parken.|||man + فعل سوم‌شخص مفرد.
+PN03-01|t|In Deutschland ___ man viel Brot.|(essen)|In Deutschland isst man viel Brot.|||man isst (مثل er).
+PN03-01|t|Wie ___ man das?|(schreiben)|Wie schreibt man das?|||man schreibt.
+PN03-01|t|Im Kurs ___ man Deutsch.|(sprechen)|Im Kurs spricht man Deutsch.|||man spricht.
+PN03-02|t|___ meinen Schlüssel gesehen?|(jemand, Perfekt: hat)|Hat jemand meinen Schlüssel gesehen?|||jemand = کسی (مثل er).
+PN03-02|t|___ ist im Büro.|(niemand)|Niemand ist im Büro.|||niemand + فعل مفرد.
+PN03-02|t|___ sind heute da.|(alle)|Alle sind heute da.|||alle + فعل جمع.
+PN03-02|t|___ kennt das Lied.|(jeder)|Jeder kennt das Lied.|||jeder + فعل مفرد.
+PN06-02|t|In der Stadt ist ein großer Park.|(es gibt)|In der Stadt gibt es einen großen Park.|||es gibt + Akkusativ: einen großen Park.
+PN06-02|t|Im Kühlschrank ist keine Milch.|(es gibt)|Im Kühlschrank gibt es keine Milch.|||es gibt + Akkusativ.
+PN06-02|t|Hier ist ein Supermarkt.|(es gibt)|Hier gibt es einen Supermarkt.|||ein → einen (Akkusativ).
+PN06-02|t|Heute ist Fisch.|(es gibt)|Heute gibt es Fisch.|||es gibt (غذا/برنامه).
+PN06-03|t|Du kommst. Das ist wichtig.|(Es ist wichtig, dass …)|Es ist wichtig, dass du kommst.|||es به‌جای جملهٔ پیرو.
+PN06-03|t|Deutsch lernen ist schwer.|(Es ist schwer, … zu …)|Es ist schwer, Deutsch zu lernen.|||es ist + صفت + zu-مصدر.
+PN06-03|t|Früh aufstehen ist gesund.|(Es ist gesund, … zu …)|Es ist gesund, früh aufzustehen.|||جداشدنی: aufzustehen.
+PN06-03|t|Hier parken ist verboten.|(Es ist verboten, … zu …)|Es ist verboten, hier zu parken.|||zu + مصدر در آخر.
+## Kasus und Präpositionen
+KS05-01|t|Ich brauche ___ Stift.|(ein)|Ich brauche einen Stift.|||brauchen + Akkusativ: einen.
+KS05-01|t|Wir suchen ___ Wohnung.|(eine)|Wir suchen eine Wohnung.|||مؤنث در Akkusativ بی‌تغییر.
+KS05-01|t|Er kauft ___ Tisch.|(der)|Er kauft den Tisch.|||der → den.
+KS05-01|t|Nimmst du ___ Apfel?|(der)|Nimmst du den Apfel?|||nehmen + Akkusativ: den.
+KS04-01|t|die Farbe – das Auto|(Genitiv)|die Farbe des Autos|||Genitiv خنثی: des + -s.
+KS04-01|t|das Ende – die Woche|(Genitiv)|das Ende der Woche|||Genitiv مؤنث: der.
+KS04-01|t|der Name – der Lehrer|(Genitiv)|der Name des Lehrers|||Genitiv مذکر: des + -s.
+KS04-03|t|das Auto – mein Vater|(von + Dativ)|das Auto von meinem Vater|||گفتاری: von + Dativ به‌جای Genitiv.
+KS04-03|t|die Wohnung – Anna|(von)|die Wohnung von Anna|Annas Wohnung||اسم خاص: von Anna یا Annas.
+KS04-03|t|das Fahrrad – meine Schwester|(von + Dativ)|das Fahrrad von meiner Schwester|||von meiner (Dativ مؤنث).
+PR05-01|t|Ich gehe ___ Kino.|(in + das)|Ich gehe ins Kino.|||Wohin? in + das = ins (Akkusativ).
+PR05-01|t|Ich bin ___ Kino.|(in + das)|Ich bin im Kino.|||Wo? in + dem = im (Dativ).
+PR05-01|t|Wir gehen ___ Schule.|(in + die)|Wir gehen in die Schule.|||Wohin؟ in die.
+PR05-01|t|Die Kinder sind ___ Schule.|(in + die)|Die Kinder sind in der Schule.|||Wo؟ in der.
+PR05-02|t|Wir fahren ___ See.|(an, der See)|Wir fahren an den See.|||آب (دریاچه/دریا) → an den.
+PR05-02|t|Ich gehe ___ Markt.|(auf, der Markt)|Ich gehe auf den Markt.|||میدان/بازار → auf den.
+PR05-02|t|Sie fährt ___ Stadt.|(in, die Stadt)|Sie fährt in die Stadt.|||فضای بسته/شهر → in die.
+PR05-02|t|Wir fahren ___ Meer.|(an, das Meer)|Wir fahren ans Meer.|||an + das = ans.
+PR01-01|t|Ich wohne ___ Eltern.|(bei, meine)|Ich wohne bei meinen Eltern.|||bei + Dativ جمع: meinen.
+PR01-01|t|Das Café ist ___ Bahnhof.|(neben, der)|Das Café ist neben dem Bahnhof.|||Wo؟ neben + Dativ.
+PR01-01|t|Er wartet ___ Haus.|(vor, das)|Er wartet vor dem Haus.|||vor dem (Dativ).
+PR01-01|t|Wir wohnen ___ Stadt.|(in, die)|Wir wohnen in der Stadt.|||in der (Dativ).
+PR01-02|t|Ich gehe ___ Arzt.|(zu, der)|Ich gehe zum Arzt.|||zu + Person/مکان: zu dem = zum.
+PR01-02|t|Wir fahren ___ Berlin.|(nach)|Wir fahren nach Berlin.|||شهر/کشور بدون حرف تعریف: nach.
+PR01-02|t|Ich gehe jetzt ___.|(nach, Hause)|Ich gehe jetzt nach Hause.|||nach Hause (به خانه) / zu Hause (در خانه).
+PR01-02|t|Sie geht ___ Bäckerei.|(zu, die)|Sie geht zur Bäckerei.|||zu der = zur.
+PR02-01|t|Ich wasche mir die Hände. (vor dem Essen)|(Vor dem Essen …)|Vor dem Essen wasche ich mir die Hände.|||vor + Dativ در ابتدا: فعل دوم.
+PR02-01|t|Wir trinken Kaffee. (nach dem Kurs)|(Nach dem Kurs …)|Nach dem Kurs trinken wir Kaffee.|||nach dem Kurs.
+PR02-01|t|Er macht Sport. (nach der Arbeit)|(Nach der Arbeit …)|Nach der Arbeit macht er Sport.|||nach der (Dativ مؤنث).
+PR02-01|t|Ich lese ein Buch. (vor dem Schlafen)|(Vor dem Schlafen …)|Vor dem Schlafen lese ich ein Buch.|||vor dem Schlafen.
+PR04-01|t|Ich schreibe ___ Kuli.|(mit, der)|Ich schreibe mit dem Kuli.|||mit + Dativ (ابزار).
+PR04-01|t|Er fährt ___ Bus zur Arbeit.|(mit, der)|Er fährt mit dem Bus zur Arbeit.|||mit dem Bus.
+PR04-01|t|Ich trinke Kaffee ___ Zucker.|(ohne)|Ich trinke Kaffee ohne Zucker.|||ohne + Akkusativ.
+PR04-01|t|Sie kommt ___ Kinder.|(ohne, ihre)|Sie kommt ohne ihre Kinder.|||ohne + Akkusativ جمع: ihre.
+## Zeit
+ZF09-01|t|Ich gehe ins Kino, aber ich bin sehr müde.|(Vergangenheit, mündlich)|Ich bin ins Kino gegangen, aber ich war sehr müde.|||فعل‌های معمولی: Perfekt؛ sein/haben: Präteritum.
+ZF09-01|t|Ich habe keine Zeit, aber ich arbeite viel.|(Vergangenheit, mündlich)|Ich hatte keine Zeit, aber ich habe viel gearbeitet.|||haben → hatte؛ arbeiten → hat gearbeitet.
+ZF09-01|t|Ich muss arbeiten.|(Vergangenheit)|Ich musste arbeiten.|||فعل‌های وجهی در گذشته: Präteritum.
+ZF09-01|t|Wir sind in Wien und sehen den Dom.|(Vergangenheit, mündlich)|Wir waren in Wien und haben den Dom gesehen.|||sein → waren؛ sehen → haben gesehen.
+ZF02-02|t|Ich wohne in Berlin.|(seit, drei Jahre)|Ich wohne seit drei Jahren in Berlin.|||seit + Dativ (Jahren) + حال: هنوز ادامه دارد.
+ZF02-02|t|Er lernt Deutsch.|(seit, ein Monat)|Er lernt seit einem Monat Deutsch.|||seit einem Monat.
+ZF02-02|t|Wir warten.|(seit, eine Stunde)|Wir warten seit einer Stunde.|||seit einer Stunde.
+ZF02-02|t|Sie arbeitet hier.|(seit, 2020)|Sie arbeitet seit 2020 hier.|||seit + سال.
+ZF06-01|t|Ich studiere nächstes Jahr in Deutschland.|(werden)|Ich werde nächstes Jahr in Deutschland studieren.|||werden + مصدر در آخر.
+ZF06-01|t|Er ruft dich morgen an.|(werden)|Er wird dich morgen anrufen.|||wird … anrufen.
+ZF06-01|t|Wir kaufen ein neues Auto.|(werden)|Wir werden ein neues Auto kaufen.|||werden … kaufen.
+ZF06-01|t|Es regnet morgen.|(werden)|Es wird morgen regnen.|||es wird … regnen.
+ZF08-01|t|Ich frühstücke. Ich fahre zur Arbeit.|(Zuerst … danach …, Perfekt)|Zuerst habe ich gefrühstückt, danach bin ich zur Arbeit gefahren.|Zuerst habe ich gefrühstückt. Danach bin ich zur Arbeit gefahren.||Zuerst/danach در ابتدا → فعل دوم.
+ZF08-01|t|Wir kaufen ein. Wir kochen.|(Zuerst … dann …)|Zuerst kaufen wir ein, dann kochen wir.|Zuerst kaufen wir ein. Dann kochen wir.||dann + فعل + نهاد.
+ZF08-01|t|Er duscht. Er zieht sich an. Er geht.|(Zuerst … dann … zum Schluss …)|Zuerst duscht er, dann zieht er sich an, zum Schluss geht er.|Zuerst duscht er. Dann zieht er sich an. Zum Schluss geht er.||هر قید ترتیب در ابتدا: فعل دوم.
+## Wortbildung
+WB01-01|c|Der Zug ___ um 10 Uhr in Köln ___.||kommt … an||kommt … an;bekommt … –;kommt … mit|ankommen = رسیدن.
+WB01-01|c|Ich ___ heute einen Brief.||bekomme||bekomme;komme an;komme mit|bekommen = دریافت کردن (جدانشدنی).
+WB01-01|c|Kommst du heute Abend ___? Wir gehen ins Kino.||mit||mit;an;be|mitkommen = همراه آمدن.
+WB03-01|c|fahren → die ___ (سفر/رانندگی)||Fahrt||Fahrt;Fahrer;Abfahrt|die Fahrt = سفر.
+WB03-01|c|Die ___ ist um acht Uhr. (حرکت قطار)||Abfahrt||Fahrt;Fahrer;Abfahrt|abfahren → die Abfahrt.
+WB03-01|c|Der ___ fährt den Bus. (راننده)||Fahrer||Fahrt;Fahrer;Abfahrt|-er = کسی که کاری می‌کند: der Fahrer.
+WB04-01|c|schreiben + der Tisch = ___||der Schreibtisch||der Schreibtisch;die Schreibtisch;das Schreibtisch|حرف تعریف از جزء آخر: der Tisch → der Schreibtisch.
+WB04-01|c|waschen + die Maschine = ___||die Waschmaschine||der Waschmaschine;die Waschmaschine;das Waschmaschine|die Maschine → die Waschmaschine.
+WB04-01|c|groß + die Stadt = ___||die Großstadt||der Großstadt;die Großstadt;das Großstadt|صفت + اسم: die Großstadt.
+WB09-01|c|lehren → der Lehrer → die ___||Lehrerin||Lehrerin;Lehrerine;Lehrin|زن: -in → die Lehrerin.
+WB09-01|c|backen → der ___ (نانوا)||Bäcker||Bäcker;Backer;Backung|backen → der Bäcker.
+WB09-01|c|lesen → der ___ (خواننده)||Leser||Leser;Lesung;Leserin|lesen → der Leser / die Leserin.
+## Vorschlag und Nebensatz
+MD02-04|t|Wir gehen ins Kino.|(Lass uns …)|Lass uns ins Kino gehen!|Lass uns ins Kino gehen.||پیشنهاد: Lass uns + … + مصدر در آخر.
+MD02-04|t|Wir machen eine Pause.|(Lass uns …)|Lass uns eine Pause machen!|Lass uns eine Pause machen.||Lass uns … machen!
+MD02-04|t|Wir gehen nach Hause.|(… wir …!)|Gehen wir nach Hause!|Gehen wir nach Hause.||پیشنهاد با فعل در اول: Gehen wir …!
+MD02-04|t|Wir essen zusammen.|(… wir …!)|Essen wir zusammen!|Essen wir zusammen.||Essen wir …!
+SB04-01|t|Ich bleibe zu Hause. Ich bin krank.|(weil)|Ich bleibe zu Hause, weil ich krank bin.|||weil: فعل صرف‌شده در آخر.
+SB04-01|t|Ich weiß. Du hast viel Arbeit.|(dass)|Ich weiß, dass du viel Arbeit hast.|||dass … hast.
+SB04-01|t|Ich frage. Kommt er morgen?|(ob)|Ich frage, ob er morgen kommt.|||سؤال بله/خیر غیرمستقیم: ob … kommt.
+SB04-01|t|Wir gehen spazieren. Es regnet nicht.|(wenn)|Wir gehen spazieren, wenn es nicht regnet.|||wenn … regnet: فعل آخر، nicht قبل از آن.

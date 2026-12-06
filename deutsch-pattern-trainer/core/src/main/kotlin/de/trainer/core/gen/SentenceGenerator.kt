@@ -58,6 +58,7 @@ data class GeneratedSentence(
     val cueDe: String,
     val instructionFa: String,
     val answer: String,
+    val alternatives: List<String> = emptyList(),
     val words: List<VocabEntry>,
     val newWordIds: List<String>,
 )
@@ -202,6 +203,7 @@ class SentenceGenerator(private val index: CourseIndex, private val bank: Patter
         val modal = if ("gern" in comp) "möchten" else MODAL_ORDER[modalIdx % MODAL_ORDER.size]
         val words: List<String>
         val cue: String
+        val alternatives = mutableListOf<String>()
         when (t) {
             Template.PRES -> { words = listOf(subj, v.present(person)) + comp + pre + "."; cue = "$subj · ${phrase(f)}" }
             Template.YN -> { words = listOf(v.present(person), subj) + comp + pre + "?"; cue = "$subj · ${phrase(f)} ?" }
@@ -237,6 +239,7 @@ class SentenceGenerator(private val index: CourseIndex, private val bank: Patter
             Template.IMP_DU -> {
                 val imp = v.imperativeDu() ?: return null
                 words = listOf(imp, "bitte") + comp + pre + "!"; cue = "du · ${phrase(f)} (امر)"
+                v.imperativeDuAlternative()?.let { alt -> alternatives += sentence(listOf(alt, "bitte") + comp + pre + "!") }
             }
             Template.WUERDE -> {
                 if ("gern" in comp) return null
@@ -257,7 +260,7 @@ class SentenceGenerator(private val index: CourseIndex, private val bank: Patter
         if (pats.isEmpty()) return null
         return GeneratedSentence(
             id = "gen:${t.name}:${v.entry.id}:${f.collocationIndex}:${person.ordinal}:$modalIdx",
-            template = t, patternIds = pats, cueDe = cue, instructionFa = t.instructionFa, answer = answer,
+            template = t, patternIds = pats, cueDe = cue, instructionFa = t.instructionFa, answer = answer, alternatives = alternatives,
             words = f.words, newWordIds = emptyList(),
         )
     }
@@ -324,7 +327,7 @@ class SentenceGenerator(private val index: CourseIndex, private val bank: Patter
 
     fun toPracticeItem(g: GeneratedSentence, lessonId: String): PracticeItem {
         val topics = g.patternIds.mapNotNull { bank.byId[it]?.topicId }.distinct()
-        val item = ExerciseItem(id = g.id, type = "transformation", prompt = g.cueDe, answer = Answer(primary = g.answer), topicIds = topics,
+        val item = ExerciseItem(id = g.id, type = "transformation", prompt = g.cueDe, answer = Answer(primary = g.answer, alternatives = g.alternatives), topicIds = topics,
             feedbackFa = g.words.joinToString(" · ") { "${it.headword} = ${it.glossFa}" })
         val gloss = g.words.map { (if (it.id in g.newWordIds) "🆕 " else "") + "${it.headword} = ${it.glossFa}" }
         return PracticeItem(item, "generated", lessonId, PracticeMode.TYPE_OR_SAY, g.cueDe, hint = g.instructionFa, glosses = gloss, newWordIds = g.newWordIds)
