@@ -14,15 +14,18 @@ android {
         applicationId = "de.trainer.app"
         minSdk = 26          // Android 8.0: AudioTrack float PCM, TTS onRangeStart
         targetSdk = 36
-        versionCode = 4
-        versionName = "0.4.0"
+        versionCode = 5
+        versionName = "0.4.1"
         // only 64-bit ARM phones: keeps the APK small (sherpa-onnx ships native libs per ABI)
         ndk { abiFilters += listOf("arm64-v8a") }
     }
 
     buildTypes {
         release {
-            isMinifyEnabled = false
+            // shrinking: the APK was ~70 MB, almost all unused library code (too big to download reliably on the phone)
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             // personal use: signed with the debug key so the CI artifact installs directly
             signingConfig = signingConfigs.getByName("debug")
         }
@@ -32,9 +35,16 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
     buildFeatures { compose = true }
-    androidResources { noCompress += "json" }
     testOptions { unitTests { isIncludeAndroidResources = true } }
-    packaging { resources { excludes += "/META-INF/{AL2.0,LGPL2.1}" } }
+    packaging {
+        // GraalVM metadata of the Claude SDK (4.5 MB) is not used on Android
+        resources { excludes += listOf("/META-INF/{AL2.0,LGPL2.1}", "/META-INF/native-image/**") }
+        jniLibs {
+            // compressed in the APK (smaller download); only the JNI library and onnxruntime are needed by sherpa-onnx
+            useLegacyPackaging = true
+            excludes += listOf("**/libsherpa-onnx-c-api.so", "**/libsherpa-onnx-cxx-api.so")
+        }
+    }
 }
 
 kotlin { compilerOptions { jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17) } }
