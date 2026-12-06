@@ -324,6 +324,9 @@ data class VocabEntry(
     // adjectives
     val comparative: String? = null,
     val superlative: String? = null,
+    // regional variety: "AT" = Austrian standard German; standardDe = the usual word in Germany
+    val variety: String? = null,
+    val standardDe: String? = null,
     // phrases
     val structure: String? = null,
     val note: String? = null,

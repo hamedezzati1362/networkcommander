@@ -71,6 +71,7 @@ fun LessonScreen(course: Course, lessonId: String, go: (de.trainer.app.Screen) -
             Text(step.titleFa, style = MaterialTheme.typography.titleLarge, color = Brand)
             when (step) {
                 is LessonStep.Intro -> { IntroStep(step.lesson); LessonBankPatterns(course, step.lesson, go) }
+                is LessonStep.Vocabulary -> VocabularyStep(step.words)
                 is LessonStep.Patterns -> PatternsStep(step.lesson)
                 is LessonStep.Drill -> DrillSession(course, step.items) { }
                 is LessonStep.Dialogues -> { DialoguesStep(course, step.lesson); PartnerChat(course, step.lesson) }
@@ -98,6 +99,31 @@ private fun LessonBankPatterns(course: Course, lesson: Lesson, go: (de.trainer.a
     SectionCard("ساختارهای جدید این درس (${list.size})") {
         Text("هر کدام را لمس کنید تا جزئیات و وضعیت تسلط‌تان را ببینید.", style = MaterialTheme.typography.bodySmall)
         list.forEach { p -> PatternRow(course, p, prog[p.id]) { go(de.trainer.app.Screen.PatternDetail(p.id)) } }
+    }
+}
+
+/** the lesson's new words: headword (tap = hear), plural, Persian, German definition, example; Austrian words marked */
+@Composable
+private fun VocabularyStep(words: List<de.trainer.core.content.VocabEntry>) {
+    Text("${words.size} واژهٔ تازه. هر واژه و مثالش را لمس کنید و بلند تکرار کنید؛ اسم‌ها را همیشه با آرتیکل یاد بگیرید. " +
+        "تمرین واژه‌ها بعد از الگوها می‌آید و هر واژه پس از قبولی درس وارد مرور فاصله‌دار می‌شود.", style = MaterialTheme.typography.bodySmall)
+    words.forEach { v ->
+        SectionCard {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                GermanText(v.headword, key = "voc-${v.id}", style = MaterialTheme.typography.titleMedium)
+                if (v.variety == "AT") Text("  🇦🇹 اتریشی", color = Brand, style = MaterialTheme.typography.labelMedium)
+            }
+            val forms = listOfNotNull(
+                v.plural?.takeIf { v.isNoun && it.isNotBlank() && it != "—" }?.let { "جمع: die $it" },
+                v.participleII?.let { "${v.present3sg ?: ""} · ${v.preterite ?: ""} · ${if (v.auxiliary == "sein") "ist" else "hat"} $it" },
+                v.comparative?.let { "$it · ${v.superlative ?: ""}" },
+                v.standardDe?.let { "در آلمان: $it" },
+            )
+            Text(v.glossFa + if (forms.isNotEmpty()) "   (" + forms.joinToString(" · ") + ")" else "", style = MaterialTheme.typography.bodyMedium)
+            if (v.definitionDe.isNotBlank()) GermanText(v.definitionDe, key = "voc-${v.id}-d", style = MaterialTheme.typography.bodySmall, showIcon = false)
+            if (v.example.de.isNotBlank()) BilingualLine(v.example.de, v.example.fa, key = "voc-${v.id}-e")
+            v.note?.takeIf { it.isNotBlank() }?.let { Text(it, style = MaterialTheme.typography.labelSmall) }
+        }
     }
 }
 

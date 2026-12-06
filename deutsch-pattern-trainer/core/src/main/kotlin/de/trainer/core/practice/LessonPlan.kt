@@ -15,6 +15,9 @@ sealed interface LessonStep {
     data class Intro(val lesson: Lesson) : LessonStep {
         override val key = "intro"; override val titleFa = "هدف‌ها و کشف"
     }
+    data class Vocabulary(val lesson: Lesson, val words: List<de.trainer.core.content.VocabEntry>) : LessonStep {
+        override val key = "vocabulary"; override val titleFa = "واژه‌های درس"
+    }
     data class Patterns(val lesson: Lesson) : LessonStep {
         override val key = "patterns"; override val titleFa = "الگوها: بشنو و تکرار کن"
     }
@@ -38,15 +41,20 @@ sealed interface LessonStep {
 
 class LessonPlanner(index: CourseIndex) {
     private val builder = PracticeBuilder(index)
+    private val vocab = VocabPractice(index)
 
     fun plan(lesson: Lesson): List<LessonStep> {
         require(lesson.isWritten) { "${lesson.id} has no content yet" }
         val ex = lesson.exercises
-        val steps = mutableListOf<LessonStep>(LessonStep.Intro(lesson), LessonStep.Patterns(lesson))
+        val steps = mutableListOf<LessonStep>(LessonStep.Intro(lesson))
+        val words = vocab.entries(lesson)
+        if (words.isNotEmpty()) steps += LessonStep.Vocabulary(lesson, words)
+        steps += LessonStep.Patterns(lesson)
 
         fun drill(key: String, title: String, items: List<PracticeItem>) {
             if (items.isNotEmpty()) steps += LessonStep.Drill(key, title, items)
         }
+        drill("vocab", "تمرین واژه‌ها: از فارسی به آلمانی", vocab.items(lesson))
         drill("substitution", "جایگزینی: یک ساختار، کلمه‌های مختلف",
             ex.substitution.flatMap { builder.fromBlock(it, "substitution", lesson.id) })
         drill("expansion", "گسترش جمله قدم‌به‌قدم",

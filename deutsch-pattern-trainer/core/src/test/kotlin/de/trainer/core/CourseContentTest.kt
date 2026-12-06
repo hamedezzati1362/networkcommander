@@ -26,8 +26,26 @@ class CourseContentTest {
         assertEquals(10, c.terms.size)
         assertEquals(200, c.lessons.size)
         assertEquals(80, c.lessons.count { it.isWritten })
-        assertEquals(2400, c.vocabulary.size)
+        assertEquals(2400, c.vocabulary.count { it.variety == null })   // + Austrian words (variety AT, content 1.0.4)
+        assertTrue(c.vocabulary.count { it.variety == "AT" } >= 70)
         assertEquals(4, c.exams.size)
+    }
+
+    @Test fun everyLessonTeachesItsWords() {
+        val planner = LessonPlanner(index)
+        val ids = mutableSetOf<String>()
+        for (lesson in index.course.lessons.filter { it.isWritten }) {
+            val steps = planner.plan(lesson)
+            val voc = steps.filterIsInstance<LessonStep.Vocabulary>().single()
+            assertEquals(lesson.vocabulary!!.newIds.size, voc.words.size, lesson.id)
+            val drill = steps.filterIsInstance<LessonStep.Drill>().first { it.key == "vocab" }
+            assertTrue(drill.items.size >= voc.words.size * 8 / 10, "${lesson.id}: ${drill.items.size} vocab items")
+            drill.items.forEach { assertTrue(ids.add(it.id), "duplicate ${it.id}") }
+        }
+        // Austrian words are asked as Austrian words
+        val at = index.course.vocabulary.first { it.lemma == "Paradeiser" }
+        assertEquals("Tomate", at.standardDe)
+        assertTrue(de.trainer.core.practice.VocabPractice(index).question(at).contains("اتریشی"))
     }
 
     @Test fun everyItemAcceptsItsOwnAnswer() {

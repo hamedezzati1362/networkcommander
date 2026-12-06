@@ -79,7 +79,7 @@ private fun ReviewCard(course: Course, card: Card, onNext: () -> Unit) {
         CardKind.VOCAB -> {
             val v = course.index.vocabById[card.refId]
             if (v == null) { LaunchedEffect(card.id) { onNext() }; return }
-            RecallCard(course, card.id, questionFa = "آلمانی این کلمه چیست؟  «${v.glossFa}»" + (if (v.isNoun) "  (با آرتیکل)" else ""),
+            RecallCard(course, card.id, questionFa = de.trainer.core.practice.VocabPractice(course.index).question(v),
                 expected = v.headword, extra = v.example.de) { r, fast ->
                 scope.launch { c.progress.reviewCard(card, r.isCorrect, r.outcome == de.trainer.core.check.Outcome.CORRECT_WITH_WARNING, fast) }
                 onNext()

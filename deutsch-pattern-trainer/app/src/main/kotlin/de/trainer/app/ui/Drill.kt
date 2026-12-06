@@ -149,7 +149,9 @@ fun PracticeCard(course: Course, p: PracticeItem, testMode: Boolean, key: String
                 GermanText(p.promptDe, key = "prompt-$key", style = MaterialTheme.typography.titleMedium)
                 OutlinedButton(onClick = { c.speech.speak(p.expected, "target-$key") }) { Text("🔊 شنیدن جملهٔ هدف") }
             }
-            else -> GermanText(p.promptDe, key = "prompt-$key", style = MaterialTheme.typography.titleLarge)
+            else -> if (p.promptDe.any { it in 'ا'..'ی' } && p.kind == "vocab" && p.mode != PracticeMode.CHOICE)
+                Text(p.promptDe, style = MaterialTheme.typography.titleLarge)   // Persian prompt: nothing to play
+            else GermanText(p.promptDe, key = "prompt-$key", style = MaterialTheme.typography.titleLarge)
         }
         p.hint?.takeIf { it.isNotBlank() && p.mode != PracticeMode.CHOICE }?.let { h ->
             Row(verticalAlignment = Alignment.CenterVertically) {
@@ -247,5 +249,6 @@ private fun kindTitle(p: PracticeItem) = when (p.kind) {
     "reading" -> "پرسش متن"
     "mastery" -> "آزمون تسلط"
     "generated" -> "جملهٔ تازه با الگو"
+    "vocab" -> "واژه"
     else -> p.kind
 }
