@@ -56,6 +56,10 @@ fun HomeScreen(course: Course, go: (Screen) -> Unit) {
                     OutlinedButton(onClick = { go(Screen.Voices) }) { Text("🔊 صداها") }
                     OutlinedButton(onClick = { go(Screen.Settings) }) { Text("⚙ تنظیمات") }
                 }
+                val lastBackup by c.settings.lastBackupMs.collectAsState(initial = -1L)
+                if (lastBackup >= 0 && progressList.isNotEmpty() && System.currentTimeMillis() - lastBackup > 7L * 86_400_000)
+                    Text("یادآوری: بیش از یک هفته از آخرین پشتیبان گذشته — تنظیمات ← «ذخیره در فایل».", color = Warn,
+                        style = MaterialTheme.typography.bodySmall, modifier = Modifier.clickable { go(Screen.Settings) })
                 if (settings.voiceDefault == "system" && !c.installer.isInstalled("thorsten-medium") && !c.installer.isInstalled("kerstin-low"))
                     Text("پیشنهاد: از «صداها» یک صدای مرد و یک صدای زن نصب کنید تا همه‌چیز آفلاین و طبیعی خوانده شود.", color = Warn,
                         style = MaterialTheme.typography.bodySmall)

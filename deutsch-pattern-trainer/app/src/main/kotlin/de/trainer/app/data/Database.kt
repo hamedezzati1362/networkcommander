@@ -20,6 +20,7 @@ import kotlinx.coroutines.flow.Flow
  */
 
 /** One answer the learner gave. The raw history behind statistics and the error book. */
+@kotlinx.serialization.Serializable
 @Entity(tableName = "attempt", indices = [Index("itemId"), Index("lessonId")])
 data class AttemptEntity(
     @PrimaryKey(autoGenerate = true) val id: Long = 0,
@@ -39,6 +40,7 @@ data class AttemptEntity(
 )
 
 /** Error book: one row per item the learner got wrong, until mastered again. */
+@kotlinx.serialization.Serializable
 @Entity(tableName = "error_entry", indices = [Index("lessonId"), Index("resolved")])
 data class ErrorEntity(
     @PrimaryKey val itemId: String,
@@ -57,6 +59,7 @@ data class ErrorEntity(
 )
 
 /** Spaced-repetition card (FSRS state). */
+@kotlinx.serialization.Serializable
 @Entity(tableName = "srs_card", indices = [Index("dueMs")])
 data class CardEntity(
     @PrimaryKey val id: String,
@@ -71,6 +74,7 @@ data class CardEntity(
     val dueMs: Long,
 )
 
+@kotlinx.serialization.Serializable
 @Entity(tableName = "lesson_progress")
 data class LessonProgressEntity(
     @PrimaryKey val lessonId: String,
@@ -104,6 +108,20 @@ interface ProgressDao {
     suspend fun errorStats(): List<KindCount>
     @Query("SELECT topicIds AS kinds, COUNT(*) AS n FROM attempt WHERE correct = 0 AND topicIds != '' GROUP BY topicIds ORDER BY n DESC LIMIT 20")
     suspend fun topicErrorStats(): List<KindCount>
+
+    // ---- backup / restore
+    @Query("SELECT * FROM attempt ORDER BY id") suspend fun allAttempts(): List<AttemptEntity>
+    @Query("SELECT * FROM error_entry") suspend fun allErrors(): List<ErrorEntity>
+    @Query("SELECT * FROM srs_card") suspend fun allCards(): List<CardEntity>
+    @Query("SELECT * FROM lesson_progress") suspend fun allProgressOnce(): List<LessonProgressEntity>
+    @Query("DELETE FROM attempt") suspend fun clearAttempts()
+    @Query("DELETE FROM error_entry") suspend fun clearErrors()
+    @Query("DELETE FROM srs_card") suspend fun clearCards()
+    @Query("DELETE FROM lesson_progress") suspend fun clearProgress()
+    @Insert suspend fun insertAttempts(a: List<AttemptEntity>)
+    @Upsert suspend fun upsertErrors(e: List<ErrorEntity>)
+    @Upsert suspend fun upsertCards(c: List<CardEntity>)
+    @Upsert suspend fun upsertProgressAll(p: List<LessonProgressEntity>)
 
     @Query("SELECT itemId, correct, viaSpeech, timestampMs FROM attempt") fun answers(): Flow<List<AnswerRow>>
     @Query("SELECT itemId FROM error_entry WHERE resolved = 0") fun openErrorItemIds(): Flow<List<String>>

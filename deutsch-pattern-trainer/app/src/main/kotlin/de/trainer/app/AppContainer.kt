@@ -68,6 +68,11 @@ class AppContainer(context: Context) {
     val progress = ProgressRepository(db.progress())
     val settings = SettingsRepository(context)
     val osdResults = de.trainer.app.data.OsdResultsRepository(context)
+    val backup by lazy {
+        de.trainer.app.data.BackupRepository(db, settings, osdResults,
+            appVersion = runCatching { context.packageManager.getPackageInfo(context.packageName, 0).versionName }.getOrNull().orEmpty(),
+            contentVersion = { course.await().index.course.content.contentVersion })
+    }
     val installer = VoiceInstaller(context, scope)
     val speech = SpeechController(context, scope, installer, PiperEngine(installer, context.cacheDir))
     val speechInput = SpeechInput(context)

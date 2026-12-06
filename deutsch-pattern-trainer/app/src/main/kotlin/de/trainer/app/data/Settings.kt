@@ -40,7 +40,12 @@ class SettingsRepository(private val context: Context) {
         val llm = stringPreferencesKey("llm")
         val llmKey = stringPreferencesKey("llmKey")
         val blocked = stringSetPreferencesKey("blockedFrames")
+        val lastBackup = androidx.datastore.preferences.core.longPreferencesKey("lastBackupMs")
     }
+
+    /** when the learner last saved a backup file (0 = never) */
+    val lastBackupMs: Flow<Long> = context.dataStore.data.map { it[K.lastBackup] ?: 0L }
+    suspend fun markBackup(ms: Long) { context.dataStore.edit { it[K.lastBackup] = ms } }
 
     val settings: Flow<UserSettings> = context.dataStore.data.map { p ->
         UserSettings(

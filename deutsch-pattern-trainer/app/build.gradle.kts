@@ -58,4 +58,6 @@ dependencies {
     implementation(libs.okhttp)
     implementation(libs.anthropic)
     implementation(libs.sherpa.onnx)
+    testImplementation(libs.junit)
+    testImplementation(kotlin("test"))
 }

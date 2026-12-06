@@ -5,6 +5,7 @@ import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
@@ -42,6 +43,17 @@ class OsdResultsRepository(private val context: Context) {
     suspend fun finish(examId: String) = update(examId) { h ->
         val cur = h.current ?: return@update h
         OsdHistory(null, (h.finished + cur.copy(finishedMs = System.currentTimeMillis())).takeLast(20))
+    }
+
+    /** every exam's history as raw JSON strings (backup) */
+    suspend fun dump(): Map<String, String> = context.osdStore.data.first().asMap()
+        .mapNotNull { (k, v) -> if (k.name.startsWith("exam:") && v is String) k.name to v else null }.toMap()
+
+    suspend fun restore(entries: Map<String, String>) {
+        context.osdStore.edit { p ->
+            p.clear()
+            entries.filterKeys { it.startsWith("exam:") }.forEach { (k, v) -> p[stringPreferencesKey(k)] = v }
+        }
     }
 
     suspend fun restart(examId: String) = update(examId) { it.copy(current = null) }

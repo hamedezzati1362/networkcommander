@@ -157,6 +157,7 @@ fun SettingsScreen(course: Course) {
                 Text("مدل: ${de.trainer.app.ai.ClaudeProvider.MODEL} · هزینه بر اساس مصرف از حساب API شما کسر می‌شود.", style = MaterialTheme.typography.labelSmall)
             }
         }
+        BackupCard()
         SectionCard("محتوا") {
             val info = course.index.course.content
             Text("نسخهٔ محتوا: ${info.contentVersion.ifBlank { info.version }}  ·  بازبینی معلم بومی: ${if (info.humanReviewStatus.startsWith("NOT")) "هنوز نه" else "انجام شده"}")
@@ -169,5 +170,80 @@ fun SettingsScreen(course: Course) {
 private fun Toggle(label: String, value: Boolean, onChange: (Boolean) -> Unit) {
     Row(verticalAlignment = Alignment.CenterVertically) {
         Text(label, Modifier.weight(1f)); Switch(value, onChange)
+    }
+}
+
+/** Save all progress to a file of the learner's choice (Drive, Downloads, …) and restore it on any phone. */
+@Composable
+private fun BackupCard() {
+    val context = LocalContext.current
+    val c = context.container
+    val scope = rememberCoroutineScope()
+    val last by c.settings.lastBackupMs.collectAsState(initial = 0L)
+    var msg by remember { mutableStateOf<String?>(null) }
+    var pending by remember { mutableStateOf<Pair<String, de.trainer.app.data.BackupFile>?>(null) }
+    val save = androidx.activity.compose.rememberLauncherForActivityResult(
+        androidx.activity.result.contract.ActivityResultContracts.CreateDocument("application/json")) { uri ->
+        if (uri == null) return@rememberLauncherForActivityResult
+        scope.launch {
+            msg = runCatching {
+                val text = c.backup.export()
+                kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
+                    context.contentResolver.openOutputStream(uri, "wt")!!.use { it.write(text.toByteArray(Charsets.UTF_8)) }
+                }
+                c.settings.markBackup(System.currentTimeMillis())
+                "✔ ذخیره شد: " + de.trainer.app.data.BackupCodec.decode(text).summaryFa
+            }.getOrElse { "✘ ذخیره نشد: ${it.message}" }
+        }
+    }
+    val open = androidx.activity.compose.rememberLauncherForActivityResult(
+        androidx.activity.result.contract.ActivityResultContracts.OpenDocument()) { uri ->
+        if (uri == null) return@rememberLauncherForActivityResult
+        scope.launch {
+            runCatching {
+                val text = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
+                    context.contentResolver.openInputStream(uri)!!.use { it.readBytes().toString(Charsets.UTF_8) }
+                }
+                pending = text to de.trainer.app.data.BackupCodec.decode(text)
+            }.onFailure { msg = "✘ ${it.message}" }
+        }
+    }
+    SectionCard("پشتیبان‌گیری از پیشرفت") {
+        Text("همهٔ سابقهٔ تمرین، دفتر خطا، کارت‌های مرور، درس‌های قبول‌شده، نتیجهٔ آزمون‌های ÖSD و تنظیمات (بدون کلید API) در یک فایل. " +
+            "فایل را در Google Drive یا جای امن نگه دارید؛ روی گوشی جدید با «بازیابی» همه‌چیز برمی‌گردد.", style = MaterialTheme.typography.bodySmall)
+        Text(if (last == 0L) "هنوز پشتیبانی گرفته نشده." else "آخرین پشتیبان: " +
+            java.text.DateFormat.getDateTimeInstance(java.text.DateFormat.SHORT, java.text.DateFormat.SHORT).format(java.util.Date(last)),
+            color = if (System.currentTimeMillis() - last > 7L * 86_400_000) Warn else Ok, style = MaterialTheme.typography.bodySmall)
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Button(onClick = { save.launch("deutsch-trainer-" + java.text.SimpleDateFormat("yyyy-MM-dd", java.util.Locale.US).format(java.util.Date()) + ".json") }) { Text("💾 ذخیره در فایل") }
+            OutlinedButton(onClick = { open.launch(arrayOf("application/json", "application/octet-stream", "text/plain")) }) { Text("بازیابی از فایل") }
+        }
+        msg?.let { Text(it, style = MaterialTheme.typography.bodySmall) }
+    }
+    pending?.let { (text, b) ->
+        androidx.compose.material3.AlertDialog(
+            onDismissRequest = { pending = null },
+            title = { Text("بازیابی پشتیبان") },
+            text = {
+                Text("پشتیبان " + java.text.DateFormat.getDateInstance().format(java.util.Date(b.createdMs)) + ": ${b.summaryFa}.\n" +
+                    "دادهٔ فعلی این گوشی با آن جایگزین می‌شود. (یک نسخه از دادهٔ فعلی پیش از بازیابی در حافظهٔ داخلی برنامه نگه داشته می‌شود.)")
+            },
+            confirmButton = {
+                Button(onClick = {
+                    pending = null
+                    scope.launch {
+                        msg = runCatching {
+                            // safety copy of the current state, in app-private storage
+                            val now = c.backup.export()
+                            kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
+                                java.io.File(context.filesDir, "before-restore-${System.currentTimeMillis()}.json").writeText(now)
+                            }
+                            "✔ بازیابی شد: " + c.backup.import(text).summaryFa
+                        }.getOrElse { "✘ بازیابی نشد: ${it.message} (دادهٔ فعلی دست‌نخورده ماند)" }
+                    }
+                }) { Text("جایگزین کن") }
+            },
+            dismissButton = { TextButton(onClick = { pending = null }) { Text("انصراف") } },
+        )
     }
 }
