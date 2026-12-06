@@ -17,6 +17,9 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.compose.material3.TextButton
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
@@ -110,6 +113,21 @@ fun TermScreen(course: Course, termId: String, go: (Screen) -> Unit) {
                         Text(l.title.de, style = MaterialTheme.typography.bodySmall)
                         if (p != null && p.masteryBest > 0) Text("بهترین نمرهٔ آزمون: ${p.masteryBest}٪", style = MaterialTheme.typography.labelSmall)
                     }
+                }
+            }
+        }
+        val canDo = lessons.flatMap { l -> l.canDo.map { l to it } }
+        if (canDo.isNotEmpty()) item {
+            var open by remember { mutableStateOf(false) }
+            val done = canDo.count { (l, _) -> progress[l.id]?.passed == true }
+            SectionCard("چک‌لیست «می‌توانم …» (CEFR)") {
+                Text("$done از ${canDo.size} توانایی این ترم با قبولی در درس تأیید شده است.", style = MaterialTheme.typography.bodySmall)
+                LinearProgressIndicator(progress = { done.toFloat() / canDo.size }, modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp))
+                TextButton(onClick = { open = !open }) { Text(if (open) "بستن فهرست" else "نمایش فهرست") }
+                if (open) canDo.forEach { (l, c) ->
+                    val ok = progress[l.id]?.passed == true
+                    Text("${if (ok) "☑" else "☐"} ${skillIcon(c.skill)} ${c.fa}  (درس ${l.number})",
+                        style = MaterialTheme.typography.bodySmall)
                 }
             }
         }

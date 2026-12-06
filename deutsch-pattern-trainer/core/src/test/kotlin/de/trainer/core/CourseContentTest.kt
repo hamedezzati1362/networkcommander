@@ -26,8 +26,11 @@ class CourseContentTest {
         assertEquals(10, c.terms.size)
         assertEquals(200, c.lessons.size)
         assertEquals(80, c.lessons.count { it.isWritten })
-        assertEquals(2400, c.vocabulary.count { it.variety == null })   // + Austrian words (variety AT, content 1.0.4)
-        assertTrue(c.vocabulary.count { it.variety == "AT" } >= 70)
+        assertEquals(2400, c.vocabulary.count { it.variety == null && !it.id.startsWith("WL-") })
+        assertTrue(c.vocabulary.count { it.variety == "AT" } >= 70)            // Austrian words (content 1.0.4)
+        assertEquals(319, c.vocabulary.count { it.id.startsWith("WL-") })     // official A1/A2 word lists (1.0.5)
+        val std = c.vocabulary.filter { it.variety == null }
+        assertEquals(std.size, std.map { it.lemma to it.pos }.toSet().size, "duplicate lemma")
         assertEquals(4, c.exams.size)
     }
 
@@ -46,6 +49,18 @@ class CourseContentTest {
         val at = index.course.vocabulary.first { it.lemma == "Paradeiser" }
         assertEquals("Tomate", at.standardDe)
         assertTrue(de.trainer.core.practice.VocabPractice(index).question(at).contains("اتریشی"))
+    }
+
+    @Test fun everyA1A2LessonHasCanDoStatements() {
+        val skills = setOf("Hören", "Lesen", "Schreiben", "Sprechen", "Interaktion")
+        val ls = index.course.lessons.filter { it.isWritten && it.termId.startsWith("A") }
+        assertEquals(80, ls.size)
+        ls.forEach { l ->
+            assertTrue(l.canDo.size >= 2, l.id)
+            l.canDo.forEach { assertTrue(it.skill in skills && it.de.startsWith("Ich kann") && it.fa.isNotBlank(), "${l.id}: $it") }
+        }
+        // every skill is covered in every term
+        ls.groupBy { it.termId }.forEach { (t, xs) -> assertEquals(skills, xs.flatMap { l -> l.canDo.map { it.skill } }.toSet(), t) }
     }
 
     @Test fun everyItemAcceptsItsOwnAnswer() {

@@ -127,9 +127,19 @@ private fun VocabularyStep(words: List<de.trainer.core.content.VocabEntry>) {
     }
 }
 
+internal fun skillIcon(skill: String) = when (skill) {
+    "Hören" -> "🎧"; "Lesen" -> "📖"; "Schreiben" -> "✍️"; "Sprechen" -> "🗣️"; else -> "💬"
+}
+
 @Composable
 private fun IntroStep(lesson: Lesson) {
     SectionCard("هدف‌های این درس") { lesson.goalsFa.forEach { Text("• " + stripMarkup(it)) } }
+    if (lesson.canDo.isNotEmpty()) SectionCard("بعد از این درس می‌توانم … (چارچوب اروپایی ${lesson.cefr})") {
+        lesson.canDo.forEach { c ->
+            Text("${skillIcon(c.skill)} ${c.fa}", style = MaterialTheme.typography.bodyMedium)
+            GermanText(c.de, key = "cando-${lesson.id}-${c.de.hashCode()}", style = MaterialTheme.typography.bodySmall, showIcon = false)
+        }
+    }
     lesson.preknowledge?.let { pk ->
         SectionCard("پیش‌نیاز") { Text(stripMarkup(pk.grammarFa)); Text(stripMarkup(pk.vocabFa)) }
     }

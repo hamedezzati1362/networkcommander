@@ -84,6 +84,8 @@ data class Lesson(
     val theme: String = "",
     val cefr: String = "",
     val goalsFa: List<String> = emptyList(),
+    /** CEFR can-do statements ("Ich kann …") for A1–A2 (content 1.0.5) */
+    val canDo: List<CanDo> = emptyList(),
     val preknowledge: Preknowledge? = null,
     val discovery: Discovery? = null,
     val explanations: List<Explanation> = emptyList(),
@@ -387,3 +389,7 @@ fun JsonElement?.asStringList(): List<String> = when (this) {
     is JsonArray -> flatMap { it.asStringList() }
     else -> emptyList()
 }
+
+/** a CEFR/GER can-do statement: skill (Hören, Lesen, Schreiben, Sprechen, Interaktion) and the GER scale it follows */
+@Serializable
+data class CanDo(val skill: String, val scale: String = "", val de: String, val fa: String = "")
