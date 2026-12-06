@@ -31,6 +31,21 @@ class OsdExamTest {
         assertFalse(za1.passApproximate)
     }
 
+    @Test fun `three sets per level, all in the same format`() {
+        assertEquals(listOf(3, 3), listOf("A1", "A2").map { l -> file.exams.count { it.level == l } })
+        file.exams.forEach { x ->
+            val ref = if (x.level == "A1") za1 else za2
+            assertEquals(ref.subtests.map { it.key to it.maxPoints }, x.subtests.map { it.key to it.maxPoints }, x.id)
+            assertEquals(ref.subtests.flatMap { s -> s.tasks.map { it.type } }, x.subtests.flatMap { s -> s.tasks.map { it.type } }, x.id)
+            // every objective task can be fully solved with its own key
+            x.subtests.flatMap { it.tasks }.filter { it.type !in setOf("email", "speak") }.forEach { t ->
+                assertEquals(t.points, OsdScoring.score(t, t.items.associate { it.id to it.answer.let { a -> if (t.type in setOf("grid", "multiselect")) a else a.take(1) } }), t.id)
+            }
+        }
+        val ids = file.exams.flatMap { x -> x.subtests.flatMap { s -> s.tasks.map { it.id } } }
+        assertEquals(ids.size, ids.toSet().size)
+    }
+
     @Test fun `objective tasks use the official point tables`() {
         val l1 = za1.task("za1-l1")
         val all = l1.items.associate { it.id to it.answer }

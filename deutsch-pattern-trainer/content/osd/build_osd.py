@@ -13,6 +13,7 @@ exam are replaced by one-line picture descriptions. Values the public documents 
 usage: python3 -I content/osd/build_osd.py <out.json>
 """
 import json
+import os
 import sys
 
 ABC = "ABCDEFGHIJK"
@@ -156,7 +157,7 @@ ZA1 = {
              {"id": "za1-h2", "type": "fill", "points": 10, "scoreTable": T5_10, "plays": 2,
               "instructionDe": "Sie hören eine Nachricht auf dem Anrufbeantworter. Schreiben Sie die wichtigsten Informationen auf den Notizzettel. Sie hören den Text zweimal.",
               "instructionFa": "پیامی روی پیغام‌گیر می‌شنوید. اطلاعات مهم را یادداشت کنید (دو بار پخش). ساعت و شماره تلفن باید کاملاً درست باشند.",
-              "texts": [{"label": "Nachricht", "body": "Hallo, hier ist Petra Lang von der Sprachschule Linden. Ihr Deutschkurs beginnt nicht am Montag, sondern erst am Mittwoch, den 7. Oktober. Der Kurs ist jetzt im Raum 23 im zweiten Stock. Er beginnt um 17 Uhr 30. Bitte bringen Sie ein Foto für den Kursausweis mit. Bei Fragen rufen Sie mich an: 0732 48 15 90. Danke und auf Wiederhören!"}],
+              "texts": [{"label": "Nachricht", "body": "Hallo, hier ist Petra Lang von der Sprachschule Linden. Ihr Deutschkurs beginnt nicht am Montag, sondern erst am Mittwoch, dem 7. Oktober. Der Kurs ist jetzt im Raum 23 im zweiten Stock. Er beginnt um 17 Uhr 30. Bitte bringen Sie ein Foto für den Kursausweis mit. Bei Fragen rufen Sie mich an: 0732 48 15 90. Danke und auf Wiederhören!"}],
               "items": items("za1-h2", [
                   "Kursbeginn: Wochentag",
                   "Raum Nummer",
@@ -398,7 +399,10 @@ def validate(exam):
 
 
 def main():
-    exams = [ZA1, ZA2]
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from sets_more import ZA1_2, ZA1_3, ZA2_2, ZA2_3, variant
+    exams = [ZA1, variant(ZA1, 2, ZA1_2, items, letters), variant(ZA1, 3, ZA1_3, items, letters),
+             ZA2, variant(ZA2, 2, ZA2_2, items, letters), variant(ZA2, 3, ZA2_3, items, letters)]
     errors = [e for x in exams for e in validate(x)]
     if errors:
         sys.exit("\n".join(errors))
