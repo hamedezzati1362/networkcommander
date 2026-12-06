@@ -36,13 +36,18 @@ assets/content/german_course.content.json ──► CourseLoader ──► Cours
 * Generated ids encode every choice (`gen:PERF:<verbId>:<collocation>:<person>:<modal>`): items are rebuilt from the id for the error book and reviews, and count for their pattern's mastery. A learner can block an odd sentence (🚩).
 * Used by: pattern detail («جمله‌های تازه»), the daily pattern session (`DailyPatternPlan`: shaky → least mastered → taught-but-new → a few mastered for upkeep), and PATTERN review cards (a new sentence each review instead of the same example).
 
+## ÖSD mock exams (ZA1 / ZA2)
+* `assets/content/osd_mock.json` is built and validated by `content/osd/build_osd.py` (totals per module, score-table lengths, answers among the options). Texts are original; the format follows the public ÖSD model sets — see `docs/OSD_Exams.md`.
+* `de.trainer.core.osd` (core): `OsdScoring.score` applies the official point tables per task type (match, mc, true/false, fill, form, multiselect with the over-marking penalty, grid 2/1/0 per row); `evaluate` gives each module's total, failed minimums (Lesen, Hören, the ZA1 e-mail) and grade band. `examinerPrompt` / `parseExaminer` let the AI score writing and speaking per rubric line (JSON, clamped); unit-tested in `OsdExamTest`.
+* UI (`OsdScreens.kt`): exam list with a readiness bar (share of mastered patterns up to the exam's term), each subtest with its official timer (auto hand-in at 0), listening limited to 1 or 2 plays with the script shown only after hand-in, writing/speaking with word count, LanguageTool, AI examiner or self-assessment, model answer. Results are kept in their own DataStore (`osd_results`), with history.
+
 ## Why substitution drills are rewritten at runtime
 The content often stores the cue already inflected (`[dem Lehrer]`), so the drill required no decision. `PracticeBuilder.baseFormCue` turns it back into a base form using the course vocabulary (`(der Lehrer)`, `(arbeiten)`, `(warm)`, `d- + Stuhl`), forcing article, case and conjugation choices. Items with no decision left become oral drills. Current content: 696 of 1209 substitution items require a decision.
 
 ## AI slot (for higher terms)
 * `LlmProvider` is vendor-neutral; prompts live in `RolePrompts` with the course, not with the vendor.
 * `ClaudeProvider` uses the official Anthropic Java SDK, model `claude-opus-5-5`, server-side refusal fallback. It is active only when Settings → AI = Claude and a key is saved (DataStore, app-private).
-* Planned uses: free conversation partner (done: `PartnerChat`, in the dialogue step), examiner for writing/speaking rubrics (`RolePrompts.examiner` returns JSON → can replace self-assessment in `ExamScreen`), tutor “why?” questions, generation of fresh sentences for patterns whose drills are exhausted.
+* Planned uses: free conversation partner (done: `PartnerChat`, in the dialogue step), examiner for writing/speaking rubrics (done for the ÖSD mock exams: `OsdScoring.examinerPrompt`), tutor “why?” questions, generation of fresh sentences for patterns whose drills are exhausted.
 
 ## Content pipeline
 `content/fix_10x.py` scripts are idempotent transformations with a changelog entry in `content.changelog`. `CourseContentTest` guards integrity: every item accepts its own answer, cue coverage, anchors.

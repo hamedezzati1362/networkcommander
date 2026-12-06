@@ -51,6 +51,7 @@ fun HomeScreen(course: Course, go: (Screen) -> Unit) {
                 Button(onClick = { go(Screen.DailyPatterns) }, Modifier.fillMaxWidth()) { Text("🎯 تمرین روزانهٔ الگوها") }
                 OutlinedButton(onClick = { go(Screen.Patterns()) }, Modifier.fillMaxWidth()) { Text("🗺 نقشهٔ الگوها") }
                 PatternSummaryLine(course.bank.patterns, prog)
+                OutlinedButton(onClick = { go(Screen.OsdList) }, Modifier.fillMaxWidth()) { Text("🎓 آزمون آزمایشی ÖSD (A1 / A2)") }
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     OutlinedButton(onClick = { go(Screen.Voices) }) { Text("🔊 صداها") }
                     OutlinedButton(onClick = { go(Screen.Settings) }) { Text("⚙ تنظیمات") }
@@ -89,6 +90,9 @@ fun TermScreen(course: Course, termId: String, go: (Screen) -> Unit) {
             SectionCard("الگوهای ترم $termId") {
                 PatternSummaryLine(course.bank.ofTerm(termId), prog)
                 OutlinedButton(onClick = { go(Screen.Patterns(termId)) }) { Text("نقشهٔ الگوهای این ترم") }
+                course.osd.exams.filter { it.afterTermId == termId }.forEach { x ->
+                    OutlinedButton(onClick = { go(Screen.Osd(x.id)) }) { Text("🎓 ${x.title}") }
+                }
             }
         }
         items(lessons) { l ->

@@ -28,7 +28,12 @@ import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 
 /** Content loaded once: course index, planner, checker, item registry. */
-class Course(val index: CourseIndex, val bank: de.trainer.core.patterns.PatternBank) {
+class Course(
+    val index: CourseIndex,
+    val bank: de.trainer.core.patterns.PatternBank,
+    /** ÖSD-format mock exams (ZA1 / ZA2) */
+    val osd: de.trainer.core.osd.OsdFile = de.trainer.core.osd.OsdFile("0"),
+) {
     val planner = LessonPlanner(index)
     /** fresh sentences for a pattern from the learner's own vocabulary */
     val generator by lazy { de.trainer.core.gen.SentenceGenerator(index, bank) }
@@ -62,6 +67,7 @@ class AppContainer(context: Context) {
     private val db = AppDatabase.build(context)
     val progress = ProgressRepository(db.progress())
     val settings = SettingsRepository(context)
+    val osdResults = de.trainer.app.data.OsdResultsRepository(context)
     val installer = VoiceInstaller(context, scope)
     val speech = SpeechController(context, scope, installer, PiperEngine(installer, context.cacheDir))
     val speechInput = SpeechInput(context)
@@ -78,7 +84,8 @@ class AppContainer(context: Context) {
     val course: Deferred<Course> = scope.async(Dispatchers.IO) {
         val idx = context.assets.open("content/german_course.content.json").use { CourseIndex(CourseLoader.parse(it)) }
         val bank = context.assets.open("content/pattern_bank.json").use { de.trainer.core.patterns.PatternBank.parse(it) }
-        Course(idx, bank).also { c -> scope.launch { c.items.size; c.generator.frames.size } } // warm up in the background
+        val osd = context.assets.open("content/osd_mock.json").use { de.trainer.core.osd.OsdScoring.parse(it) }
+        Course(idx, bank, osd).also { c -> scope.launch { c.items.size; c.generator.frames.size } } // warm up in the background
     }
 
     init {

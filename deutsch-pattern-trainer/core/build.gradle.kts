@@ -17,4 +17,5 @@ tasks.test {
     // the real course JSON is used as a fixture
     systemProperty("courseJson", rootProject.file("app/src/main/assets/content/german_course.content.json").absolutePath)
     systemProperty("patternBankJson", rootProject.file("app/src/main/assets/content/pattern_bank.json").absolutePath)
+    systemProperty("osdJson", rootProject.file("app/src/main/assets/content/osd_mock.json").absolutePath)
 }
