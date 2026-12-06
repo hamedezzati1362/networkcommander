@@ -13,6 +13,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.suspendCancellableCoroutine
 import kotlinx.coroutines.withContext
@@ -83,11 +84,22 @@ class SpeechController(
         return job
     }
 
-    /** Speaks several lines one after another (dialogues), alternating voices by speaker. */
-    fun speakSequence(lines: List<Pair<String, VoiceRole>>, key: String) {
+    /**
+     * Speaks several lines one after another (dialogues), alternating voices by speaker.
+     * rate: fixed speed (exam listening at natural speed), else the user's setting;
+     * pauses: silence in ms before line i (exam: pause between texts, as on the real recording)
+     */
+    fun speakSequence(
+        lines: List<Pair<String, VoiceRole>>, key: String, rate: Float? = null, pauses: Map<Int, Long> = emptyMap(),
+        onDone: () -> Unit = {},
+    ) {
         stop()
         current = scope.launch {
-            for ((i, l) in lines.withIndex()) speakAndWait(l.first, "$key#$i", l.second, false)
+            for ((i, l) in lines.withIndex()) {
+                pauses[i]?.let { delay(it) }
+                speakAndWait(l.first, "$key#$i", l.second, false, rate = rate)
+            }
+            onDone()
         }
     }
 
@@ -99,11 +111,11 @@ class SpeechController(
 
     suspend fun speakAndWait(
         text: String, key: String = text, role: VoiceRole = VoiceRole.PRIMARY, slow: Boolean = false,
-        forceVoice: String? = null,
+        forceVoice: String? = null, rate: Float? = null,
     ) {
         val clean = cleanForSpeech(text)
         if (clean.isBlank()) return
-        val rate = settings.speechRate * if (slow) 0.7f else 1f
+        val rate = rate ?: (settings.speechRate * if (slow) 0.7f else 1f)
         val voiceId = forceVoice ?: if (role == VoiceRole.PRIMARY) settings.voiceDefault else settings.voiceSecond
         _speaking.value = Speaking(key)
         try {

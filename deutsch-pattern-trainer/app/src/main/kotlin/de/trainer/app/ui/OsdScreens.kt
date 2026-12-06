@@ -5,6 +5,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
+import androidx.compose.material3.Switch
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
@@ -268,20 +269,33 @@ private fun ObjectiveTask(t: OsdTask, answers: MutableMap<String, List<String>>,
 private fun ListeningPlayer(t: OsdTask) {
     val c = LocalContext.current.container
     var plays by rememberSaveable(t.id) { mutableIntStateOf(0) }
+    var examSpeed by rememberSaveable { mutableStateOf(true) }
+    val speaking by c.speech.speaking.collectAsState()
+    val playing = speaking?.key?.startsWith("osd-${t.id}-audio") == true
     Button(onClick = {
         plays++
-        val lines = t.texts.flatMapIndexed { i, tx ->
-            val head = listOfNotNull(tx.label.takeIf { it.isNotBlank() }?.substringBefore(" (")?.let { "$it." to VoiceRole.PRIMARY })
-            head + tx.body.split("\n").map { l ->
-                when {
+        val lines = mutableListOf<Pair<String, VoiceRole>>()
+        val pauses = mutableMapOf<Int, Long>()
+        t.texts.forEachIndexed { i, tx ->
+            // real recordings leave a few seconds between the texts to look at the next item
+            if (i > 0) pauses[lines.size] = 4000L
+            tx.label.takeIf { it.isNotBlank() }?.substringBefore(" (")?.let { lines += "$it." to VoiceRole.PRIMARY }
+            tx.body.split("\n").filter { it.isNotBlank() }.forEach { l ->
+                lines += when {
                     l.startsWith("A: ") -> l.removePrefix("A: ") to VoiceRole.PRIMARY
                     l.startsWith("B: ") -> l.removePrefix("B: ") to VoiceRole.SECONDARY
                     else -> l to if (i % 2 == 0) VoiceRole.SECONDARY else VoiceRole.PRIMARY
                 }
             }
         }
-        c.speech.speakSequence(lines, "osd-${t.id}-audio")
-    }, enabled = plays < t.plays) { Text("▶ پخش (${plays}/${t.plays})" + if (t.plays == 1) " — فقط یک بار!" else "") }
+        c.speech.speakSequence(lines, "osd-${t.id}-audio", rate = if (examSpeed) 1.0f else null, pauses = pauses)
+    }, enabled = plays < t.plays && !playing) { Text("▶ پخش (${plays}/${t.plays})" + if (t.plays == 1) " — فقط یک بار!" else "") }
+    Row(verticalAlignment = Alignment.CenterVertically) {
+        Switch(examSpeed, { examSpeed = it }, enabled = !playing)
+        Text(if (examSpeed) "  سرعت واقعی آزمون (۱×، با مکث بین متن‌ها)" else "  سرعت تنظیمات من (برای تمرین)",
+            style = MaterialTheme.typography.labelSmall)
+    }
+    if (playing) Text("در حال پخش … مثل جلسهٔ آزمون، هم‌زمان پاسخ‌ها را علامت بزنید.", style = MaterialTheme.typography.labelSmall)
 }
 
 /** writing / speaking: answer (typed or spoken), grammar check, then AI examiner or self-assessment on the rubric */

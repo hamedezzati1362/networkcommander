@@ -1,5 +1,7 @@
 package de.trainer.app.ui
 
+import androidx.compose.foundation.clickable
+import de.trainer.core.check.PronunciationCheck
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -125,13 +127,14 @@ fun PracticeCard(course: Course, p: PracticeItem, testMode: Boolean, key: String
     var result by remember(key) { mutableStateOf<CheckResult?>(null) }
     var micError by remember(key) { mutableStateOf<String?>(null) }
     var viaSpeech by remember(key) { mutableStateOf(false) }
+    var heard by remember(key) { mutableStateOf<List<String>>(emptyList()) }
     val shownAt = remember(key) { System.currentTimeMillis() }
 
     fun submit(candidates: List<String>, speech: Boolean) {
         if (result != null || candidates.all { it.isBlank() }) return
         val r = course.checker.checkAny(p.item, candidates)
         val given = candidates.first()
-        answer = given; viaSpeech = speech; result = r
+        answer = given; viaSpeech = speech; result = r; heard = if (speech) candidates else emptyList()
         val fast = System.currentTimeMillis() - shownAt < 8_000
         scope.launch { c.progress.record(p, given, r, speech, fast) }
         if (settings.autoPlayAnswer && (!testMode || r.isCorrect)) c.speech.speak(p.expected, "ans-$key")
@@ -207,7 +210,7 @@ fun PracticeCard(course: Course, p: PracticeItem, testMode: Boolean, key: String
         }
 
         result?.let { r ->
-            FeedbackPanel(p, r, testMode, viaSpeech, answer, key)
+            FeedbackPanel(p, r, testMode, viaSpeech, answer, key, heard)
             course.generator.frameKey(p.id)?.let { frame ->
                 TextButton(onClick = {
                     scope.launch { c.settings.update { s -> s.copy(blockedFrames = s.blockedFrames + frame) } }
@@ -220,7 +223,10 @@ fun PracticeCard(course: Course, p: PracticeItem, testMode: Boolean, key: String
 }
 
 @Composable
-private fun FeedbackPanel(p: PracticeItem, r: CheckResult, testMode: Boolean, viaSpeech: Boolean, given: String, key: String) {
+private fun FeedbackPanel(
+    p: PracticeItem, r: CheckResult, testMode: Boolean, viaSpeech: Boolean, given: String, key: String,
+    heard: List<String> = emptyList(),
+) {
     val (bg, fg, title) = when (r.outcome) {
         Outcome.CORRECT -> Triple(OkBg, Ok, "✔ درست")
         Outcome.CORRECT_WITH_WARNING -> Triple(WarnBg, Warn, "✔ درست، با یک نکته")
@@ -229,6 +235,7 @@ private fun FeedbackPanel(p: PracticeItem, r: CheckResult, testMode: Boolean, vi
     Column(Modifier.fillMaxWidth().background(bg, RoundedCornerShape(10.dp)).padding(10.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
         Text(title, color = fg, style = MaterialTheme.typography.titleMedium)
         if (viaSpeech && given.isNotBlank()) Row { Text("شنیده شد: "); GermanText(given, key = "heard-$key", showIcon = false) }
+        if (viaSpeech && heard.isNotEmpty() && (r.isCorrect || !testMode)) PronunciationLine(p.expected, heard, key)
         if (!testMode || r.isCorrect) {
             r.issues.forEach { Text("• " + it.explainFa(), style = MaterialTheme.typography.bodyMedium) }
             if (r.outcome != Outcome.CORRECT || p.item.answer.alternatives.isNotEmpty()) {
@@ -251,4 +258,32 @@ private fun kindTitle(p: PracticeItem) = when (p.kind) {
     "generated" -> "جملهٔ تازه با الگو"
     "vocab" -> "واژه"
     else -> p.kind
+}
+
+/**
+ * Word-by-word pronunciation feedback after a spoken answer: green = recognised, orange = only in an
+ * alternative hypothesis (unclear), red = not recognised. Tap a word to hear it.
+ */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+fun PronunciationLine(expected: String, heard: List<String>, key: String) {
+    val c = LocalContext.current.container
+    val words = remember(expected, heard) { PronunciationCheck.check(expected, heard) }
+    if (words.isEmpty()) return
+    val score = PronunciationCheck.score(words)
+    Text("تلفظ (تشخیص گفتار): $score٪ واژه‌ها واضح شنیده شد", style = MaterialTheme.typography.labelLarge)
+    FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+        words.forEachIndexed { i, w ->
+            val color = when (w.mark) {
+                PronunciationCheck.Mark.CLEAR -> Ok
+                PronunciationCheck.Mark.UNCLEAR -> Warn
+                PronunciationCheck.Mark.MISSED -> Bad
+            }
+            Text(w.text, color = color, style = MaterialTheme.typography.titleMedium.copy(textDirection = TextDirection.Ltr),
+                modifier = Modifier.clickable { c.speech.speak(w.text, "pw-$key-$i", slow = true) })
+        }
+    }
+    if (words.any { it.mark != PronunciationCheck.Mark.CLEAR })
+        Text("واژه‌های نارنجی/قرمز را دستگاه واضح نشنید: روی هر کدام بزنید، آهسته بشنوید و دوباره بگویید.",
+            style = MaterialTheme.typography.bodySmall)
 }
