@@ -63,6 +63,8 @@ class DrillState(items: List<PracticeItem>, val testMode: Boolean) {
     val firstTry = mutableMapOf<String, Boolean>()
     var weightTotal = items.sumOf { it.item.weight.coerceAtLeast(1) }
     var weightOk = 0
+    /** correct answers in a row (shown as 🔥, resets on a mistake) */
+    var streak by mutableIntStateOf(0)
 
     val current: PracticeItem? get() = queue.getOrNull(position)
     val finished get() = position >= queue.size
@@ -71,6 +73,7 @@ class DrillState(items: List<PracticeItem>, val testMode: Boolean) {
         (firstTry.values.count { it } * 100 / firstTry.size.coerceAtLeast(1))
 
     fun answered(item: PracticeItem, correct: Boolean) {
+        streak = if (correct) streak + 1 else 0
         if (item.id !in firstTry) {
             firstTry[item.id] = correct
             if (correct) weightOk += item.item.weight.coerceAtLeast(1)
@@ -101,6 +104,7 @@ fun DrillSession(
         Row(Modifier.fillMaxWidth()) {
             Text("سؤال ${(state.position + 1).coerceAtMost(state.queue.size).fa()} از ${state.queue.size.fa()}",
                 style = MaterialTheme.typography.labelLarge, modifier = Modifier.weight(1f))
+            if (!testMode && state.streak >= 2) Text("🔥 ${state.streak.fa()} پشت سر هم   ", style = MaterialTheme.typography.labelLarge, color = Warn)
             if (!testMode) Text("✔ ${state.firstTry.values.count { it }.fa()} درست", style = MaterialTheme.typography.labelLarge, color = Ok)
         }
         if (!testMode && state.queue.size > state.total) Text("سؤال‌هایی که اشتباه شد، چند سؤال بعد دوباره می‌آیند.",
@@ -133,10 +137,13 @@ fun PracticeCard(course: Course, p: PracticeItem, testMode: Boolean, key: String
     var viaSpeech by remember(key) { mutableStateOf(false) }
     var heard by remember(key) { mutableStateOf<List<String>>(emptyList()) }
     val shownAt = remember(key) { System.currentTimeMillis() }
+    val haptic = androidx.compose.ui.platform.LocalHapticFeedback.current
 
     fun submit(candidates: List<String>, speech: Boolean) {
         if (result != null || candidates.all { it.isBlank() }) return
         val r = course.checker.checkAny(p.item, candidates)
+        haptic.performHapticFeedback(if (r.isCorrect) androidx.compose.ui.hapticfeedback.HapticFeedbackType.TextHandleMove
+            else androidx.compose.ui.hapticfeedback.HapticFeedbackType.LongPress)
         val given = candidates.first()
         answer = given; viaSpeech = speech; result = r; heard = if (speech) candidates else emptyList()
         val fast = System.currentTimeMillis() - shownAt < 8_000

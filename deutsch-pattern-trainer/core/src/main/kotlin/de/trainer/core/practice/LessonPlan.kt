@@ -34,14 +34,19 @@ sealed interface LessonStep {
     data class Summary(val lesson: Lesson) : LessonStep {
         override val key = "summary"; override val titleFa = "چرا این‌طور است؟ (خلاصهٔ اختیاری)"
     }
+    /** one pattern taught step by step: formula, explanation, examples to hear and repeat, the "why" tables */
+    data class Teach(val lesson: Lesson, val pattern: de.trainer.core.content.Pattern, val explanations: List<de.trainer.core.content.Explanation>,
+                     override val key: String) : LessonStep {
+        override val titleFa = "آموزش و مثال‌ها"
+    }
     data class MasteryTest(val lesson: Lesson, val items: List<PracticeItem>, val minPercent: Int) : LessonStep {
         override val key = "mastery"; override val titleFa = "آزمون تسلط"
     }
 }
 
 class LessonPlanner(index: CourseIndex) {
-    private val builder = PracticeBuilder(index)
-    private val vocab = VocabPractice(index)
+    internal val builder = PracticeBuilder(index)
+    internal val vocab = VocabPractice(index)
 
     fun plan(lesson: Lesson): List<LessonStep> {
         require(lesson.isWritten) { "${lesson.id} has no content yet" }

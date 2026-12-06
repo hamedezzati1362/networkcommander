@@ -1,21 +1,23 @@
 package de.trainer.core.practice
 
 import de.trainer.core.content.Lesson
+import de.trainer.core.patterns.PatternBank
 
 /**
- * A lesson as the learner sees it: six sections in a fixed order, each explaining itself
- * ("what you do here", "how") and holding one or more parts. A part is one step of the plan
- * (a word list, a pattern page, one exercise, the dialogues, the final test …).
+ * A lesson as the learner sees it: one section per topic it teaches, in teaching order
+ * (words -> pattern 1 -> pattern 2 … -> use in real situations -> final test). A pattern's section holds its own
+ * teaching and its own exercises, so the learner finishes one topic before the next begins.
  */
 data class LessonSection(
     val key: String,
     val icon: String,
     val titleFa: String,
-    /** one line: what this section is for */
-    val whatFa: String,
-    /** short steps: how to work through it */
-    val howFa: List<String>,
+    /** one short line under the title: the pattern's formula (German) or a few words */
+    val subtitle: String,
+    val subtitleIsGerman: Boolean,
     val parts: List<LessonPart>,
+    /** a pattern that was taught in an earlier lesson and is only revised here */
+    val isReview: Boolean = false,
 )
 
 data class LessonPart(
@@ -41,6 +43,7 @@ data class LessonPart(
         is LessonStep.Production -> 8
         is LessonStep.Summary -> 4
         is LessonStep.Intro -> 3
+        is LessonStep.Teach -> 2 + step.pattern.examples.size / 2 + step.explanations.size
         else -> (questions / 3).coerceAtLeast(2)   // ~20 s per question
     }
 }
@@ -128,59 +131,137 @@ data class ExerciseGuide(
     }
 }
 
-/** groups the lesson plan into the six sections the learner sees */
-fun LessonPlanner.sections(lesson: Lesson): List<LessonSection> {
-    val steps = plan(lesson)
-    fun part(s: LessonStep, title: String) =
-        LessonPart(s.key, title, s, (s as? LessonStep.Drill)?.let { ExerciseGuide.forDrill(it.key, it.items) })
-    val drills = steps.filterIsInstance<LessonStep.Drill>()
-    val out = mutableListOf<LessonSection>()
+private val DRILL_TITLES = linkedMapOf(
+    "substitution" to "جایگزینی", "expansion" to "گسترش جمله", "transformation" to "تبدیل جمله",
+    "controlled" to "انتخاب درست", "errors" to "شکار خطا",
+)
 
-    steps.filterIsInstance<LessonStep.Intro>().firstOrNull()?.let {
-        out += LessonSection("start", "🎯", "شروع: این درس چه یادم می‌دهد؟",
-            "هدف درس را می‌بینید و چند جملهٔ نمونه می‌شنوید تا قاعده را خودتان حدس بزنید.",
-            listOf("هدف‌ها و «می‌توانم …» را بخوانید.", "جمله‌های نمونه را لمس کنید و بشنوید.", "به پرسش‌های «کشف» فکر کنید؛ جواب‌شان در بخش‌های بعد می‌آید."),
-            listOf(part(it, "هدف‌ها و جمله‌های نمونه")))
+/**
+ * Splits a lesson into topic sections. Exercise blocks carry no reliable link to "their" pattern
+ * (patternRef is set on about a fifth of them), so [PatternAssigner] scores each block against the lesson's
+ * patterns; blocks that fit none go to a short "mixed practice" section.
+ */
+fun LessonPlanner.sections(lesson: Lesson, bank: PatternBank? = null): List<LessonSection> {
+    val steps = plan(lesson)
+    val pats = lesson.patterns
+    val assigner = PatternAssigner(lesson, bank)
+    val perPattern = List(pats.size) { linkedMapOf<String, MutableList<PracticeItem>>() }
+    val mixed = linkedMapOf<String, MutableList<PracticeItem>>()
+    fun add(i: Int?, kind: String, items: List<PracticeItem>) {
+        if (items.isEmpty()) return
+        (if (i == null) mixed else perPattern[i]).getOrPut(kind) { mutableListOf() } += items
     }
+    val ex = lesson.exercises
+    listOf("substitution" to ex.substitution, "expansion" to ex.expansion, "transformation" to ex.transformation, "controlled" to ex.controlled)
+        .forEach { (kind, blocks) ->
+            blocks.forEach { b -> add(assigner.of(b.allItems, b.title, b.patternRef), kind, builder.fromBlock(b, kind, lesson.id)) }
+        }
+    pats.forEachIndexed { i, p ->
+        add(i, "transformation", p.transformations.map { t ->
+            builder.build(t, "transformation", lesson.id).copy(taskFa = t.feedbackFa?.takeIf { it.isNotBlank() })
+        })
+    }
+    steps.filterIsInstance<LessonStep.Drill>().firstOrNull { it.key == "errors" }?.items?.forEach { e ->
+        add(assigner.of(listOf(e.item), "", null), "errors", listOf(e))
+    }
+    val explanations = pats.indices.associateWith { mutableListOf<de.trainer.core.content.Explanation>() }
+    lesson.explanations.forEach { e ->
+        val text = e.title + " " + e.blocks.joinToString(" ") { it.text + " " + it.rows.flatten().joinToString(" ") }
+        val i = assigner.ofText(text, e.title) ?: 0
+        if (pats.isNotEmpty()) explanations.getValue(i) += e
+    }
+
+    fun drillParts(prefix: String, m: Map<String, List<PracticeItem>>) = DRILL_TITLES.mapNotNull { (k, t) ->
+        m[k]?.takeIf { it.isNotEmpty() }?.let { items ->
+            val step = LessonStep.Drill("$prefix-$k", t, items)
+            LessonPart(step.key, t, step, ExerciseGuide.forDrill(k, items))
+        }
+    }
+
+    val out = mutableListOf<LessonSection>()
     val wordParts = listOfNotNull(
-        steps.filterIsInstance<LessonStep.Vocabulary>().firstOrNull()?.let { part(it, "فهرست واژه‌ها (${it.words.size} واژه)") },
-        drills.firstOrNull { it.key == "vocab" }?.let { part(it, "تمرین واژه") },
+        steps.filterIsInstance<LessonStep.Vocabulary>().firstOrNull()?.let { LessonPart(it.key, "واژه‌ها (${faDigits(it.words.size)})", it) },
+        steps.filterIsInstance<LessonStep.Drill>().firstOrNull { it.key == "vocab" }?.let {
+            LessonPart(it.key, "تمرین واژه", it, ExerciseGuide.forDrill("vocab", it.items))
+        },
     )
-    if (wordParts.isNotEmpty()) out += LessonSection("words", "📚", "واژه‌های تازه",
-        "واژه‌هایی را یاد می‌گیرید که در جمله‌های این درس به کار می‌روند.",
-        listOf("هر واژه و مثالش را لمس کنید، بشنوید و بلند تکرار کنید.", "اسم‌ها را همیشه با آرتیکل حفظ کنید.", "بعد «تمرین واژه» را انجام دهید."),
-        wordParts)
-    val patternParts = listOfNotNull(
-        steps.filterIsInstance<LessonStep.Patterns>().firstOrNull()?.let { part(it, "الگوها: بشنو و تکرار کن") },
-        steps.filterIsInstance<LessonStep.Summary>().firstOrNull()?.let { part(it, "توضیح دستوری (اختیاری)") },
-    )
-    if (patternParts.isNotEmpty()) out += LessonSection("patterns", "🧩", "الگوهای جمله",
-        "ساختار اصلی درس را می‌بینید: یک قالب جمله که کلمه‌هایش عوض می‌شوند.",
-        listOf("فرمول هر الگو و مثال‌هایش را ببینید و بشنوید.", "مثال‌ها را با 🎤 تکرار کنید تا روان شوید.", "اگر «چرا» برایتان مهم است، توضیح دستوری را هم بخوانید."),
-        patternParts)
-    val practice = listOf("substitution" to "جایگزینی", "expansion" to "گسترش جمله", "transformation" to "تبدیل جمله",
-        "controlled" to "انتخاب درست", "errors" to "شکار خطا")
-        .mapNotNull { (k, t) -> drills.firstOrNull { it.key == k }?.let { part(it, t) } }
-    if (practice.isNotEmpty()) out += LessonSection("practice", "✍️", "تمرین الگوها",
-        "با تمرین‌های کوتاه و مشخص، الگو را آن‌قدر به کار می‌برید که خودکار شود.",
-        listOf("تمرین‌ها را به ترتیب انجام دهید؛ هر کدام چند دقیقه است.", "قبل از هر تمرین توضیح و یک مثال حل‌شده می‌بینید.", "پاسخ غلط چند سؤال بعد دوباره می‌آید تا درست شود."),
-        practice)
+    if (wordParts.isNotEmpty()) out += LessonSection("words", "📚", "واژه‌های این درس",
+        (wordParts.first().step as? LessonStep.Vocabulary)?.words?.take(4)?.joinToString(" · ") { it.headword }.orEmpty() + " …",
+        subtitleIsGerman = true, parts = wordParts)
+    pats.forEachIndexed { i, p ->
+        val key = "p${i + 1}"
+        val teach = LessonStep.Teach(lesson, p, explanations.getValue(i), "$key-teach")
+        out += LessonSection(key, if (p.isNew) "🧩" else "🔁", patternTitle(p), p.formula.substringBefore("‖").trim(), true,
+            listOf(LessonPart(teach.key, if (p.isNew) "آموزش و مثال‌ها" else "یادآوری و مثال‌ها", teach)) + drillParts(key, perPattern[i]),
+            isReview = !p.isNew)
+    }
+    drillParts("mixed", mixed).takeIf { it.isNotEmpty() }?.let {
+        out += LessonSection("mixed", "🔀", "تمرین ترکیبی", "همهٔ الگوهای درس با هم", false, it)
+    }
     val useParts = listOfNotNull(
-        steps.filterIsInstance<LessonStep.Dialogues>().firstOrNull()?.let { part(it, "گفت‌وگو و نقش‌آفرینی") },
-        steps.filterIsInstance<LessonStep.ReadingListening>().firstOrNull()?.let { part(it, "خواندن و شنیدن") },
-        steps.filterIsInstance<LessonStep.Production>().firstOrNull()?.let { part(it, "نوشتن و صحبت آزاد") },
+        steps.filterIsInstance<LessonStep.Dialogues>().firstOrNull()?.let { LessonPart(it.key, "گفت‌وگو و نقش‌آفرینی", it) },
+        steps.filterIsInstance<LessonStep.ReadingListening>().firstOrNull()?.let { LessonPart(it.key, "خواندن و شنیدن", it) },
+        steps.filterIsInstance<LessonStep.Production>().firstOrNull()?.let { LessonPart(it.key, "نوشتن و صحبت آزاد", it) },
     )
-    if (useParts.isNotEmpty()) out += LessonSection("use", "💬", "کاربرد در موقعیت واقعی",
-        "الگوها را در گفت‌وگو، متن و نوشتهٔ خودتان به کار می‌برید؛ همان کاری که در آزمون و زندگی لازم است.",
-        listOf("گفت‌وگو را بشنوید، بعد نقش یک نفر را با 🎤 بازی کنید.", "متن را بخوانید و فایل صوتی را گوش دهید و به پرسش‌ها پاسخ دهید.", "چند جملهٔ خودتان را بنویسید یا بگویید؛ برنامه بررسی می‌کند."),
-        useParts)
+    if (useParts.isNotEmpty()) out += LessonSection("use", "💬", "در موقعیت واقعی", "گفت‌وگو · متن · نوشتن", false, useParts)
     steps.filterIsInstance<LessonStep.MasteryTest>().firstOrNull()?.let {
-        out += LessonSection("test", "🏁", "آزمون پایان درس",
-            "می‌سنجید درس را یاد گرفته‌اید یا نه. با قبولی (${it.minPercent}٪)، درس بعد باز می‌شود.",
-            listOf("وقتی بخش‌های قبل را تمام کردید شروع کنید.", "هر سؤال یک بار پرسیده می‌شود.", "اگر قبول نشدید، اشتباه‌ها را در «دفتر خطا» تمرین کنید و دوباره امتحان دهید."),
-            listOf(LessonPart(it.key, "آزمون (${it.items.size} سؤال)", it, ExerciseGuide.forDrill("mastery", it.items))))
+        out += LessonSection("test", "🏁", "آزمون پایان درس", "قبولی: ${faDigits(it.minPercent)}٪ · ${faDigits(it.items.size)} سؤال", false,
+            listOf(LessonPart(it.key, "آزمون (${faDigits(it.items.size)} سؤال)", it, ExerciseGuide.forDrill("mastery", it.items))))
     }
     return out
+}
+
+/** "الگو ۲ (مرور): Dativ-ضمیر" -> "Dativ-ضمیر" (the number and the review mark are shown separately) */
+fun patternTitle(p: de.trainer.core.content.Pattern): String =
+    cleanFa(p.title.replace(Regex("""^\s*الگو\s*[0-9۰-۹]+\s*(\(مرور\))?\s*[:：]\s*"""), "")).ifBlank { p.id }
+
+/**
+ * Which of a lesson's patterns an exercise block practises. Scores (tuned on the ~260 blocks that do carry a
+ * patternRef: 89 % agree): patternRef; bank patterns shared by item and lesson pattern, weighted by how specific they
+ * are; content words shared with the pattern's examples, slots and formula; words of the block title found in the
+ * pattern's title or formula.
+ */
+class PatternAssigner(private val lesson: Lesson, private val bank: PatternBank?) {
+    private val pats = lesson.patterns
+    private val bankOf = pats.map { p -> bank?.forLessonPattern(p.id)?.map { it.id }?.toSet().orEmpty() }
+    private val bankCount = bankOf.flatten().groupingBy { it }.eachCount()
+    private val patWords = pats.map { p ->
+        (words(p.formula) + p.examples.flatMap { words(it.de) } + p.slots.flatMap { s -> s.fillers.flatMap(::words) } +
+            p.transformations.flatMap { words(it.answer.primary) }).toSet() - STOP
+    }
+    private val patTitle = pats.map { titleWords(it.title) + words(it.formula) }
+
+    fun of(items: List<de.trainer.core.content.ExerciseItem>, title: String, patternRef: String?): Int? {
+        Regex("""[0-9۰-۹]+""").find(patternRef.orEmpty())?.value?.let { digits(it) }?.let { n -> if (n in 1..pats.size) return n - 1 }
+        val sc = DoubleArray(pats.size)
+        items.forEach { it ->
+            val ids = bank?.itemPatterns?.get(it.id).orEmpty()
+            pats.indices.forEach { i -> ids.filter { b -> b in bankOf[i] }.forEach { b -> sc[i] += 2.0 / bankCount.getValue(b) } }
+        }
+        addText(sc, items.joinToString(" ") { it.prompt + " " + it.answer.primary }, title.substringAfterLast("|"))
+        return best(sc)
+    }
+
+    fun ofText(text: String, title: String): Int? {
+        val sc = DoubleArray(pats.size); addText(sc, text, title); return best(sc)
+    }
+
+    private fun addText(sc: DoubleArray, text: String, title: String) {
+        val w = words(text).toSet() - STOP
+        val t = titleWords(title)
+        pats.indices.forEach { i -> sc[i] += 0.5 * (w intersect patWords[i]).size + 8.0 * (t intersect patTitle[i]).size }
+    }
+
+    private fun best(sc: DoubleArray): Int? = sc.indices.maxByOrNull { sc[it] }?.takeIf { sc[it] > 0 }
+
+    private companion object {
+        val STOP = setOf("ich", "du", "er", "sie", "es", "wir", "ihr", "der", "die", "das", "den", "dem", "des", "ein", "eine", "einen",
+            "einem", "und", "ist", "sind", "nicht", "mit", "zu", "in", "auf", "haben", "habe", "hat", "bin", "bist")
+        val FA_STOP = setOf("الگو", "تمرین", "گسترش", "جملهٔ", "مرور")
+        fun words(s: String) = Regex("""[A-Za-zÄÖÜäöüß]{3,}""").findAll(s).map { it.value.lowercase() }.toList()
+        fun titleWords(s: String) = (Regex("""[\u0600-\u06FF\u200c]{3,}""").findAll(s).map { it.value }.toSet() - FA_STOP) + words(s)
+        fun digits(s: String) = s.map { ch -> if (ch in '۰'..'۹') '0' + (ch - '۰') else ch }.joinToString("").toIntOrNull()
+    }
 }
 
 /**
@@ -215,3 +296,42 @@ fun splitGermanTail(s: String): Pair<String, String>? {
     if (letters.isEmpty() || letters.count { it in 'a'..'z' || it in 'A'..'Z' || it in "äöüßÄÖÜ" } * 10 < letters.length * 8) return null
     return s.substring(0, i).trim() + ":" to tail.replace('،', ',')
 }
+
+/** a piece of mixed Persian/German text: German pieces are full phrases (3+ words) that get a line of their own */
+data class TextSegment(val text: String, val isGerman: Boolean)
+
+const val LRI = '⁦'
+const val PDI = '⁩'
+private val LATIN_RUN = Regex("""[A-Za-zÄÖÜäöüß][A-Za-zÄÖÜäöüß0-9'’\-]*(?:[ ,،.!?;:/()+–\-]+[A-Za-zÄÖÜäöüß0-9][A-Za-zÄÖÜäöüß0-9'’\-]*)*[.!?]?""")
+
+/**
+ * Splits Persian text so that German sentences stand on their own line (Persian line, German line, Persian line …),
+ * which is how the learner asked to read mixed explanations. Short German terms (1–2 words: "Dativ", "sich freuen")
+ * stay inline but are isolated as left-to-right so that the punctuation around them does not jump.
+ */
+fun faSegments(s: String): List<TextSegment> {
+    val out = mutableListOf<TextSegment>()
+    val fa = StringBuilder()
+    fun flushFa() {
+        val t = fa.toString().trim().trim('،', ',', '؛', ';').trim()
+        if (t.any { it.isLetter() }) out += TextSegment(t, false)
+        fa.clear()
+    }
+    var last = 0
+    for (m in LATIN_RUN.findAll(s)) {
+        fa.append(s, last, m.range.first)
+        val run = m.value.trimEnd(' ', ',', '،', '(', '+', '–', '-')
+        val words = Regex("""[A-Za-zÄÖÜäöüß]{2,}""").findAll(run).count()
+        if (words >= 3 && !run.contains('/')) {   // "er / sie / es" is a list of forms, not a sentence
+            flushFa(); out += TextSegment(run.replace('،', ',').trim(), true)
+            fa.append(m.value.substring(run.length))
+        } else fa.append(LRI).append(run).append(PDI).append(m.value.substring(run.length))
+        last = m.range.last + 1
+    }
+    fa.append(s.substring(last))
+    flushFa()
+    return out
+}
+
+/** Persian digits for numbers in learner-facing text */
+fun faDigits(n: Int): String = n.toString().map { if (it in '0'..'9') '۰' + (it - '0') else it }.joinToString("")

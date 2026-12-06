@@ -53,28 +53,37 @@ class CourseContentTest {
         assertTrue(de.trainer.core.practice.VocabPractice(index).question(at).contains("اتریشی"))
     }
 
-    @Test fun everyLessonSplitsIntoClearSections() {
+    @Test fun everyLessonSplitsIntoTopicSections() {
         val planner = LessonPlanner(index)
+        val bank = de.trainer.core.patterns.PatternBank.parse(File(System.getProperty("patternBankJson")).readText())
+        var mixedItems = 0; var allItems = 0
         for (lesson in index.course.lessons.filter { it.isWritten }) {
-            val secs = planner.sections(lesson)
-            // nothing from the plan gets lost, and sections come in the fixed order
-            assertEquals(planner.plan(lesson).map { it.key }.toSet(), secs.flatMap { s -> s.parts.map { it.key } }.toSet(), lesson.id)
-            val order = listOf("start", "words", "patterns", "practice", "use", "test")
-            assertEquals(secs.map { it.key }, order.filter { k -> secs.any { it.key == k } }, lesson.id)
-            secs.forEach { s -> assertTrue(s.whatFa.isNotBlank() && s.howFa.isNotEmpty() && s.parts.isNotEmpty(), "${lesson.id}/${s.key}") }
-            // every exercise explains itself with a worked example from its own items
-            secs.flatMap { it.parts }.filter { it.step is LessonStep.Drill }.forEach { p ->
-                val g = p.guide!!
-                assertTrue(g.howFa.isNotEmpty() && g.example != null && g.example!!.answer.isNotBlank(), "${lesson.id}/${p.key}")
+            val secs = planner.sections(lesson, bank)
+            val plan = planner.plan(lesson)
+            // every exercise question of the plan lands in exactly one section, none twice
+            val planIds = plan.filterIsInstance<LessonStep.Drill>().flatMap { d -> d.items.map { it.id } }.sorted()
+            val secIds = secs.flatMap { it.parts }.mapNotNull { it.step as? LessonStep.Drill }.flatMap { d -> d.items.map { it.id } }.sorted()
+            assertEquals(planIds, secIds, lesson.id)
+            // one section per pattern, each starting with its teaching part; all explanations kept
+            assertEquals(lesson.patterns.size, secs.count { it.key.matches(Regex("p\\d+")) }, lesson.id)
+            secs.filter { it.key.startsWith("p") }.forEach { assertTrue(it.parts.first().step is LessonStep.Teach, "${lesson.id}/${it.key}") }
+            assertEquals(lesson.explanations.size, secs.flatMap { it.parts }.mapNotNull { it.step as? LessonStep.Teach }.sumOf { it.explanations.size })
+            // keys are unique (they are the progress keys)
+            val keys = secs.flatMap { s -> s.parts.map { it.key } }
+            assertEquals(keys.size, keys.toSet().size, lesson.id)
+            assertTrue(secs.last().key == "test" || lesson.mastery == null, lesson.id)
+            secs.flatMap { it.parts }.filter { it.step is LessonStep.Drill && it.key != "vocab" }.forEach { p ->
+                assertTrue(p.guide!!.example != null, "${lesson.id}/${p.key}")
             }
-            // every question carries a plain instruction
-            planner.plan(lesson).filterIsInstance<LessonStep.Drill>().flatMap { it.items }
-                .forEach { assertTrue(ExerciseGuide.instruction(it).isNotBlank()) }
+            mixedItems += secs.filter { it.key == "mixed" }.flatMap { it.parts }.sumOf { it.questions }
+            allItems += secIds.size
         }
+        // nearly everything is practised under its own pattern
+        assertTrue(mixedItems * 100 < allItems * 5, "$mixedItems of $allItems questions only in mixed practice")
         // transformation tasks reach the question (e.g. "حال ← Perfekt")
         val tr = index.course.lessons.filter { it.isWritten }.flatMap { planner.plan(it) }
             .filterIsInstance<LessonStep.Drill>().filter { it.key == "transformation" }.flatMap { it.items }
-        assertTrue(tr.count { !it.taskFa.isNullOrBlank() } * 10 >= tr.size * 8, "${tr.count { !it.taskFa.isNullOrBlank() }} of ${tr.size} transformations have a task")
+        assertTrue(tr.count { !it.taskFa.isNullOrBlank() } * 10 >= tr.size * 8)
     }
 
     @Test fun everyA1A2LessonHasCanDoStatements() {

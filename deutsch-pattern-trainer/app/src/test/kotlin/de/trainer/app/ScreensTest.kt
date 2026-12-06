@@ -41,22 +41,27 @@ class ScreensTest {
 
     @Test fun overview() { show { LessonOverviewScreen(course, lesson) {} }; snap("1_overview") }
 
-    @Test fun section() { show { LessonSectionScreen(course, lesson, "practice", {}) {} }; snap("2_section_practice") }
+    @Test fun section() { show { LessonSectionScreen(course, lesson, "p1", {}) {} }; snap("2_section_pattern1") }
 
     private fun part(key: String) = show { LessonPartScreen(course, lesson, key, {}, {}, {}, {}) }
+    private fun tap(text: String) { rule.onNodeWithText(text, substring = true).performClick(); rule.waitForIdle() }
 
-    @Test fun substitution() {
-        part("substitution"); snap("3_substitution_guide")
-        rule.onNodeWithText("شروع تمرین", substring = true).performClick(); snap("4_substitution_question")
+    @Test fun teach() {
+        part("p1-teach"); snap("3_teach_frame")
+        tap("بعدی"); snap("4_teach_example")
     }
 
-    @Test fun transformation() {
-        part("transformation"); rule.onNodeWithText("شروع تمرین", substring = true).performClick(); snap("5_transformation_question")
+    @Test fun words() {
+        part("vocabulary"); snap("5_word_card")
+        tap("لمس کنید تا کارت برگردد"); snap("6_word_card_flipped")
     }
 
-    @Test fun expansion() {
-        part("expansion"); snap("6_expansion_guide")
+    @Test fun dialogue() {
+        part("dialogues"); tap("شروع گفت‌وگو"); tap("جملهٔ بعد"); tap("جملهٔ بعد"); snap("7_dialogue_chat")
     }
 
-    @Test fun intro() { part("intro"); snap("7_intro") }
+    @Test fun exercise() {
+        part("p1-substitution"); snap("8_exercise_guide")
+        tap("شروع تمرین"); snap("9_exercise_question")
+    }
 }

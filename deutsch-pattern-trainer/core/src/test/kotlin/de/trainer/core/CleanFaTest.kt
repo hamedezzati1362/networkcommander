@@ -25,3 +25,18 @@ class CleanFaTest {
         assertTrue(leftovers.isEmpty(), leftovers.take(5).joinToString("\n"))
     }
 }
+
+class FaSegmentsTest {
+    @Test fun germanSentencesGetTheirOwnLine() {
+        val s = de.trainer.core.practice.faSegments("فعل‌های بازتابی را بسازد: Ich freue mich. Du fühlst dich gut. سپس ضمیر Dativ را ببینید.")
+        assertEquals(3, s.size)
+        assertEquals("فعل‌های بازتابی را بسازد:", s[0].text)
+        assertTrue(s[1].isGerman && s[1].text == "Ich freue mich. Du fühlst dich gut.", s[1].text)
+        assertTrue(!s[2].isGerman && s[2].text.contains("⁦Dativ⁩"), s[2].text)
+    }
+
+    @Test fun shortTermsStayInline() {
+        val s = de.trainer.core.practice.faSegments("ضمیر بازتابی (mich، dich) را انتخاب کنید.")
+        assertEquals(1, s.size)
+    }
+}

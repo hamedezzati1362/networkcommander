@@ -40,7 +40,7 @@ class Course(
     /** the six learner-facing sections of a lesson (computed once per lesson) */
     fun sections(lessonId: String): List<de.trainer.core.practice.LessonSection> =
         index.lessonsById[lessonId]?.takeIf { it.isWritten }?.let { l ->
-            sectionCache.getOrPut(lessonId) { planner.sections(l) }
+            sectionCache.getOrPut(lessonId) { planner.sections(l, bank) }
         }.orEmpty()
     /** fresh sentences for a pattern from the learner's own vocabulary */
     val generator by lazy { de.trainer.core.gen.SentenceGenerator(index, bank) }

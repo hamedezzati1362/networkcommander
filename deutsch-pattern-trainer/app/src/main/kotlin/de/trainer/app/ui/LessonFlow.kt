@@ -30,6 +30,7 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -39,6 +40,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.text.style.TextDirection
 import androidx.compose.ui.unit.dp
 import de.trainer.app.Course
 import de.trainer.app.Screen
@@ -102,13 +104,11 @@ fun LessonOverviewScreen(course: Course, lessonId: String, go: (Screen) -> Unit)
         } else {
             Text("✔ همهٔ بخش‌ها را انجام داده‌اید. برای مرور، هر بخش را دوباره باز کنید.", color = Ok)
         }
-        Text("این درس ${secs.size.fa()} بخش دارد. به ترتیب جلو بروید؛ هر بخش اول می‌گوید چه باید بکنید.",
-            style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         secs.forEachIndexed { i, s ->
             val n = s.parts.count { it.key in done }
             StepRow(
                 number = i + 1, done = n == s.parts.size, current = next != null && next in s.parts,
-                title = "${s.icon}  ${s.titleFa}", subtitle = s.whatFa,
+                title = "${s.icon}  ${s.titleFa}" + if (s.isReview) "  (مرور)" else "", subtitle = s.subtitle, subtitleGerman = s.subtitleIsGerman,
                 meta = buildString {
                     append(if (s.parts.size > 1) "${s.parts.size.fa()} قسمت · " else "")
                     append("حدود ${s.parts.sumOf { it.minutes }.fa()} دقیقه")
@@ -121,7 +121,8 @@ fun LessonOverviewScreen(course: Course, lessonId: String, go: (Screen) -> Unit)
 
 /** one row of a numbered list: circle (number / ✔), title, one line of explanation, small meta line */
 @Composable
-private fun StepRow(number: Int, done: Boolean, current: Boolean, title: String, subtitle: String, meta: String, onClick: () -> Unit) {
+private fun StepRow(number: Int, done: Boolean, current: Boolean, title: String, subtitle: String, meta: String,
+                    subtitleGerman: Boolean = false, onClick: () -> Unit) {
     Card(
         Modifier.fillMaxWidth().clickable(onClick = onClick),
         colors = CardDefaults.cardColors(containerColor = if (current) InfoBg else MaterialTheme.colorScheme.surface),
@@ -135,7 +136,9 @@ private fun StepRow(number: Int, done: Boolean, current: Boolean, title: String,
             Spacer(Modifier.width(12.dp))
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
                 Text(title, style = MaterialTheme.typography.titleMedium)
-                Text(subtitle, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                if (subtitle.isNotBlank()) Text(subtitle, color = if (subtitleGerman) Brand else MaterialTheme.colorScheme.onSurfaceVariant,
+                    style = if (subtitleGerman) MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr) else MaterialTheme.typography.bodySmall,
+                    modifier = Modifier.fillMaxWidth())
                 Text(meta, style = MaterialTheme.typography.labelMedium, color = if (done) Ok else Brand)
             }
             Text("‹", style = MaterialTheme.typography.headlineSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -155,9 +158,10 @@ fun LessonSectionScreen(course: Course, lessonId: String, sectionKey: String, go
 
     Column(Modifier.verticalScroll(rememberScrollState()).padding(12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Text("بخش ${(i + 1).fa()} از ${secs.size.fa()}", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        Text("${s.icon}  ${s.titleFa}", style = MaterialTheme.typography.headlineSmall, color = Brand)
-        WhatHowCard(s.whatFa, s.howFa)
-        Text("قسمت‌های این بخش", style = MaterialTheme.typography.titleMedium)
+        Text("${s.icon}  ${s.titleFa}" + if (s.isReview) "  (مرور)" else "", style = MaterialTheme.typography.headlineSmall, color = Brand)
+        if (s.subtitleIsGerman && s.subtitle.isNotBlank()) GermanText(s.subtitle, key = "sec-${s.key}", showIcon = false,
+            style = MaterialTheme.typography.titleMedium)
+        Spacer(Modifier.height(4.dp))
         s.parts.forEachIndexed { j, p ->
             val pct = done[p.key]
             StepRow(
@@ -195,11 +199,12 @@ private fun WhatHowCard(what: String, how: List<String>, whatTitle: String = "د
 
 /** one line about a part, for the list */
 private fun aboutOf(p: LessonPart): String = p.guide?.whatFa ?: when (p.step) {
-    is LessonStep.Intro -> "هدف‌ها، «بعد از این درس می‌توانم …» و جمله‌های نمونه."
-    is LessonStep.Vocabulary -> "هر واژه با معنی، مثال و تلفظ؛ لمس کنید تا بشنوید."
+    is LessonStep.Teach -> "قالب جمله، مثال‌ها را بشنوید و با میکروفون تکرار کنید."
+    is LessonStep.Intro -> ""
+    is LessonStep.Vocabulary -> "کارت‌های واژه: بشنوید، معنی را حدس بزنید، کارت را برگردانید."
     is LessonStep.Patterns -> "فرمول هر الگو، مثال‌ها و تکرار با صدا."
     is LessonStep.Summary -> "قاعده‌ها به زبان ساده، با جدول. اگر الگو را بلدید، می‌توانید رد شوید."
-    is LessonStep.Dialogues -> "گفت‌وگوهای کوتاه را بشنوید؛ بعد نقش یک نفر را خودتان بازی کنید."
+    is LessonStep.Dialogues -> "گفت‌وگو جمله‌به‌جمله مثل چت؛ بعد نقش یک نفر را خودتان بازی کنید."
     is LessonStep.ReadingListening -> "یک متن و یک فایل صوتی، بعد چند پرسش کوتاه."
     is LessonStep.Production -> "چند جملهٔ خودتان را بنویسید یا بگویید؛ برنامه بررسی می‌کند."
     else -> ""
@@ -224,7 +229,8 @@ fun LessonPartScreen(
 
     fun markDone(pct: Int) { scope.launch { c.lessonParts.done(lessonId, part.key, pct) } }
     fun goNext() { if (next != null) replace(Screen.LessonPart(lessonId, next.key)) else backToLesson() }
-    val nextLabel = next?.let { "بعدی: ${it.titleFa}" } ?: "بازگشت به فهرست درس"
+    val nextLabel = next?.let { n -> "بعدی: " + (flat.first { it.second == n }.first.takeIf { it != sec }?.let { "${it.titleFa} — " } ?: "") + n.titleFa }
+        ?: "بازگشت به فهرست درس"
 
     Column(Modifier.verticalScroll(scroll).padding(12.dp)) {
         Text("${sec.icon} ${sec.titleFa} · قسمت ${(sec.parts.indexOf(part) + 1).fa()} از ${sec.parts.size.fa()}",
@@ -247,13 +253,23 @@ fun LessonPartScreen(
                 Spacer(Modifier.height(8.dp))
                 MasteryStep(course, st, onResult = { pct -> markDone(pct) }, onOpenLesson = openLesson)
             }
+            is LessonStep.Teach -> TeachFlow(course, st, nextLabel) { markDone(100); goNext() }
+            is LessonStep.Vocabulary -> {
+                var list by rememberSaveable(partKey) { mutableStateOf(false) }
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    if (list) OutlinedButton(onClick = { list = false }) { Text("🃏 کارت‌ها") } else Button(onClick = {}) { Text("🃏 کارت‌ها") }
+                    if (list) Button(onClick = {}) { Text("📋 فهرست کامل") } else OutlinedButton(onClick = { list = true }) { Text("📋 فهرست کامل") }
+                }
+                Spacer(Modifier.height(8.dp))
+                if (list) VocabularyStep(st.words) else VocabCards(st.words) { markDone(100) }
+                FinishBar(nextLabel) { markDone(100); goNext() }
+            }
             else -> {
                 when (st) {
                     is LessonStep.Intro -> IntroStep(st.lesson)
-                    is LessonStep.Vocabulary -> VocabularyStep(st.words)
                     is LessonStep.Patterns -> { PatternsStep(st.lesson); LessonBankPatterns(course, st.lesson, go) }
                     is LessonStep.Summary -> SummaryStep(st.lesson)
-                    is LessonStep.Dialogues -> { DialoguesStep(course, st.lesson); PartnerChat(course, st.lesson) }
+                    is LessonStep.Dialogues -> { st.lesson.dialogues.forEach { DialogueChat(course, it) }; PartnerChat(course, st.lesson) }
                     is LessonStep.Production -> ProductionStep(st.lesson)
                     else -> {}
                 }
@@ -295,7 +311,9 @@ private fun ExercisePart(
         }
         else -> {
             SectionCard {
-                Text("✔ این تمرین تمام شد", style = MaterialTheme.typography.titleLarge, color = Ok)
+                Text(when { pct >= 90 -> "★★★"; pct >= 70 -> "★★☆"; else -> "★☆☆" }, style = MaterialTheme.typography.displaySmall,
+                    color = Color(0xFFF2A900), modifier = Modifier.fillMaxWidth(), textAlign = androidx.compose.ui.text.style.TextAlign.Center)
+                Text(if (pct >= 90) "عالی! این تمرین تمام شد" else "✔ این تمرین تمام شد", style = MaterialTheme.typography.titleLarge, color = Ok)
                 Text("درست در بار اول: ${pct.fa()}٪", style = MaterialTheme.typography.titleMedium)
                 Text(if (pct >= 80) "عالی! آماده‌اید برای قسمت بعد."
                     else "پیشنهاد: یک بار دیگر تکرار کنید تا بالای ۸۰٪ بیاورید. اشتباه‌ها در «دفتر خطا» هم ذخیره شدند.",

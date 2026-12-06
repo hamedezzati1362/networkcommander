@@ -71,12 +71,14 @@ internal fun VocabularyStep(words: List<de.trainer.core.content.VocabEntry>) {
                 if (v.variety == "AT") Text("  🇦🇹 اتریشی", color = Brand, style = MaterialTheme.typography.labelMedium)
             }
             val forms = listOfNotNull(
-                v.plural?.takeIf { v.isNoun && it.isNotBlank() && it != "—" }?.let { "جمع: die $it" },
+                v.plural?.takeIf { v.isNoun && it.isNotBlank() && it != "—" }?.let { "Plural: die $it" },
                 v.participleII?.let { "${v.present3sg ?: ""} · ${v.preterite ?: ""} · ${if (v.auxiliary == "sein") "ist" else "hat"} $it" },
                 v.comparative?.let { "$it · ${v.superlative ?: ""}" },
-                v.standardDe?.let { "در آلمان: $it" },
+                v.standardDe?.let { "in Deutschland: $it" },
             )
-            Text(v.glossFa + if (forms.isNotEmpty()) "   (" + forms.joinToString(" · ") + ")" else "", style = MaterialTheme.typography.bodyMedium)
+            Text(v.glossFa, style = MaterialTheme.typography.bodyLarge)
+            if (forms.isNotEmpty()) Text(forms.joinToString("   ·   "), style = MaterialTheme.typography.bodySmall.copy(textDirection = TextDirection.Ltr),
+                color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.fillMaxWidth())
             if (v.definitionDe.isNotBlank()) GermanText(v.definitionDe, key = "voc-${v.id}-d", style = MaterialTheme.typography.bodySmall, showIcon = false)
             if (v.example.de.isNotBlank()) BilingualLine(v.example.de, v.example.fa, key = "voc-${v.id}-e")
             v.note?.takeIf { it.isNotBlank() }?.let { Text(it, style = MaterialTheme.typography.labelSmall) }
@@ -122,7 +124,7 @@ internal fun PatternsStep(lesson: Lesson) {
         SectionCard(p.title.ifBlank { p.id }) {
             AssistChip(onClick = {}, label = { Text(p.modeLabelFa.ifBlank { if (p.isNew) "جدید" else "مرور" }) })
             Text(p.formula, style = MaterialTheme.typography.titleMedium.copy(textDirection = TextDirection.Ltr), color = Brand)
-            Text(stripMarkup(p.usageFa), style = MaterialTheme.typography.bodyMedium)
+            FaText(stripMarkup(p.usageFa))
             HorizontalDivider()
             p.examples.forEachIndexed { i, e -> BilingualLine(e.de, e.fa, key = "${p.id}-ex$i") }
             OutlinedButton(onClick = {
@@ -137,7 +139,7 @@ internal fun PatternsStep(lesson: Lesson) {
                     }
                 }
             }
-            if (p.constraintsFa.isNotBlank()) Text("⚠ " + stripMarkup(p.constraintsFa), style = MaterialTheme.typography.bodySmall, color = Warn)
+            if (p.constraintsFa.isNotBlank()) FaText("⚠ " + stripMarkup(p.constraintsFa), color = Warn)
             ShadowingRow(p)
         }
     }
@@ -183,7 +185,7 @@ internal fun DialoguesStep(course: Course, lesson: Lesson) {
 
 /** Role play: the app speaks the other role, the learner speaks theirs; each line is checked. */
 @Composable
-private fun RolePlay(course: Course, id: String, lines: List<Pair<String, String>>, speakers: List<String>) {
+internal fun RolePlay(course: Course, id: String, lines: List<Pair<String, String>>, speakers: List<String>) {
     val c = LocalContext.current.container
     val scope = rememberCoroutineScope()
     var myRole by remember(id) { mutableStateOf<String?>(null) }
@@ -264,7 +266,7 @@ private fun ProductionCard(lesson: Lesson, t: ProdTask) {
     var report by remember(t.id) { mutableStateOf<ProductionReport?>(null) }
     var showModel by remember(t.id) { mutableStateOf(false) }
     SectionCard(t.title) {
-        Text(stripMarkup(t.promptFa))
+        FaText(stripMarkup(t.promptFa))
         if (t.cue.isNotBlank()) Row { Text("کلمه‌ها: "); GermanText(t.cue, showIcon = false) }
         Row(verticalAlignment = Alignment.CenterVertically) {
             OutlinedTextField(text, { text = it }, Modifier.weight(1f), minLines = 3,
@@ -301,25 +303,7 @@ private fun ProductionCard(lesson: Lesson, t: ProdTask) {
 
 @Composable
 internal fun SummaryStep(lesson: Lesson) {
-    Text("این بخش اختیاری است: الگوها را با تمرین یاد گرفته‌اید؛ اینجا فقط «چرا» را می‌بینید.", style = MaterialTheme.typography.bodySmall)
-    lesson.explanations.forEach { e ->
-        SectionCard(stripMarkup(e.title)) {
-            e.blocks.forEach { b ->
-                when (b.type) {
-                    "table" -> {
-                        if (b.header.isNotEmpty()) Text(b.header.joinToString("  |  "), style = MaterialTheme.typography.labelLarge)
-                        b.rows.forEach { row ->
-                            Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                                row.forEach { cell -> if (cell.any { it in 'ا'..'ی' }) Text(stripMarkup(cell)) else GermanText(stripMarkup(cell), showIcon = false) }
-                            }
-                        }
-                    }
-                    "note" -> Text("📝 " + stripMarkup(b.text), style = MaterialTheme.typography.bodyMedium, color = Brand)
-                    else -> Text(stripMarkup(b.text))
-                }
-            }
-        }
-    }
+    lesson.explanations.forEach { ExplanationCard(it) }
 }
 
 @Composable
