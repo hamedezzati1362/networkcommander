@@ -190,10 +190,10 @@ fun LessonSectionScreen(course: Course, lessonId: String, sectionKey: String, go
 private fun WhatHowCard(what: String, how: List<String>, whatTitle: String = "در این بخش", howTitle: String = "چطور پیش بروم؟") {
     Column(Modifier.fillMaxWidth().background(InfoBg, RoundedCornerShape(12.dp)).padding(14.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
         Text(whatTitle, style = MaterialTheme.typography.labelLarge, color = Brand)
-        Text(what, style = MaterialTheme.typography.bodyLarge)
+        FaText(what, style = MaterialTheme.typography.bodyLarge)
         Spacer(Modifier.height(4.dp))
         Text(howTitle, style = MaterialTheme.typography.labelLarge, color = Brand)
-        how.forEachIndexed { k, h -> Text("${(k + 1).fa()}. $h", style = MaterialTheme.typography.bodyMedium) }
+        how.forEachIndexed { k, h -> FaText("${(k + 1).fa()}. $h", style = MaterialTheme.typography.bodyMedium) }
     }
 }
 
@@ -335,8 +335,8 @@ fun GuideCard(g: ExerciseGuide) {
         Spacer(Modifier.height(8.dp))
         Column(Modifier.fillMaxWidth().background(OkBg, RoundedCornerShape(12.dp)).padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Text("مثال حل‌شده", style = MaterialTheme.typography.labelLarge, color = Ok)
-            Text("📝 ${e.instructionFa}", style = MaterialTheme.typography.bodyMedium)
-            e.taskFa?.let { Text("دستور: ${de.trainer.core.practice.cleanFa(it)}", style = MaterialTheme.typography.titleSmall, color = Brand) }
+            FaText("📝 ${e.instructionFa}", style = MaterialTheme.typography.bodyMedium)
+            e.taskFa?.let { FaText("دستور: ${de.trainer.core.practice.cleanFa(it)}", style = MaterialTheme.typography.titleSmall, color = Brand) }
             LabelledLine(e.promptLabelFa ?: "سؤال:", e.prompt)
             e.cue?.let { LabelledLine(e.cueLabelFa, it) }
             Row(verticalAlignment = Alignment.CenterVertically) {

@@ -98,7 +98,7 @@ data class ExerciseGuide(
         fun instruction(p: PracticeItem): String = when {
             p.mode == PracticeMode.CHOICE -> "گزینهٔ درست را انتخاب کنید."
             p.mode == PracticeMode.LISTEN_AND_REPRODUCE -> "جمله را بشنوید، بعد بدون نگاه کردن آن را بگویید یا بنویسید."
-            p.kind == "vocab" -> "معادل آلمانی را بنویسید یا بگویید (اسم‌ها با der / die / das)."
+            p.kind == "vocab" -> "معادل آلمانی را بنویسید یا بگویید. اسم‌ها را با آرتیکل بنویسید ($LRI" + "der / die / das" + "$PDI)."
             p.kind == "substitution" && p.preferSpeech -> "کلمهٔ داده‌شده را در جای خالی بگذارید و کل جمله را بلند بگویید."
             p.kind == "substitution" -> "کلمهٔ داده‌شده را در جای خالی (___) بگذارید و کل جمله را بنویسید. اگر لازم است شکلش را عوض کنید (آرتیکل، پایانه، صرف فعل)."
             p.kind == "expansion" -> "جمله را با بخش داده‌شده کامل‌تر کنید و کل جملهٔ جدید را بنویسید."

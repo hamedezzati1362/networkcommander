@@ -6,6 +6,7 @@ import androidx.compose.foundation.clickable
 import de.trainer.core.check.PronunciationCheck
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
@@ -158,10 +159,11 @@ fun PracticeCard(course: Course, p: PracticeItem, testMode: Boolean, key: String
 
     SectionCard {
         // 1) what to do, in one plain sentence (+ the block's own task, e.g. "حال ← Perfekt")
-        Text("📝 " + ExerciseGuide.instruction(p), style = MaterialTheme.typography.bodyMedium,
-            modifier = Modifier.fillMaxWidth().background(InfoBg, RoundedCornerShape(8.dp)).padding(8.dp))
+        Box(Modifier.fillMaxWidth().background(InfoBg, RoundedCornerShape(8.dp)).padding(8.dp)) {
+            FaText("📝 " + ExerciseGuide.instruction(p), style = MaterialTheme.typography.bodyMedium)
+        }
         p.taskFa?.takeIf { it.isNotBlank() && p.mode != PracticeMode.CHOICE }?.let {
-            Text("دستور: " + stripMarkup(it), style = MaterialTheme.typography.titleSmall, color = Brand)
+            FaText("دستور: " + stripMarkup(it), style = MaterialTheme.typography.titleSmall, color = Brand)
         }
         Spacer(Modifier.height(4.dp))
         // 2) the question, labelled
@@ -178,10 +180,15 @@ fun PracticeCard(course: Course, p: PracticeItem, testMode: Boolean, key: String
         }
         // 3) the cue, labelled by what to do with it
         p.hint?.takeIf { it.isNotBlank() && p.mode != PracticeMode.CHOICE }?.let { h ->
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Text(ExerciseGuide.cueLabel(p) + "  ", style = MaterialTheme.typography.labelLarge, color = Brand)
-                if (h.any { it in 'ا'..'ی' }) Text(h, style = MaterialTheme.typography.titleMedium)
+            val value: @Composable () -> Unit = {
+                if (h.any { it in 'ا'..'ی' }) FaText(h, style = MaterialTheme.typography.titleMedium)
                 else GermanText(h, key = "hint-$key", showIcon = false, style = MaterialTheme.typography.titleMedium)
+            }
+            // a short cue fits next to its label; a long one (a German definition) gets its own line
+            if (h.length <= 24) Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(ExerciseGuide.cueLabel(p) + "  ", style = MaterialTheme.typography.labelLarge, color = Brand); value()
+            } else Column {
+                Text(ExerciseGuide.cueLabel(p), style = MaterialTheme.typography.labelLarge, color = Brand); value()
             }
         }
         if (p.glosses.isNotEmpty()) Column {

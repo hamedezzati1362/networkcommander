@@ -64,4 +64,6 @@ class ScreensTest {
         part("p1-substitution"); snap("8_exercise_guide")
         tap("شروع تمرین"); snap("9_exercise_question")
     }
+
+    @Test fun vocabDrill() { part("vocab"); tap("شروع تمرین"); snap("10_vocab_question") }
 }
