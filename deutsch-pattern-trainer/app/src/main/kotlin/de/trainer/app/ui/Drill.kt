@@ -1,5 +1,7 @@
 package de.trainer.app.ui
 
+import de.trainer.core.practice.faNum
+
 import de.trainer.core.practice.ExerciseGuide
 
 import androidx.compose.foundation.clickable
@@ -103,10 +105,10 @@ fun DrillSession(
             modifier = Modifier.fillMaxWidth().padding(vertical = 8.dp),
         )
         Row(Modifier.fillMaxWidth()) {
-            Text("سؤال ${(state.position + 1).coerceAtMost(state.queue.size).fa()} از ${state.queue.size.fa()}",
+            Text(faNum("سؤال ${(state.position + 1).coerceAtMost(state.queue.size).fa()} از ${state.queue.size.fa()}"),
                 style = MaterialTheme.typography.labelLarge, modifier = Modifier.weight(1f))
-            if (!testMode && state.streak >= 2) Text("🔥 ${state.streak.fa()} پشت سر هم   ", style = MaterialTheme.typography.labelLarge, color = Warn)
-            if (!testMode) Text("✔ ${state.firstTry.values.count { it }.fa()} درست", style = MaterialTheme.typography.labelLarge, color = Ok)
+            if (!testMode && state.streak >= 2) Text(faNum("🔥 ${state.streak.fa()} پشت سر هم   "), style = MaterialTheme.typography.labelLarge, color = Warn)
+            if (!testMode) Text(faNum("✔ ${state.firstTry.values.count { it }.fa()} درست"), style = MaterialTheme.typography.labelLarge, color = Ok)
         }
         if (!testMode && state.queue.size > state.total) Text("سؤال‌هایی که اشتباه شد، چند سؤال بعد دوباره می‌آیند.",
             style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -114,7 +116,7 @@ fun DrillSession(
         if (cur == null) {
             LaunchedEffect(Unit) { onFinished(state.percent) }
             SectionCard {
-                Text(if (testMode) "نتیجه: ${state.percent}٪" else "تمام شد! درست در بار اول: ${state.percent}٪",
+                Text(faNum(if (testMode) "نتیجه: ${state.percent}٪" else "تمام شد! درست در بار اول: ${state.percent}٪"),
                     style = MaterialTheme.typography.titleLarge)
             }
         } else {
@@ -176,7 +178,7 @@ fun PracticeCard(course: Course, p: PracticeItem, testMode: Boolean, key: String
             }
             prompt.any { it in 'ا'..'ی' } && p.kind == "vocab" && p.mode != PracticeMode.CHOICE ->
                 Text(prompt, style = MaterialTheme.typography.titleLarge)   // Persian prompt: nothing to play
-            else -> GermanText(prompt, key = "prompt-$key", style = MaterialTheme.typography.titleLarge)
+            else -> DeText(prompt, key = "prompt-$key", style = MaterialTheme.typography.titleLarge)
         }
         // 3) the cue, labelled by what to do with it
         p.hint?.takeIf { it.isNotBlank() && p.mode != PracticeMode.CHOICE }?.let { h ->
@@ -287,7 +289,7 @@ fun PronunciationLine(expected: String, heard: List<String>, key: String) {
     val words = remember(expected, heard) { PronunciationCheck.check(expected, heard) }
     if (words.isEmpty()) return
     val score = PronunciationCheck.score(words)
-    Text("تلفظ (تشخیص گفتار): $score٪ واژه‌ها واضح شنیده شد", style = MaterialTheme.typography.labelLarge)
+    Text(faNum("تلفظ (تشخیص گفتار): $score٪ واژه‌ها واضح شنیده شد"), style = MaterialTheme.typography.labelLarge)
     FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
         words.forEachIndexed { i, w ->
             val color = when (w.mark) {

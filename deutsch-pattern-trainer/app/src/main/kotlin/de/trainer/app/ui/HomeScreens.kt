@@ -1,5 +1,7 @@
 package de.trainer.app.ui
 
+import de.trainer.core.practice.faNum
+
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -45,11 +47,11 @@ fun HomeScreen(course: Course, go: (Screen) -> Unit) {
         item {
             SectionCard("امروز") {
                 next?.let { n ->
-                    Button(onClick = { go(Screen.Lesson(n.id)) }, Modifier.fillMaxWidth()) { Text("ادامه: ${n.termId} · درس ${n.number} — ${n.title.fa}") }
+                    Button(onClick = { go(Screen.Lesson(n.id)) }, Modifier.fillMaxWidth()) { Text(faNum("ادامه: ${n.termId} · درس ${n.number} — ${n.title.fa}")) }
                 }
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    OutlinedButton(onClick = { go(Screen.Review) }) { Text("مرور ($due)") }
-                    OutlinedButton(onClick = { go(Screen.Errors) }) { Text("دفتر خطا ($errors)") }
+                    OutlinedButton(onClick = { go(Screen.Review) }) { Text(faNum("مرور ($due)")) }
+                    OutlinedButton(onClick = { go(Screen.Errors) }) { Text(faNum("دفتر خطا ($errors)")) }
                 }
                 Button(onClick = { go(Screen.DailyPatterns) }, Modifier.fillMaxWidth()) { Text("🎯 تمرین روزانهٔ الگوها") }
                 OutlinedButton(onClick = { go(Screen.Patterns()) }, Modifier.fillMaxWidth()) { Text("🗺 نقشهٔ الگوها") }
@@ -75,7 +77,7 @@ fun HomeScreen(course: Course, go: (Screen) -> Unit) {
                 Column(Modifier.fillMaxWidth().clickable(enabled = t.isWritten) { go(Screen.Term(t.id)) }) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Text("${t.id}  (${t.cefr})", style = MaterialTheme.typography.titleMedium, color = if (t.isWritten) Brand else MaterialTheme.colorScheme.outline)
-                        Text(if (t.isWritten) "   $passed / ${lessons.size} درس" else "   محتوا هنوز نوشته نشده", style = MaterialTheme.typography.bodySmall)
+                        Text(if (t.isWritten) faNum("   $passed / ${lessons.size} درس") else "   محتوا هنوز نوشته نشده", style = MaterialTheme.typography.bodySmall)
                     }
                     if (t.isWritten) LinearProgressIndicator(progress = { passed.toFloat() / lessons.size.coerceAtLeast(1) }, Modifier.fillMaxWidth().padding(top = 6.dp))
                 }
@@ -109,9 +111,9 @@ fun TermScreen(course: Course, termId: String, go: (Screen) -> Unit) {
                 Row(Modifier.fillMaxWidth().clickable(enabled = open) { go(Screen.Lesson(l.id)) }, verticalAlignment = Alignment.CenterVertically) {
                     Text(when { p?.passed == true -> "✅"; open -> "▶"; else -> "🔒" } + "  ")
                     Column {
-                        Text("درس ${l.number}: ${l.title.fa}", style = MaterialTheme.typography.titleSmall)
+                        Text(faNum("درس ${l.number}: ${l.title.fa}"), style = MaterialTheme.typography.titleSmall)
                         Text(l.title.de, style = MaterialTheme.typography.bodySmall)
-                        if (p != null && p.masteryBest > 0) Text("بهترین نمرهٔ آزمون: ${p.masteryBest}٪", style = MaterialTheme.typography.labelSmall)
+                        if (p != null && p.masteryBest > 0) Text(faNum("بهترین نمرهٔ آزمون: ${p.masteryBest}٪"), style = MaterialTheme.typography.labelSmall)
                     }
                 }
             }
@@ -121,12 +123,12 @@ fun TermScreen(course: Course, termId: String, go: (Screen) -> Unit) {
             var open by remember { mutableStateOf(false) }
             val done = canDo.count { (l, _) -> progress[l.id]?.passed == true }
             SectionCard("چک‌لیست «می‌توانم …» (CEFR)") {
-                Text("$done از ${canDo.size} توانایی این ترم با قبولی در درس تأیید شده است.", style = MaterialTheme.typography.bodySmall)
+                Text(faNum("$done از ${canDo.size} توانایی این ترم با قبولی در درس تأیید شده است."), style = MaterialTheme.typography.bodySmall)
                 LinearProgressIndicator(progress = { done.toFloat() / canDo.size }, modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp))
                 TextButton(onClick = { open = !open }) { Text(if (open) "بستن فهرست" else "نمایش فهرست") }
                 if (open) canDo.forEach { (l, c) ->
                     val ok = progress[l.id]?.passed == true
-                    Text("${if (ok) "☑" else "☐"} ${skillIcon(c.skill)} ${c.fa}  (درس ${l.number})",
+                    Text(faNum("${if (ok) "☑" else "☐"} ${skillIcon(c.skill)} ${c.fa}  (درس ${l.number})"),
                         style = MaterialTheme.typography.bodySmall)
                 }
             }

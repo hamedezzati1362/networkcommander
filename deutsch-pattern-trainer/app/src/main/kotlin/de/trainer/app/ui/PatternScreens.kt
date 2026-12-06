@@ -1,5 +1,7 @@
 package de.trainer.app.ui
 
+import de.trainer.core.practice.faNum
+
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -42,6 +44,7 @@ import de.trainer.app.Screen
 import de.trainer.app.container
 import de.trainer.app.data.UserSettings
 import de.trainer.core.patterns.BankPattern
+import de.trainer.core.practice.cleanFa
 import de.trainer.core.patterns.PatternProgress
 import de.trainer.core.patterns.PatternState
 
@@ -67,8 +70,8 @@ fun stateCounts(patterns: List<BankPattern>, prog: Map<String, PatternProgress>)
 fun PatternSummaryLine(patterns: List<BankPattern>, prog: Map<String, PatternProgress>) {
     val n = stateCounts(patterns, prog)
     Column {
-        Text("${n[PatternState.MASTERED]} مسلط از ${patterns.size} الگو  ·  ${n[PatternState.PRACTISING]} در حال تمرین" +
-            (n[PatternState.SHAKY]?.takeIf { it > 0 }?.let { "  ·  $it نیاز به مرور" } ?: ""), style = MaterialTheme.typography.bodySmall)
+        Text(faNum("${n[PatternState.MASTERED]} مسلط از ${patterns.size} الگو  ·  ${n[PatternState.PRACTISING]} در حال تمرین" +
+            (n[PatternState.SHAKY]?.takeIf { it > 0 }?.let { "  ·  $it نیاز به مرور" } ?: "")), style = MaterialTheme.typography.bodySmall)
         LinearProgressIndicator(
             progress = { (n[PatternState.MASTERED] ?: 0).toFloat() / patterns.size.coerceAtLeast(1) },
             modifier = Modifier.fillMaxWidth().padding(top = 4.dp), color = Ok,
@@ -92,9 +95,9 @@ fun PatternMapScreen(course: Course, initialTerm: String?, go: (Screen) -> Unit)
     LazyColumn(Modifier.fillMaxWidth().padding(12.dp)) {
         item {
             SectionCard("همهٔ ساختارهای جملهٔ آلمانی") {
-                Text("هر الگو یک ساختار است؛ با جاگذاری کلمه‌ها بی‌نهایت جمله می‌سازد. «مسلط» یعنی: دست‌کم " +
+                Text(faNum("هر الگو یک ساختار است؛ با جاگذاری کلمه‌ها بی‌نهایت جمله می‌سازد. «مسلط» یعنی: دست‌کم " +
                     "${de.trainer.core.patterns.PatternMastery.MIN_DISTINCT_SENTENCES} جملهٔ متفاوت درست، در " +
-                    "${de.trainer.core.patterns.PatternMastery.MIN_DAYS} روز جدا، یک بار با صدا، دقت ۸۰٪ اخیر و بدون خطای باز.",
+                    "${de.trainer.core.patterns.PatternMastery.MIN_DAYS} روز جدا، یک بار با صدا، دقت ۸۰٪ اخیر و بدون خطای باز."),
                     style = MaterialTheme.typography.bodySmall)
                 PatternSummaryLine(all, prog)
             }
@@ -126,8 +129,8 @@ fun PatternRow(course: Course, p: BankPattern, pp: PatternProgress?, onClick: ()
             Box(Modifier.size(12.dp).background(state.color(), CircleShape))
             Spacer(Modifier.width(10.dp))
             Column(Modifier.weight(1f)) {
-                Text("${p.nameFa}  ·  ${p.id}", style = MaterialTheme.typography.labelMedium)
-                Text(p.formula, style = MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr), color = Brand)
+                FaText(cleanFa(p.nameFa), style = MaterialTheme.typography.labelMedium)
+                FormulaChips(p.formula, compact = true)
                 p.examples.firstOrNull()?.let { GermanText(it, key = "pm-${p.id}", style = MaterialTheme.typography.bodySmall) }
                 if (pp != null && state != PatternState.NEW)
                     LinearProgressIndicator(progress = { pp.score }, Modifier.fillMaxWidth().padding(top = 4.dp), color = state.color())
@@ -161,14 +164,15 @@ fun PatternDetailScreen(course: Course, patternId: String, go: (Screen) -> Unit)
             return@Column
         }
         SectionCard(p.nameFa) {
-            Text(p.formula, style = MaterialTheme.typography.titleMedium.copy(textDirection = TextDirection.Ltr), color = Brand)
-            Text("مبحث: ${course.bank.topicName(course.index, p.topicId)} (${p.topicId})", style = MaterialTheme.typography.bodySmall)
+            FormulaChips(p.formula)
+            Text("مبحث:", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            DeText(cleanFa(course.bank.topicName(course.index, p.topicId)), showIcon = false, style = MaterialTheme.typography.bodySmall)
             p.examples.forEachIndexed { i, e -> GermanText(e, key = "pd-${p.id}-$i") }
         }
         SectionCard("وضعیت شما: ${state.labelFa()}") {
-            if (pp != null && pp.attempts > 0) Text("${pp.correct} پاسخ درست از ${pp.attempts}", style = MaterialTheme.typography.bodySmall)
+            if (pp != null && pp.attempts > 0) Text(faNum("${pp.correct} پاسخ درست از ${pp.attempts}"), style = MaterialTheme.typography.bodySmall)
             pp?.criteria?.forEach { cr ->
-                Text((if (cr.met) "✔ " else "○ ") + "${cr.labelFa}: ${cr.have} / ${cr.need}", color = if (cr.met) Ok else MaterialTheme.colorScheme.onSurface)
+                Text(faNum((if (cr.met) "✔ " else "○ ") + "${cr.labelFa}: ${cr.have} / ${cr.need}"), color = if (cr.met) Ok else MaterialTheme.colorScheme.onSurface)
             }
             val n = course.bank.itemsOf[p.id].orEmpty().count { it in course.items }
             if (course.generator.supports(p.id)) {
@@ -176,13 +180,13 @@ fun PatternDetailScreen(course: Course, patternId: String, go: (Screen) -> Unit)
                 Text("جمله‌ها هر بار با واژه‌هایی که بلدید ساخته می‌شوند؛ گاهی یک واژهٔ تازه (🆕) هم می‌آید.", style = MaterialTheme.typography.bodySmall)
             }
             if (n > 0) {
-                OutlinedButton(onClick = { drilling = "course" }, Modifier.fillMaxWidth()) { Text("تمرین‌های دوره برای این الگو ($n)") }
+                OutlinedButton(onClick = { drilling = "course" }, Modifier.fillMaxWidth()) { Text(faNum("تمرین‌های دوره برای این الگو ($n)")) }
                 Text("برای «پاسخ گفتاری» از دکمهٔ میکروفون استفاده کنید.", style = MaterialTheme.typography.bodySmall)
             } else Text("برای این الگو هنوز تمرینی در درس‌های نوشته‌شده نیست.", color = Warn, style = MaterialTheme.typography.bodySmall)
         }
         course.index.lessonsById[p.lessonId]?.let { l ->
             SectionCard("کجا آموزش داده می‌شود") {
-                Text("${l.termId} · درس ${l.number}: ${l.title.fa}")
+                Text(faNum("${l.termId} · درس ${l.number}: ${l.title.fa}"))
                 val open = c.progress.isUnlocked(course.index, l, lessonProgress, settings.unlockAll)
                 if (open) OutlinedButton(onClick = { go(Screen.Lesson(l.id)) }) { Text("باز کردن درس") }
                 else if (!l.isWritten) Text("محتوای این درس هنوز نوشته نشده است.", style = MaterialTheme.typography.bodySmall)

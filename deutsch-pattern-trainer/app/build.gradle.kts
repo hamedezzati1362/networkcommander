@@ -82,6 +82,8 @@ dependencies {
 
 tasks.withType<Test>().configureEach {
     systemProperty("screens", (project.findProperty("screens") ?: "false").toString())
+    systemProperty("audit", (project.findProperty("audit") ?: "false").toString())
+    systemProperty("auditLesson", (project.findProperty("auditLesson") ?: "").toString())
     systemProperty("screensDir", layout.buildDirectory.dir("screens").get().asFile.absolutePath)
     if (project.findProperty("screens") == "true") systemProperty("roborazzi.test.record", "true")
     maxHeapSize = "3g"

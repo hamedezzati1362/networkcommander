@@ -302,7 +302,7 @@ data class TextSegment(val text: String, val isGerman: Boolean)
 
 const val LRI = '⁦'
 const val PDI = '⁩'
-private val LATIN_RUN = Regex("""[A-Za-zÄÖÜäöüß][A-Za-zÄÖÜäöüß0-9'’\-]*(?:[ ,،.!?;:/()+–\-]+[A-Za-zÄÖÜäöüß0-9][A-Za-zÄÖÜäöüß0-9'’\-]*)*[.!?]?""")
+private val LATIN_RUN = Regex("""[A-Za-zÄÖÜäöüß][A-Za-zÄÖÜäöüß0-9'’\-]*(?:[ ,،.!?;:/()+–→\-]+[A-Za-zÄÖÜäöüß0-9][A-Za-zÄÖÜäöüß0-9'’\-]*)*[.!?]?""")
 
 /**
  * Splits Persian text so that German sentences stand on their own line (Persian line, German line, Persian line …),
@@ -319,14 +319,19 @@ fun faSegments(s: String): List<TextSegment> {
     }
     var last = 0
     for (m in LATIN_RUN.findAll(s)) {
+        if (m.range.first < last) continue
         fa.append(s, last, m.range.first)
-        val run = m.value.trimEnd(' ', ',', '،', '(', '+', '–', '-')
+        // a bracket opened inside the German run closes it ("Imperativ (du)"), else it would be mirrored on its own
+        var value = m.value
+        var end = m.range.last + 1
+        while (value.count { it == '(' } > value.count { it == ')' } && end < s.length && s[end] == ')') { value += ")"; end++ }
+        val run = value.trimEnd(' ', ',', '،', '(', '+', '–', '-')
         val words = Regex("""[A-Za-zÄÖÜäöüß]{2,}""").findAll(run).count()
         if (words >= 3 && !run.contains('/')) {   // "er / sie / es" is a list of forms, not a sentence
             flushFa(); out += TextSegment(run.replace('،', ',').trim(), true)
-            fa.append(m.value.substring(run.length))
-        } else fa.append(LRI).append(run).append(PDI).append(m.value.substring(run.length))
-        last = m.range.last + 1
+            fa.append(value.substring(run.length))
+        } else fa.append(LRI).append(run).append(PDI).append(value.substring(run.length))
+        last = end
     }
     fa.append(s.substring(last))
     flushFa()
@@ -335,3 +340,56 @@ fun faSegments(s: String): List<TextSegment> {
 
 /** Persian digits for numbers in learner-facing text */
 fun faDigits(n: Int): String = n.toString().map { if (it in '0'..'9') '۰' + (it - '0') else it }.joinToString("")
+
+private val FA_PAREN = Regex("""\(([^()]*[؀-ۿ][^()]*)\)""")
+private val FA_DASH_TAIL = Regex("""\s[—–-]\s+(?=[^A-Za-zÄÖÜäöüß]*[؀-ۿ])(.*)$""")
+
+/** Persian punctuation that slipped into German text (؟ ؛ ،) as Latin punctuation */
+fun deNorm(s: String): String = s.replace('؟', '?').replace('؛', ';').replace('،', ',')
+
+/**
+ * The counterpart of [faSegments] for German-primary text such as "Die ___ steht in der Küche. (ماشین لباسشویی)" or a
+ * formula "Verb (جایگاه ۲) + Objekt": the Persian notes in brackets (or after a dash at the end) become their own
+ * Persian segments, so the German stays one clean left-to-right line and only the German is spoken.
+ * A piece that still holds Persian words ("صفت + اسم") is returned as Persian, to be laid out by [faSegments].
+ */
+fun deSegments(s: String): List<TextSegment> {
+    val out = mutableListOf<TextSegment>()
+    fun piece(t: String) {
+        val x = t.trim()
+        if (x.none { it.isLetterOrDigit() || it == '_' || it == '…' }) return
+        if (x.any { it in '؀'..'ۿ' && it.isLetter() }) out += TextSegment(x, false)
+        else out += TextSegment(deNorm(x).trim(), true)
+    }
+    var last = 0
+    for (m in FA_PAREN.findAll(s)) {
+        piece(s.substring(last, m.range.first))
+        out += TextSegment(m.groupValues[1].trim(), false)
+        last = m.range.last + 1
+    }
+    val rest = s.substring(last)
+    val dash = FA_DASH_TAIL.find(rest)
+    if (dash != null) {
+        piece(rest.substring(0, dash.range.first))
+        out += TextSegment(dash.groupValues[1].trim().trimEnd('.'), false)
+    } else piece(rest)
+    return out
+}
+
+/** one block of a formula ("Verb mit Vokalwechsel (جایگاه ۲)"): its German text, if any, and its Persian notes */
+data class FormulaChip(val main: String, val mainIsGerman: Boolean, val notes: List<String>)
+
+fun formulaChips(formula: String): List<List<FormulaChip>> =
+    formula.split("‖").map { it.trim() }.filter { it.isNotBlank() }.map { alt ->
+        alt.split(Regex("""\s+\+\s+|^\+\s*|\s*\+$""")).map { it.trim().trimEnd('.').trim() }.filter { it.isNotBlank() }.map { part ->
+            val segs = deSegments(part)
+            val de = segs.filter { it.isGerman }
+            if (de.isNotEmpty()) FormulaChip(de.joinToString(" ") { it.text }, true, segs.filter { !it.isGerman }.map { it.text })
+            else FormulaChip(cleanFa(part), false, emptyList())
+        }
+    }
+
+private val NUM_OR_LATIN = Regex("""[A-Za-zÄÖÜäöüß][\w.\-]*|\d""")
+
+/** Persian digits in a Persian line; digits inside Latin tokens (A1.1, AS01, MB) stay as they are */
+fun faNum(s: String): String = NUM_OR_LATIN.replace(s) { m -> if (m.value[0].isDigit()) ('۰' + (m.value[0] - '0')).toString() else m.value }

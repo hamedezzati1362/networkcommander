@@ -1,5 +1,7 @@
 package de.trainer.app.ui
 
+import de.trainer.core.practice.faNum
+
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -43,6 +45,7 @@ import de.trainer.app.speech.VoiceRole
 import de.trainer.core.content.Lesson
 import de.trainer.core.content.Pattern
 import de.trainer.core.practice.LessonStep
+import de.trainer.core.practice.faDigits
 import de.trainer.core.practice.ProductionEvaluator
 import de.trainer.core.practice.ProductionReport
 import kotlinx.coroutines.launch
@@ -53,7 +56,7 @@ internal fun LessonBankPatterns(course: Course, lesson: Lesson, go: (de.trainer.
     val list = course.bank.ofLesson(lesson.id)
     if (list.isEmpty()) return
     val prog by LocalContext.current.container.patternProgress.collectAsState()
-    SectionCard("ساختارهای جدید این درس (${list.size})") {
+    SectionCard(faNum("ساختارهای جدید این درس (${list.size})")) {
         Text("هر کدام را لمس کنید تا جزئیات و وضعیت تسلط‌تان را ببینید.", style = MaterialTheme.typography.bodySmall)
         list.forEach { p -> PatternRow(course, p, prog[p.id]) { go(de.trainer.app.Screen.PatternDetail(p.id)) } }
     }
@@ -123,7 +126,7 @@ internal fun PatternsStep(lesson: Lesson) {
     lesson.patterns.forEach { p ->
         SectionCard(p.title.ifBlank { p.id }) {
             AssistChip(onClick = {}, label = { Text(p.modeLabelFa.ifBlank { if (p.isNew) "جدید" else "مرور" }) })
-            Text(p.formula, style = MaterialTheme.typography.titleMedium.copy(textDirection = TextDirection.Ltr), color = Brand)
+            FormulaChips(p.formula)
             FaText(stripMarkup(p.usageFa))
             HorizontalDivider()
             p.examples.forEachIndexed { i, e -> BilingualLine(e.de, e.fa, key = "${p.id}-ex$i") }
@@ -154,7 +157,7 @@ private fun ShadowingRow(p: Pattern) {
     var feedback by remember(p.id) { mutableStateOf<String?>(null) }
     val ex = p.examples.getOrNull(idx) ?: return
     Row(verticalAlignment = Alignment.CenterVertically) {
-        Text("تکرار با صدا (${idx + 1}/${p.examples.size}): ", style = MaterialTheme.typography.labelLarge)
+        Text(faNum("تکرار با صدا (${idx + 1}/${p.examples.size}): "), style = MaterialTheme.typography.labelLarge)
         TextButton(onClick = { c.speech.speak(ex.de, "shadow-${p.id}-$idx") }) { Text("🔊") }
         MicButton(onHeard = { heard ->
             scope.launch {
@@ -213,7 +216,7 @@ internal fun RolePlay(course: Course, id: String, lines: List<Pair<String, Strin
     }
     val (speaker, target) = lines[pos]
     if (speaker == myRole) {
-        Text("نوبت شما (${speaker}) — بگویید:", style = MaterialTheme.typography.labelLarge)
+        Text(faNum("نوبت شما (${speaker}) — بگویید:"), style = MaterialTheme.typography.labelLarge)
         GermanText(target, key = "$id-rp-target-$pos")
         Row(verticalAlignment = Alignment.CenterVertically) {
             MicButton(onHeard = { heard ->
@@ -232,11 +235,12 @@ internal fun ReadingContent(step: LessonStep.ReadingListening) {
     val c = LocalContext.current.container
     val lesson = step.lesson
     lesson.reading?.let { r ->
-        SectionCard("خواندن: ${r.title}") { r.paragraphs.forEachIndexed { i, p -> GermanText(p, key = "${r.id}-p$i", style = MaterialTheme.typography.bodyLarge) } }
+        SectionCard("خواندن") { GermanText(r.title, key = "${r.id}-t", style = MaterialTheme.typography.titleMedium); r.paragraphs.forEachIndexed { i, p -> GermanText(p, key = "${r.id}-p$i", style = MaterialTheme.typography.bodyLarge) } }
     }
     lesson.listening?.let { l ->
         var showText by remember(l.id) { mutableStateOf(false) }
-        SectionCard("شنیدن: ${l.title}") {
+        SectionCard("شنیدن") {
+            GermanText(l.title, key = "${l.id}-t", style = MaterialTheme.typography.titleMedium)
             val speakers = l.script.map { it.speaker }.distinct()
             Button(onClick = { c.speech.speakSequence(l.script.map { it.de to if (speakers.indexOf(it.speaker) % 2 == 0) VoiceRole.PRIMARY else VoiceRole.SECONDARY }, l.id) }) {
                 Text("▶ پخش (اول بدون متن گوش کنید)")
@@ -265,9 +269,16 @@ private fun ProductionCard(lesson: Lesson, t: ProdTask) {
     var text by rememberSaveable(t.id) { mutableStateOf("") }
     var report by remember(t.id) { mutableStateOf<ProductionReport?>(null) }
     var showModel by remember(t.id) { mutableStateOf(false) }
-    SectionCard(t.title) {
+    // "تولید مستقل ۲ | sich bewerben um": the Persian name as the card title, a German part on its own line
+    val parts = t.title.split("|").map { it.trim() }.filter { it.isNotBlank() }
+    val isFa = { x: String -> x.any { it in 'ا'..'ی' } }
+    SectionCard(parts.filter(isFa).joinToString(" · ").ifBlank { null }) {
+        parts.filterNot(isFa).forEach { GermanText(de.trainer.core.practice.deNorm(it), style = MaterialTheme.typography.titleMedium) }
         FaText(stripMarkup(t.promptFa))
-        if (t.cue.isNotBlank()) Row { Text("کلمه‌ها: "); GermanText(t.cue, showIcon = false) }
+        if (t.cue.isNotBlank()) {
+            Text("کلمه‌ها و عبارت‌های کمکی:", style = MaterialTheme.typography.labelLarge, color = Brand)
+            t.cue.split('؛', ';').map { it.trim() }.filter { it.isNotBlank() }.forEach { DeText("• $it", showIcon = false, style = MaterialTheme.typography.bodyMedium) }
+        }
         Row(verticalAlignment = Alignment.CenterVertically) {
             OutlinedTextField(text, { text = it }, Modifier.weight(1f), minLines = 3,
                 textStyle = MaterialTheme.typography.bodyLarge.copy(textDirection = TextDirection.Ltr),
@@ -282,8 +293,10 @@ private fun ProductionCard(lesson: Lesson, t: ProdTask) {
         report?.let { r ->
             Text(if (r.enoughSentences) "✔ تعداد جمله: ${r.sentenceCount}" else "✘ تعداد جمله: ${r.sentenceCount} (حداقل ${r.minSentences})",
                 color = if (r.enoughSentences) Ok else Bad)
-            if (r.patternsMissing.isNotEmpty()) Text("الگوهایی که هنوز به کار نبرده‌اید: " +
-                lesson.patterns.filter { it.id in r.patternsMissing }.joinToString(" · ") { it.formula }, color = Warn)
+            if (r.patternsMissing.isNotEmpty()) {
+                Text("الگوهایی که هنوز به کار نبرده‌اید:", color = Warn)
+                lesson.patterns.filter { it.id in r.patternsMissing }.forEach { FormulaChips(it.formula, compact = true) }
+            }
             when (val issues = r.grammarIssues) {
                 null -> Text("بررسی دستوری آنلاین در دسترس نیست (اینترنت). با معیارها و نمونه مقایسه کنید.", color = Warn)
                 else -> if (issues.isEmpty()) Text("✔ LanguageTool خطای دستوری پیدا نکرد.", color = Ok) else issues.forEach { i ->
@@ -294,7 +307,7 @@ private fun ProductionCard(lesson: Lesson, t: ProdTask) {
         }
         if (t.criteria.isNotEmpty()) {
             Text("خودارزیابی:", style = MaterialTheme.typography.labelLarge)
-            t.criteria.forEach { Text("☐ " + stripMarkup(it), style = MaterialTheme.typography.bodySmall) }
+            t.criteria.forEach { FaText("☐ " + stripMarkup(it), style = MaterialTheme.typography.bodySmall) }
         }
         TextButton(onClick = { showModel = !showModel }) { Text(if (showModel) "پنهان‌کردن نمونه" else "دیدن پاسخ نمونه") }
         if (showModel) t.models.filter { it.isNotBlank() }.forEach { GermanText(it) }
@@ -312,16 +325,16 @@ internal fun MasteryStep(course: Course, step: LessonStep.MasteryTest, onResult:
     val scope = rememberCoroutineScope()
     var started by remember(step.lesson.id) { mutableStateOf(false) }
     var result by remember(step.lesson.id) { mutableStateOf<Pair<Int, Boolean>?>(null) }
-    step.lesson.mastery?.passCriterionFa?.let { Text("معیار قبولی: " + stripMarkup(it), style = MaterialTheme.typography.bodyMedium) }
+    step.lesson.mastery?.passCriterionFa?.let { FaText("معیار قبولی: " + stripMarkup(it), style = MaterialTheme.typography.bodyMedium) }
     when {
         result != null -> {
             val (pct, passed) = result!!
             SectionCard {
-                Text(if (passed) "🎉 قبول شدید: $pct٪" else "هنوز نه: $pct٪ (حداقل ${step.minPercent}٪)", style = MaterialTheme.typography.titleLarge, color = if (passed) Ok else Bad)
+                Text(if (passed) "🎉 قبول شدید: ${faDigits(pct)}٪" else "هنوز نه: ${faDigits(pct)}٪ (حداقل ${faDigits(step.minPercent)}٪)", style = MaterialTheme.typography.titleLarge, color = if (passed) Ok else Bad)
                 if (passed) {
                     Text("واژه‌ها و الگوهای این درس به برنامهٔ مرور اضافه شدند (فردا اولین مرور).")
                     course.index.nextLesson(step.lesson)?.takeIf { it.isWritten }?.let { n ->
-                        Button(onClick = { onOpenLesson(n.id) }) { Text("درس بعد: ${n.title.fa}") }
+                        Button(onClick = { onOpenLesson(n.id) }) { Text(faNum("درس بعد: ${n.title.fa}")) }
                     }
                 } else {
                     Text("اشتباه‌ها در «دفتر خطا» ثبت شدند. آن‌ها را تمرین کنید و دوباره آزمون دهید.")
@@ -329,9 +342,10 @@ internal fun MasteryStep(course: Course, step: LessonStep.MasteryTest, onResult:
                 }
             }
         }
-        !started -> Button(onClick = { started = true }) { Text("شروع آزمون (${step.items.size} سؤال)") }
+        !started -> Button(onClick = { started = true }) { Text(faNum("شروع آزمون (${faDigits(step.items.size)} سؤال)")) }
         else -> DrillSession(course, step.items, testMode = true) { pct ->
-            onResult(pct); scope.launch { result = pct to c.progress.masteryResult(step.lesson, pct, step.minPercent) }
+            // only a passed test counts as a finished part of the lesson
+            scope.launch { val passed = c.progress.masteryResult(step.lesson, pct, step.minPercent); result = pct to passed; if (passed) onResult(pct) }
         }
     }
 }

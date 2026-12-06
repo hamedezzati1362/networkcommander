@@ -1,5 +1,7 @@
 package de.trainer.app.ui
 
+import de.trainer.core.practice.faNum
+
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -52,7 +54,7 @@ fun ExamScreen(course: Course, termId: String) {
         SectionCard(exam.title.ifBlank { "آزمون $termId" }) {
             exam.criteria.ruleLines().forEach { Text("• " + stripMarkup(it), style = MaterialTheme.typography.bodySmall) }
             val total = scores.values.sum()
-            Text("امتیاز تا اینجا: $total / ${exam.totalPoints}  (${scores.size} از ${exam.parts.size} بخش)", style = MaterialTheme.typography.titleMedium)
+            Text(faNum("امتیاز تا اینجا: $total / ${exam.totalPoints}  (${scores.size} از ${exam.parts.size} بخش)"), style = MaterialTheme.typography.titleMedium)
             if (scores.size == exam.parts.size) {
                 val minOk = exam.parts.all { (scores[it.key] ?: 0) * 100 >= it.points * 60 }
                 val passed = total * 100 >= exam.totalPoints * 75 && minOk
@@ -61,7 +63,7 @@ fun ExamScreen(course: Course, termId: String) {
             }
         }
         exam.parts.forEach { part ->
-            SectionCard("${partName(part.key)} · ${part.points} امتیاز" + (scores[part.key]?.let { "  →  $it" } ?: "")) {
+            SectionCard(faNum("${partName(part.key)} · ${part.points} امتیاز" + (scores[part.key]?.let { "  →  $it" } ?: ""))) {
                 if (open != part.key) {
                     TextButton(onClick = { open = part.key }) { Text(if (part.key in scores) "دوباره" else "شروع") }
                 } else {
@@ -87,7 +89,7 @@ private fun ExamListening(part: ExamPart) {
     Button(onClick = {
         plays++
         c.speech.speakSequence(part.script.mapIndexed { i, l -> l.substringAfter(": ", l) to if (i % 2 == 0) VoiceRole.PRIMARY else VoiceRole.SECONDARY }, "exam-${part.key}")
-    }, enabled = plays < 2) { Text("▶ پخش (حداکثر ۲ بار) — ${plays}/2") }
+    }, enabled = plays < 2) { Text(faNum("▶ پخش (حداکثر ۲ بار) — ${plays}/2")) }
 }
 
 /** Writing / speaking: answer, online grammar check, then score each rubric line honestly. */
@@ -128,7 +130,7 @@ private fun RubricPart(part: ExamPart, onScored: (Int) -> Unit) {
         }
         val raw = given.values.sum().toInt()
         val maxSum = rubric.sumOf { it.second }.coerceAtLeast(1)
-        Button(onClick = { onScored(raw * part.points / maxSum) }) { Text("ثبت نمره (${raw * part.points / maxSum} از ${part.points})") }
+        Button(onClick = { onScored(raw * part.points / maxSum) }) { Text(faNum("ثبت نمره (${raw * part.points / maxSum} از ${part.points})")) }
     } else Button(onClick = { onScored(0) }) { Text("ثبت") }
 }
 

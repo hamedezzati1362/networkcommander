@@ -50,6 +50,9 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalHapticFeedback
+import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.unit.LayoutDirection
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextDirection
@@ -70,11 +73,56 @@ import de.trainer.core.practice.faSegments
 @Composable
 fun FaText(s: String, style: TextStyle = MaterialTheme.typography.bodyLarge, color: Color = Color.Unspecified) {
     val segs = remember(s) { faSegments(s) }
-    if (segs.size == 1 && !segs[0].isGerman) { Text(segs[0].text, style = style, color = color); return }
+    val fa = style.copy(textDirection = TextDirection.Rtl)   // a Persian line stays right-to-left even if it starts with a German word
+    if (segs.size == 1 && !segs[0].isGerman) { Text(segs[0].text, style = fa, color = color); return }
     Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
         segs.forEach { seg ->
             if (seg.isGerman) GermanText(seg.text, key = "fa-${seg.text.hashCode()}", style = style, showIcon = false)
-            else Text(seg.text, style = style, color = color)
+            else Text(seg.text, style = fa, color = color)
+        }
+    }
+}
+
+/** German-primary text: the German on its own left-to-right line (tap to hear), each Persian note in brackets below */
+@Composable
+fun DeText(s: String, key: String = s, style: TextStyle = MaterialTheme.typography.bodyLarge, showIcon: Boolean = true) {
+    val segs = remember(s) { de.trainer.core.practice.deSegments(s) }
+    Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+        var first = true
+        segs.forEach { seg ->
+            if (seg.isGerman) { GermanText(seg.text, key = if (first) key else "$key-${seg.text.hashCode()}", style = style, showIcon = showIcon && first); first = false }
+            else FaText("(" + seg.text + ")", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+    }
+}
+
+/** a formula as coloured blocks, left to right; a block's Persian note sits small under it */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+fun FormulaChips(formula: String, compact: Boolean = false) {
+    val alts = remember(formula) { de.trainer.core.practice.formulaChips(formula) }
+    val colors = listOf(Color(0xFFDDE7F7), Color(0xFFE6F5EC), Color(0xFFFFF3E0), Color(0xFFF3E5F5), Color(0xFFE0F7FA))
+    val main = if (compact) MaterialTheme.typography.bodyMedium else MaterialTheme.typography.titleMedium
+    Column(verticalArrangement = Arrangement.spacedBy(if (compact) 4.dp else 6.dp)) {
+        alts.forEach { chips ->
+            CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
+                FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(if (compact) 4.dp else 6.dp),
+                    verticalArrangement = Arrangement.spacedBy(if (compact) 4.dp else 6.dp)) {
+                    chips.forEachIndexed { k, chip ->
+                        Column(Modifier.background(colors[k % colors.size], RoundedCornerShape(8.dp))
+                            .padding(horizontal = if (compact) 6.dp else 10.dp, vertical = if (compact) 2.dp else 6.dp),
+                            horizontalAlignment = Alignment.CenterHorizontally) {
+                            if (chip.mainIsGerman) Text(chip.main, style = main.copy(textDirection = TextDirection.Ltr))
+                            else CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl) { FaText(chip.main, style = main) }
+                            chip.notes.forEach { n ->
+                                CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl) {
+                                    FaText(n, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                }
+                            }
+                        }
+                    }
+                }
+            }
         }
     }
 }
@@ -172,18 +220,7 @@ fun TeachFlow(course: Course, step: LessonStep.Teach, nextLabel: String, onDone:
 private fun FrameCard(p: Pattern) {
     SectionCard {
         Text("قالب جمله", style = MaterialTheme.typography.labelLarge, color = Brand)
-        p.formula.split("‖").map { it.trim() }.filter { it.isNotBlank() }.forEach { f ->
-            // laid out left-to-right like the German sentence
-            androidx.compose.runtime.CompositionLocalProvider(androidx.compose.ui.platform.LocalLayoutDirection provides androidx.compose.ui.unit.LayoutDirection.Ltr) {
-            FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                f.split(Regex("""\s*\+\s*""")).filter { it.isNotBlank() }.forEachIndexed { k, part ->
-                    val colors = listOf(Color(0xFFDDE7F7), Color(0xFFE6F5EC), Color(0xFFFFF3E0), Color(0xFFF3E5F5), Color(0xFFE0F7FA))
-                    Text(part.trim().trimEnd('.'), style = MaterialTheme.typography.titleMedium.copy(textDirection = TextDirection.Ltr),
-                        modifier = Modifier.background(colors[k % colors.size], RoundedCornerShape(8.dp)).padding(horizontal = 10.dp, vertical = 6.dp))
-                }
-            }
-            }
-        }
+        FormulaChips(p.formula)
         if (p.usageFa.isNotBlank()) { Spacer(Modifier.height(4.dp)); FaText(stripMarkup(p.usageFa)) }
         if (p.slots.isNotEmpty()) {
             Spacer(Modifier.height(4.dp))

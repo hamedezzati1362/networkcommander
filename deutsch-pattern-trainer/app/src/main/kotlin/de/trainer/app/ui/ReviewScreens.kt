@@ -1,5 +1,7 @@
 package de.trainer.app.ui
 
+import de.trainer.core.practice.faNum
+
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -161,7 +163,7 @@ fun ErrorBookScreen(course: Course) {
             OutlinedButton(onClick = { drilling = false }) { Text("بازگشت به فهرست") }
             return@Column
         }
-        SectionCard("${open.size} خطای باز") {
+        SectionCard(faNum("${open.size} خطای باز")) {
             Text("هر خطا بعد از ۳ پاسخ درست پشت‌سرهم «حل‌شده» می‌شود.", style = MaterialTheme.typography.bodySmall)
             if (open.isNotEmpty()) Button(onClick = { drilling = true }) { Text("تمرین همهٔ خطاها") }
         }
@@ -177,7 +179,7 @@ fun ErrorBookScreen(course: Course) {
         }
         open.forEach { e ->
             SectionCard {
-                Text("${e.lessonId} · ${e.wrongCount}× اشتباه · ${e.streak}/3", style = MaterialTheme.typography.labelSmall)
+                Text(faNum("${e.lessonId} · ${e.wrongCount}× اشتباه · ${e.streak}/3"), style = MaterialTheme.typography.labelSmall)
                 GermanText(e.prompt, key = "eb-p-${e.itemId}", showIcon = false)
                 if (e.lastGiven.isNotBlank()) Text("پاسخ شما: ${e.lastGiven}", color = Bad, style = MaterialTheme.typography.bodySmall)
                 GermanText(e.expected, key = "eb-${e.itemId}")

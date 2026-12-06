@@ -90,7 +90,7 @@ fun TrainerTheme(content: @Composable () -> Unit) {
 fun AppRoot() {
     val app = androidx.compose.ui.platform.LocalContext.current.container
     val course by produceState<Course?>(null) { value = app.course.await() }
-    val stack = remember { mutableStateListOf<Screen>(Screen.Home) }
+    val stack = androidx.compose.runtime.saveable.rememberSaveable(saver = StackSaver) { mutableStateListOf<Screen>(Screen.Home) }
     val screen = stack.last()
     fun go(s: Screen) { app.speech.stop(); stack.add(s) }
     fun back() { app.speech.stop(); if (stack.size > 1) stack.removeAt(stack.lastIndex) }
@@ -148,7 +148,7 @@ fun AppRoot() {
 private fun titleOf(s: Screen, c: Course?): String = when (s) {
     Screen.Home -> "Deutsch in Mustern"
     is Screen.Term -> "ترم ${s.termId}"
-    is Screen.Lesson -> c?.index?.lessonsById?.get(s.lessonId)?.let { "${it.termId} · درس ${it.number}" } ?: "درس"
+    is Screen.Lesson -> c?.index?.lessonsById?.get(s.lessonId)?.let { de.trainer.core.practice.faNum("${it.termId} · درس ${it.number}") } ?: "درس"
     is Screen.LessonSection -> c?.let { de.trainer.app.ui.sectionsOf(it, s.lessonId).firstOrNull { x -> x.key == s.sectionKey }?.titleFa } ?: "بخش"
     is Screen.LessonPart -> c?.let { de.trainer.app.ui.sectionsOf(it, s.lessonId).flatMap { x -> x.parts }.firstOrNull { x -> x.key == s.partKey }?.titleFa } ?: "تمرین"
     Screen.Review -> "مرور امروز"
@@ -157,8 +157,55 @@ private fun titleOf(s: Screen, c: Course?): String = when (s) {
     Screen.Settings -> "تنظیمات"
     is Screen.Exam -> "آزمون پایان ترم ${s.termId}"
     is Screen.Patterns -> "نقشهٔ الگوها"
-    is Screen.PatternDetail -> "الگو ${s.patternId}"
+    is Screen.PatternDetail -> c?.bank?.patterns?.firstOrNull { it.id == s.patternId }?.nameFa?.let { de.trainer.core.practice.cleanFa(it) } ?: "الگو"
     Screen.DailyPatterns -> "تمرین روزانهٔ الگوها"
     Screen.OsdList -> "آزمون‌های آزمایشی ÖSD"
     is Screen.Osd -> c?.osd?.exams?.firstOrNull { it.id == s.examId }?.title ?: "آزمون ÖSD"
 }
+
+/** the navigation stack as strings, so that it survives rotation, dark-mode or font-size changes (activity re-creation) */
+private fun Screen.encode(): String = when (this) {
+    Screen.Home -> "Home"
+    is Screen.Term -> "Term|$termId"
+    is Screen.Lesson -> "Lesson|$lessonId"
+    is Screen.LessonSection -> "LessonSection|$lessonId|$sectionKey"
+    is Screen.LessonPart -> "LessonPart|$lessonId|$partKey"
+    Screen.Review -> "Review"
+    Screen.Errors -> "Errors"
+    Screen.Voices -> "Voices"
+    Screen.Settings -> "Settings"
+    is Screen.Exam -> "Exam|$termId"
+    is Screen.Patterns -> "Patterns|${termId.orEmpty()}"
+    is Screen.PatternDetail -> "PatternDetail|$patternId"
+    Screen.DailyPatterns -> "DailyPatterns"
+    Screen.OsdList -> "OsdList"
+    is Screen.Osd -> "Osd|$examId"
+}
+
+private fun decodeScreen(s: String): Screen? {
+    val a = s.split('|')
+    fun arg(i: Int) = a.getOrNull(i)
+    return when (a[0]) {
+        "Home" -> Screen.Home
+        "Term" -> Screen.Term(arg(1) ?: return null)
+        "Lesson" -> Screen.Lesson(arg(1) ?: return null)
+        "LessonSection" -> Screen.LessonSection(arg(1) ?: return null, arg(2) ?: return null)
+        "LessonPart" -> Screen.LessonPart(arg(1) ?: return null, arg(2) ?: return null)
+        "Review" -> Screen.Review
+        "Errors" -> Screen.Errors
+        "Voices" -> Screen.Voices
+        "Settings" -> Screen.Settings
+        "Exam" -> Screen.Exam(arg(1) ?: return null)
+        "Patterns" -> Screen.Patterns(a.getOrNull(1)?.ifEmpty { null })
+        "PatternDetail" -> Screen.PatternDetail(arg(1) ?: return null)
+        "DailyPatterns" -> Screen.DailyPatterns
+        "OsdList" -> Screen.OsdList
+        "Osd" -> Screen.Osd(arg(1) ?: return null)
+        else -> null
+    }
+}
+
+private val StackSaver = androidx.compose.runtime.saveable.listSaver<androidx.compose.runtime.snapshots.SnapshotStateList<Screen>, String>(
+    save = { st -> st.map { it.encode() } },
+    restore = { saved -> mutableStateListOf<Screen>().apply { addAll(saved.mapNotNull(::decodeScreen).ifEmpty { listOf(Screen.Home) }) } },
+)

@@ -35,8 +35,38 @@ class FaSegmentsTest {
         assertTrue(!s[2].isGerman && s[2].text.contains("⁦Dativ⁩"), s[2].text)
     }
 
+    @Test fun bracketsStayWithTheirGerman() {
+        val s = de.trainer.core.practice.faSegments("Imperativ (du): ریشهٔ du بدون st")
+        assertEquals(1, s.size)
+        assertTrue(s[0].text.startsWith("⁦Imperativ (du)⁩:"), s[0].text)
+    }
+
     @Test fun shortTermsStayInline() {
         val s = de.trainer.core.practice.faSegments("ضمیر بازتابی (mich، dich) را انتخاب کنید.")
         assertEquals(1, s.size)
+    }
+}
+
+class DeSegmentsTest {
+    @Test fun persianNotesLeaveTheGermanLine() {
+        val s = de.trainer.core.practice.deSegments("Die ___ steht in der Küche. (ماشین لباسشویی)")
+        assertEquals(listOf(true, false), s.map { it.isGerman })
+        assertEquals("Die ___ steht in der Küche.", s[0].text)
+        assertEquals("ماشین لباسشویی", s[1].text)
+        val m = de.trainer.core.practice.deSegments("Auf was wartest du? (رسمی) Wartest du auf?")
+        assertEquals(listOf(true, false, true), m.map { it.isGerman })
+        assertEquals(listOf("Ich hätte gern … / Dürfte ich …?"), de.trainer.core.practice.deSegments("Ich hätte gern … / Dürfte ich …؟").map { it.text })
+    }
+
+    @Test fun formulaChipsCarryTheirNotes() {
+        val c = de.trainer.core.practice.formulaChips("Subjekt (du / er / sie / es) + Verb mit Vokalwechsel (جایگاه ۲) + Objekt.")
+        assertEquals(1, c.size)
+        assertEquals(listOf("Subjekt (du / er / sie / es)", "Verb mit Vokalwechsel", "Objekt"), c[0].map { it.main })
+        assertEquals(listOf("جایگاه ۲"), c[0][1].notes)
+        val p = de.trainer.core.practice.formulaChips("Das ist ein / eine + صفت + اسم")[0]
+        assertEquals(listOf(true, false, false), p.map { it.mainIsGerman })
+        val d = de.trainer.core.practice.formulaChips("jemand / niemand + Verb + (Ergänzung) — در حالت‌های مختلف.")[0]
+        assertEquals("(Ergänzung)", d.last().main)
+        assertEquals(listOf("در حالت‌های مختلف"), d.last().notes)
     }
 }

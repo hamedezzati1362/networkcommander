@@ -66,4 +66,21 @@ class ScreensTest {
     }
 
     @Test fun vocabDrill() { part("vocab"); tap("شروع تمرین"); snap("10_vocab_question") }
+
+    @Test fun formulaNotes() { show { LessonOverviewScreen(course, "A1.2-L01") {} }; snap("11_overview_formula_notes") }
+
+    @Test fun teachFormulaNotes() { show { LessonPartScreen(course, "A1.2-L01", "p1-teach", {}, {}, {}, {}) }; snap("12_teach_formula_notes") }
+
+    @Test fun questionWithNote() {
+        val item = course.sections("A1.2-L08").flatMap { it.parts }.mapNotNull { it.step as? de.trainer.core.practice.LessonStep.Drill }
+            .flatMap { it.items }.first { it.item.prompt.contains("Das Kleid gefällt") }
+        show { androidx.compose.foundation.layout.Column { de.trainer.app.ui.PracticeCard(course, item, false, "k") {} } }
+        snap("13_question_with_note")
+    }
+
+    @Test fun production() { show { LessonPartScreen(course, "A1.2-L05", "production", {}, {}, {}, {}) }; snap("14_production") }
+
+    @Test fun reading() { show { LessonPartScreen(course, "A1.1-L09", "reading", {}, {}, {}, {}) }; snap("15_reading") }
+
+    @Test fun reviewBadge() { show { LessonSectionScreen(course, "A1.2-L09", course.sections("A1.2-L09").first { it.isReview }.key, {}) {} }; snap("16_section_review") }
 }

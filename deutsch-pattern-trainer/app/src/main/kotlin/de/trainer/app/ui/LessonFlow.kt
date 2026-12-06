@@ -108,7 +108,7 @@ fun LessonOverviewScreen(course: Course, lessonId: String, go: (Screen) -> Unit)
             val n = s.parts.count { it.key in done }
             StepRow(
                 number = i + 1, done = n == s.parts.size, current = next != null && next in s.parts,
-                title = "${s.icon}  ${s.titleFa}" + if (s.isReview) "  (مرور)" else "", subtitle = s.subtitle, subtitleGerman = s.subtitleIsGerman,
+                title = "", head = { SectionTitle(s, MaterialTheme.typography.titleMedium) }, subtitle = s.subtitle, subtitleGerman = s.subtitleIsGerman,
                 meta = buildString {
                     append(if (s.parts.size > 1) "${s.parts.size.fa()} قسمت · " else "")
                     append("حدود ${s.parts.sumOf { it.minutes }.fa()} دقیقه")
@@ -122,7 +122,7 @@ fun LessonOverviewScreen(course: Course, lessonId: String, go: (Screen) -> Unit)
 /** one row of a numbered list: circle (number / ✔), title, one line of explanation, small meta line */
 @Composable
 private fun StepRow(number: Int, done: Boolean, current: Boolean, title: String, subtitle: String, meta: String,
-                    subtitleGerman: Boolean = false, onClick: () -> Unit) {
+                    subtitleGerman: Boolean = false, head: (@Composable () -> Unit)? = null, onClick: () -> Unit) {
     Card(
         Modifier.fillMaxWidth().clickable(onClick = onClick),
         colors = CardDefaults.cardColors(containerColor = if (current) InfoBg else MaterialTheme.colorScheme.surface),
@@ -135,10 +135,11 @@ private fun StepRow(number: Int, done: Boolean, current: Boolean, title: String,
             }
             Spacer(Modifier.width(12.dp))
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                Text(title, style = MaterialTheme.typography.titleMedium)
-                if (subtitle.isNotBlank()) Text(subtitle, color = if (subtitleGerman) Brand else MaterialTheme.colorScheme.onSurfaceVariant,
-                    style = if (subtitleGerman) MaterialTheme.typography.bodyMedium.copy(textDirection = TextDirection.Ltr) else MaterialTheme.typography.bodySmall,
-                    modifier = Modifier.fillMaxWidth())
+                if (head != null) head() else Text(title, style = MaterialTheme.typography.titleMedium)
+                if (subtitle.isNotBlank()) {
+                    if (subtitleGerman) FormulaChips(subtitle, compact = true)
+                    else FaText(subtitle, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
                 Text(meta, style = MaterialTheme.typography.labelMedium, color = if (done) Ok else Brand)
             }
             Text("‹", style = MaterialTheme.typography.headlineSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -158,9 +159,8 @@ fun LessonSectionScreen(course: Course, lessonId: String, sectionKey: String, go
 
     Column(Modifier.verticalScroll(rememberScrollState()).padding(12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Text("بخش ${(i + 1).fa()} از ${secs.size.fa()}", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        Text("${s.icon}  ${s.titleFa}" + if (s.isReview) "  (مرور)" else "", style = MaterialTheme.typography.headlineSmall, color = Brand)
-        if (s.subtitleIsGerman && s.subtitle.isNotBlank()) GermanText(s.subtitle, key = "sec-${s.key}", showIcon = false,
-            style = MaterialTheme.typography.titleMedium)
+        SectionTitle(s, MaterialTheme.typography.headlineSmall, Brand)
+        if (s.subtitleIsGerman && s.subtitle.isNotBlank()) FormulaChips(s.subtitle)
         Spacer(Modifier.height(4.dp))
         s.parts.forEachIndexed { j, p ->
             val pct = done[p.key]
@@ -179,7 +179,10 @@ fun LessonSectionScreen(course: Course, lessonId: String, sectionKey: String, go
         }
         secs.getOrNull(i + 1)?.let { n ->
             OutlinedButton(onClick = { replace(Screen.LessonSection(lessonId, n.key)) }, Modifier.fillMaxWidth()) {
-                Text("بخش بعد: ${n.icon} ${n.titleFa}")
+                Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                    Text("بخش بعد", style = MaterialTheme.typography.labelMedium)
+                    SectionTitle(n, MaterialTheme.typography.bodyLarge)
+                }
             }
         }
     }
@@ -229,12 +232,16 @@ fun LessonPartScreen(
 
     fun markDone(pct: Int) { scope.launch { c.lessonParts.done(lessonId, part.key, pct) } }
     fun goNext() { if (next != null) replace(Screen.LessonPart(lessonId, next.key)) else backToLesson() }
-    val nextLabel = next?.let { n -> "بعدی: " + (flat.first { it.second == n }.first.takeIf { it != sec }?.let { "${it.titleFa} — " } ?: "") + n.titleFa }
+    val nextLabel = next?.let { n ->
+        val nextSec = flat.first { it.second == n }.first
+        if (nextSec == sec) "بعدی: ${n.titleFa}" else "بعدی: بخش ${(secs.indexOf(nextSec) + 1).fa()}"
+    }
         ?: "بازگشت به فهرست درس"
 
     Column(Modifier.verticalScroll(scroll).padding(12.dp)) {
-        Text("${sec.icon} ${sec.titleFa} · قسمت ${(sec.parts.indexOf(part) + 1).fa()} از ${sec.parts.size.fa()}",
-            style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        SectionTitle(sec, MaterialTheme.typography.labelLarge, MaterialTheme.colorScheme.onSurfaceVariant)
+        Text("قسمت ${(sec.parts.indexOf(part) + 1).fa()} از ${sec.parts.size.fa()}",
+            style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         Text(part.titleFa, style = MaterialTheme.typography.headlineSmall, color = Brand)
         Spacer(Modifier.height(6.dp))
         when (val st = part.step) {
@@ -349,9 +356,30 @@ fun GuideCard(g: ExerciseGuide) {
 
 @Composable
 fun LabelledLine(label: String, value: String) {
-    Row(verticalAlignment = Alignment.CenterVertically) {
+    val fa = value.any { it in '\u0600'..'\u06FF' }
+    val de = value.any { it in 'A'..'Z' || it in 'a'..'z' }
+    if (fa && de) Column {   // German with a Persian note: label, German line, note line
+        Text(label, style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        DeText(value, key = "ll-$label-$value", style = MaterialTheme.typography.titleMedium, showIcon = false)
+    } else Row(verticalAlignment = Alignment.CenterVertically) {
         Text("$label  ", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        if (value.any { it in 'ا'..'ی' }) Text(value, style = MaterialTheme.typography.titleMedium)
+        if (fa) Text(value, style = MaterialTheme.typography.titleMedium)
         else GermanText(value, key = "ll-$label-$value", style = MaterialTheme.typography.titleMedium, showIcon = false)
+    }
+}
+
+/** "🧩 <title>" with a German title laid out left to right, and a separate «مرور» badge for review sections */
+@Composable
+internal fun SectionTitle(s: LessonSection, style: androidx.compose.ui.text.TextStyle, color: Color = Color.Unspecified) {
+    val german = s.titleFa.none { it.isLetter() && it in '\u0600'..'\u06FF' }
+    Row(verticalAlignment = Alignment.CenterVertically) {
+        Text(s.icon + "  ", style = style, color = color)
+        Text(if (german) de.trainer.core.practice.deNorm(s.titleFa) else s.titleFa, style = if (german) style.copy(textDirection = TextDirection.Ltr) else style, color = color,
+            modifier = Modifier.weight(1f, fill = false))
+        if (s.isReview) {
+            Spacer(Modifier.width(8.dp))
+            Text("مرور", style = MaterialTheme.typography.labelSmall, color = Color.White,
+                modifier = Modifier.background(Color(0xFF78909C), RoundedCornerShape(10.dp)).padding(horizontal = 8.dp, vertical = 2.dp))
+        }
     }
 }

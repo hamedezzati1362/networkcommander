@@ -1,5 +1,7 @@
 package de.trainer.app.ui
 
+import de.trainer.core.practice.faNum
+
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
@@ -89,18 +91,18 @@ fun OsdListScreen(course: Course, go: (Screen) -> Unit) {
             val hist by remember(x.id) { c.osdResults.history(x.id) }.collectAsState(initial = OsdHistory())
             val (mastered, total) = readiness(course, x, prog)
             SectionCard(x.title) {
-                Text("بعد از ترم ${x.afterTermId} · کتبی ${x.writtenMax} امتیاز (قبولی ${x.writtenPass}) · شفاهی ${x.oralMax} (قبولی ${x.oralPass})" +
-                    if (x.passApproximate) " — حد قبولی تقریبی" else "", style = MaterialTheme.typography.bodySmall)
+                Text(faNum("بعد از ترم ${x.afterTermId} · کتبی ${x.writtenMax} امتیاز (قبولی ${x.writtenPass}) · شفاهی ${x.oralMax} (قبولی ${x.oralPass})" +
+                    if (x.passApproximate) " — حد قبولی تقریبی" else ""), style = MaterialTheme.typography.bodySmall)
                 if (total > 0) {
-                    Text("آمادگی (الگوهای تسلط‌یافته تا ${x.afterTermId}): $mastered / $total", style = MaterialTheme.typography.bodySmall)
+                    Text(faNum("آمادگی (الگوهای تسلط‌یافته تا ${x.afterTermId}): $mastered / $total"), style = MaterialTheme.typography.bodySmall)
                     LinearProgressIndicator(progress = { mastered.toFloat() / total }, Modifier.fillMaxWidth())
                     if (mastered * 10 < total * 7) Text("پیشنهاد مربی: پیش از آزمون، «تمرین روزانهٔ الگوها» را ادامه دهید تا دست‌کم ۷۰٪ الگوها تسلط‌یافته شوند.",
                         color = Warn, style = MaterialTheme.typography.bodySmall)
                 }
                 hist.finished.takeLast(3).reversed().forEach { a ->
                     val (w, o) = OsdScoring.evaluate(x, a.points)
-                    Text("• ${DateFormat.getDateInstance(DateFormat.SHORT).format(Date(a.finishedMs ?: a.startedMs))}: " +
-                        "کتبی ${w.points}/${w.max} ${if (w.passed) "✔" else "✘"} · شفاهی ${o.points}/${o.max} ${if (o.passed) "✔" else "✘"}",
+                    Text(faNum("• ${DateFormat.getDateInstance(DateFormat.SHORT).format(Date(a.finishedMs ?: a.startedMs))}: " +
+                        "کتبی ${w.points}/${w.max} ${if (w.passed) "✔" else "✘"} · شفاهی ${o.points}/${o.max} ${if (o.passed) "✔" else "✘"}"),
                         style = MaterialTheme.typography.bodySmall)
                 }
                 Button(onClick = { go(Screen.Osd(x.id)) }, Modifier.fillMaxWidth()) {
@@ -139,11 +141,11 @@ fun OsdExamScreen(course: Course, examId: String) {
         exam.subtests.forEach { s ->
             val got = s.tasks.sumOf { points[it.id] ?: 0 }
             val done = s.tasks.count { it.id in points }
-            SectionCard("${subtestName(s.key)} · ${s.minutes} دقیقه · ${s.maxPoints} امتیاز" + if (done > 0) "  →  $got" else "") {
+            SectionCard(faNum("${subtestName(s.key)} · ${s.minutes} دقیقه · ${s.maxPoints} امتیاز" + if (done > 0) "  →  $got" else "")) {
                 if (s.noteFa.isNotBlank()) Text(s.noteFa, style = MaterialTheme.typography.bodySmall)
                 if (open != s.key) {
                     Button(onClick = { open = s.key }) {
-                        Text(when { done == s.tasks.size -> "دوباره"; done > 0 -> "ادامه"; else -> "شروع (تایمر ${s.minutes} دقیقه)" })
+                        Text(when { done == s.tasks.size -> "دوباره"; done > 0 -> "ادامه"; else -> faNum("شروع (تایمر ${s.minutes} دقیقه)") })
                     }
                 } else {
                     SubtestRunner(exam, s, onTask = { id, p -> scope.launch { c.osdResults.recordTask(examId, id, p) } }, onClose = { open = null })
@@ -155,7 +157,7 @@ fun OsdExamScreen(course: Course, examId: String) {
 
 @Composable
 private fun ModuleLine(title: String, r: OsdScoring.ModuleResult) {
-    Text("$title: ${r.points} / ${r.max}  (قبولی ${r.passMark})", style = MaterialTheme.typography.titleSmall)
+    Text(faNum("$title: ${r.points} / ${r.max}  (قبولی ${r.passMark})"), style = MaterialTheme.typography.titleSmall)
     val status = when {
         r.failedMinimums.isNotEmpty() -> "زیر حداقل در: " + r.failedMinimums.joinToString("، ") { subtestName(it.substringBefore(':')) + if (':' in it) " (ایمیل)" else "" }
         r.passed -> "✔ قبول" + (r.grade?.let { " — $it" } ?: "")
@@ -180,12 +182,12 @@ private fun SubtestRunner(exam: OsdExam, s: OsdSubtest, onTask: (String, Int) ->
         while (!submitted && remaining > 0) { delay(1000); remaining-- }
         if (remaining <= 0 && objective.isNotEmpty()) submit()
     }
-    Text("⏱ ${remaining / 60}:${(remaining % 60).toString().padStart(2, '0')}" + if (remaining == 0) "  — وقت تمام شد" else "",
+    Text(faNum("⏱ ${remaining / 60}:${(remaining % 60).toString().padStart(2, '0')}" + if (remaining == 0) "  — وقت تمام شد" else ""),
         color = if (remaining < 120) Bad else Brand, style = MaterialTheme.typography.titleMedium)
-    if (s.prepMinutes > 0) Text("در آزمون واقعی ${s.prepMinutes} دقیقه وقت آمادگی دارید: اول نکته‌ها را یادداشت کنید، بعد صحبت کنید.", style = MaterialTheme.typography.bodySmall)
+    if (s.prepMinutes > 0) Text(faNum("در آزمون واقعی ${s.prepMinutes} دقیقه وقت آمادگی دارید: اول نکته‌ها را یادداشت کنید، بعد صحبت کنید."), style = MaterialTheme.typography.bodySmall)
     s.tasks.forEach { t ->
         HorizontalDivider(Modifier.padding(vertical = 6.dp))
-        Text("Aufgabe ${s.tasks.indexOf(t) + 1} · ${t.points} امتیاز", style = MaterialTheme.typography.labelLarge, color = Brand)
+        Text(faNum("Aufgabe ${s.tasks.indexOf(t) + 1} · ${t.points} امتیاز"), style = MaterialTheme.typography.labelLarge, color = Brand)
         GermanText(t.instructionDe, key = "osd-${t.id}-instr", style = MaterialTheme.typography.bodyMedium)
         if (t.instructionFa.isNotBlank()) Text(t.instructionFa, style = MaterialTheme.typography.bodySmall)
         when (t.type) {
@@ -240,7 +242,7 @@ private fun ObjectiveTask(t: OsdTask, answers: MutableMap<String, List<String>>,
                 } else OutlinedTextField(given.firstOrNull().orEmpty(), { answers[item.id] = listOf(it) }, Modifier.fillMaxWidth(), enabled = !submitted,
                     singleLine = true, textStyle = MaterialTheme.typography.bodyLarge.copy(textDirection = TextDirection.Ltr))
                 "multiselect", "grid" -> {
-                    if (t.type == "multiselect") Text("انتخاب‌شده: ${given.size}", style = MaterialTheme.typography.labelSmall)
+                    if (t.type == "multiselect") Text(faNum("انتخاب‌شده: ${given.size}"), style = MaterialTheme.typography.labelSmall)
                     FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                         t.options.forEach { o ->
                             val on = o in given
@@ -289,7 +291,7 @@ private fun ListeningPlayer(t: OsdTask) {
             }
         }
         c.speech.speakSequence(lines, "osd-${t.id}-audio", rate = if (examSpeed) 1.0f else null, pauses = pauses)
-    }, enabled = plays < t.plays && !playing) { Text("▶ پخش (${plays}/${t.plays})" + if (t.plays == 1) " — فقط یک بار!" else "") }
+    }, enabled = plays < t.plays && !playing) { Text(faNum("▶ پخش (${plays}/${t.plays})" + if (t.plays == 1) " — فقط یک بار!" else "")) }
     Row(verticalAlignment = Alignment.CenterVertically) {
         Switch(examSpeed, { examSpeed = it }, enabled = !playing)
         Text(if (examSpeed) "  سرعت واقعی آزمون (۱×، با مکث بین متن‌ها)" else "  سرعت تنظیمات من (برای تمرین)",
@@ -321,7 +323,7 @@ private fun RubricTask(exam: OsdExam, t: OsdTask, onScored: (Int) -> Unit) {
         MicButton(onHeard = { text = (text + " " + it.first().replaceFirstChar { ch -> ch.uppercase() } + ".").trim() }, onError = { aiError = it })
     }
     val words = OsdScoring.wordCount(text)
-    if (t.minWords > 0) Text("$words کلمه (هدف: حدود ${t.minWords})", color = if (words >= t.minWords * 8 / 10) Ok else Warn, style = MaterialTheme.typography.labelSmall)
+    if (t.minWords > 0) Text(faNum("$words کلمه (هدف: حدود ${t.minWords})"), color = if (words >= t.minWords * 8 / 10) Ok else Warn, style = MaterialTheme.typography.labelSmall)
     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         OutlinedButton(onClick = { scope.launch { issues = c.ai.grammar?.check(text); checked = true } }, enabled = text.isNotBlank()) { Text("بررسی دستوری") }
         if (c.ai.canConverse) Button(enabled = text.isNotBlank() && !busy, onClick = {
@@ -345,7 +347,7 @@ private fun RubricTask(exam: OsdExam, t: OsdTask, onScored: (Int) -> Unit) {
         }
     }
     verdict?.let { v ->
-        if (v.commentFa.isNotBlank()) Text("ممتحن: ${v.commentFa}", style = MaterialTheme.typography.bodyMedium)
+        if (v.commentFa.isNotBlank()) Text(faNum("ممتحن: ${v.commentFa}"), style = MaterialTheme.typography.bodyMedium)
         if (v.corrected.isNotBlank()) { Text("متن اصلاح‌شده:", style = MaterialTheme.typography.labelLarge); GermanText(v.corrected, key = "osd-${t.id}-corr") }
     }
     Text(if (verdict != null) "امتیاز معیارها (پیشنهاد ممتحن؛ قابل اصلاح):" else "نمره‌دهی با معیارها (صادقانه، مثل ممتحن سخت‌گیر):",
@@ -359,7 +361,7 @@ private fun RubricTask(exam: OsdExam, t: OsdTask, onScored: (Int) -> Unit) {
     if (t.approximate) Text("معیارها و تقسیم امتیاز این تکلیف تقریبی‌اند (جزئیات ارزیابی ÖSD عمومی نیست).", style = MaterialTheme.typography.labelSmall, color = Warn)
     val pts = OsdScoring.scaleRubric(t, t.rubric.indices.map { (given[it] ?: 0f).toInt() })
     Button(onClick = { scored = pts; onScored(pts) }, enabled = text.isNotBlank() || t.type == "speak") {
-        Text("ثبت نمره ($pts از ${t.points})" + if (t.minPoints > 0) " — حداقل ${t.minPoints}" else "")
+        Text(faNum("ثبت نمره ($pts از ${t.points})" + if (t.minPoints > 0) " — حداقل ${t.minPoints}" else ""))
     }
     if (scored != null && t.model.isNotBlank()) {
         Text("نمونهٔ پاسخ خوب:", style = MaterialTheme.typography.labelLarge)

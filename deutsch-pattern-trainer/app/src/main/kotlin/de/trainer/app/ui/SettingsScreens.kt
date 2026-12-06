@@ -1,5 +1,7 @@
 package de.trainer.app.ui
 
+import de.trainer.core.practice.faNum
+
 import android.content.Intent
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -100,7 +102,7 @@ private fun VoiceRow(v: VoiceInfo, state: InstallState?, s: UserSettings, setVoi
                 Text(state.messageFa, color = Bad)
                 Button(onClick = { c.installer.install(v) }) { Text("تلاش دوباره") }
             }
-            else -> Button(onClick = { c.installer.install(v) }) { Text("نصب (${v.sizeMb} MB)") }
+            else -> Button(onClick = { c.installer.install(v) }) { Text(faNum("نصب (${v.sizeMb} MB)")) }
         }
     }
 }
@@ -122,7 +124,7 @@ fun SettingsScreen(course: Course) {
     fun upd(f: (UserSettings) -> UserSettings) = scope.launch { c.settings.update(f) }
     Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(12.dp)) {
         SectionCard("صدا") {
-            Text("سرعت گفتار: ${"%.2f".format(s.speechRate)}×")
+            Text(faNum("سرعت گفتار: ${"%.2f".format(s.speechRate)}×"))
             Slider(s.speechRate, { v -> upd { it.copy(speechRate = v) } }, valueRange = 0.6f..1.3f, steps = 6)
             OutlinedButton(onClick = { c.speech.speak(SAMPLE, "rate", VoiceRole.PRIMARY) }) { Text("▶ آزمایش") }
             Toggle("پخش خودکار پاسخ درست بعد از هر تمرین", s.autoPlayAnswer) { v -> upd { it.copy(autoPlayAnswer = v) } }
@@ -160,8 +162,8 @@ fun SettingsScreen(course: Course) {
         BackupCard()
         SectionCard("محتوا") {
             val info = course.index.course.content
-            Text("نسخهٔ محتوا: ${info.contentVersion.ifBlank { info.version }}  ·  بازبینی معلم بومی: ${if (info.humanReviewStatus.startsWith("NOT")) "هنوز نه" else "انجام شده"}")
-            Text("${course.index.course.lessons.count { it.isWritten }} درس نوشته‌شده · ${course.index.course.vocabulary.size} واژه")
+            Text(faNum("نسخهٔ محتوا: ${info.contentVersion.ifBlank { info.version }}  ·  بازبینی معلم بومی: ${if (info.humanReviewStatus.startsWith("NOT")) "هنوز نه" else "انجام شده"}"))
+            Text(faNum("${course.index.course.lessons.count { it.isWritten }} درس نوشته‌شده · ${course.index.course.vocabulary.size} واژه"))
         }
     }
 }
