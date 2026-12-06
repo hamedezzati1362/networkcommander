@@ -142,7 +142,7 @@ fun AppRoot() {
 }
 
 private fun titleOf(s: Screen, c: Course?): String = when (s) {
-    Screen.Home -> "آلمانی با الگو"
+    Screen.Home -> "Deutsch in Mustern"
     is Screen.Term -> "ترم ${s.termId}"
     is Screen.Lesson -> c?.index?.lessonsById?.get(s.lessonId)?.let { "${it.termId} · درس ${it.number}" } ?: "درس"
     is Screen.LessonSection -> c?.let { de.trainer.app.ui.sectionsOf(it, s.lessonId).firstOrNull { x -> x.key == s.sectionKey }?.titleFa } ?: "بخش"
