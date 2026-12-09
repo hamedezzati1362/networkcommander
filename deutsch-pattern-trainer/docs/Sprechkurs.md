@@ -59,13 +59,13 @@ Ich komme / aus dem Iran. | من اهل ایرانم.
 8. Meine Wohnung — es gibt + Akkusativ، صفت بعد از sein، متضادها، gefallen + mir/dir/ihm/ihr، طبقه با عدد ترتیبی
 9. Was hast du am Wochenende gemacht? — گذشته با haben: ge…t، ge…en، فعل‌های جداشدنی (eingekauft)، بدون ge (telefoniert, besucht)، نفی با nicht/kein
 10. Ein Ausflug nach Salzburg — گذشته با sein (gefahren, gegangen, aufgestanden, geblieben)، haben یا sein؟، Wie war …? Es war …، هوا
+11. Beim Arzt — Mir tut der Kopf weh، Ich habe Fieber und Husten، Seit wann …? Seit gestern، توصیه با sollen، Gute Besserung (Ordination و E-Card)
+12. Hast du am Freitag Zeit? — قرار گذاشتن، تاریخ با عدد ترتیبی (am zwölften Mai)، Passt dir das?، Geht es auch später?، Jänner در اتریش
+13. Kleidung kaufen — Ich suche …، Welche Größe?، anprobieren، zu lang / zu eng، steht dir gut، Ich nehme ihn / sie / es
+14. Was isst du gern? — gern / lieber / am liebsten، mögen + kein، وعده‌های غذا، Mahlzeit!
+15. Im Gasthaus — رزرو میز، Was empfehlen Sie?، Als Vorspeise nehme ich …، schmecken + Dativ، Zahlen, bitte! Stimmt so (انعام)
 
 ## برنامهٔ ادامهٔ A1 (پیش‌نویس)
-11. Beim Arzt — Mir tut … weh، Ich habe Fieber، sollen
-12. Hast du am Freitag Zeit? — قرار گذاشتن، تاریخ (am ersten Mai)، Geht es um …?
-13. Kleidung kaufen — Wie gefällt dir …? passen، Welche Größe?
-14. Was isst du gern? — gern/lieber/am liebsten، mögen
-15. Im Restaurant — سفارش و پرداخت، schmecken
 16. Freizeit — Hast du Lust auf …?، چند بار در هفته
 17. Einladung — Ich lade dich ein، تولد، für/ohne
 18. Im Büro — dürfen، Darf ich …?، امری با du

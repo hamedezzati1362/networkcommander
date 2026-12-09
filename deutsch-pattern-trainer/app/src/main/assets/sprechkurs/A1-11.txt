@@ -1,0 +1,144 @@
+#lesson A1-11
+#title Beim Arzt | پیش دکتر
+#pattern Mir tut der Kopf weh. ‖ Ich habe Fieber und Husten. ‖ Seit wann …? Seit gestern. ‖ Sie sollen viel Tee trinken. ‖ Gute Besserung!
+#why «درد کردن» در آلمانی برعکس گفته می‌شود: عضو بدن فاعل است و «به من» در جمله می‌آید. ‖ Mir tut der Kopf weh. ‖ Tut dir der Hals weh? ‖ Ihm tut der Rücken weh.
+#why برای کاری که از گذشته شروع شده و هنوز ادامه دارد، فعل حال به کار می‌رود، نه گذشته. ‖ Ich habe seit gestern Fieber. ‖ Ich lerne seit einem Jahr Deutsch.
+#why توصیهٔ پزشک یا حرف کس دیگری را با فعلی می‌گویند که یعنی «قرار است، باید»؛ فعل اصلی به آخر جمله می‌رود. ‖ Sie sollen viel Tee trinken. ‖ Soll ich die Tabletten nehmen?
+#why این فعل برای «من» و «او» یک شکل دارد و پایانه نمی‌گیرد. ‖ Ich soll im Bett bleiben. ‖ Er soll im Bett bleiben.
+#why در اتریش به مطب پزشک «اوردیناتسیون» می‌گویند و کارت بیمه را همراه می‌برند. ‖ Ich bin in der Ordination. ‖ Haben Sie Ihre E-Card?
+
+#words
+der Arzt | پزشک، دکتر | Ärztin Ärzte Doktor
+die Ordination | مطب (در اتریش)
+der Termin | وقت قبلی، نوبت
+krank | بیمار
+gesund | سالم
+erkältet | سرماخورده
+der Kopf | سر
+der Hals | گلو، گردن
+der Bauch | شکم
+der Rücken | کمر، پشت
+weh tun | درد کردن | weh tut
+die Kopfschmerzen | سردرد
+das Fieber | تب
+der Husten | سرفه
+die Tablette | قرص | Tabletten
+das Rezept | نسخه
+sollen | باید (به توصیهٔ دیگری) | soll sollst sollt
+fehlen | کم بودن؛ (برای بیمار) مشکل داشتن | fehlt
+dreimal | سه بار | einmal zweimal
+die Besserung | بهبود
+die E-Card | کارت بیمهٔ درمانی (در اتریش)
+
+#story In der Ordination | در مطب
+#cast Reza m ‖ Sara f ‖ Ärztin f
+Sara: Grüß Gott! Haben Sie einen Termin? | سلام! وقت قبلی دارید؟
+Reza: Nein, leider nicht. Ich bin krank. Kann die Ärztin mich heute sehen? | نه، متأسفانه نه. بیمارم. خانم دکتر می‌تواند امروز مرا ببیند؟
+Sara: Ja, um zehn hat sie Zeit. Haben Sie Ihre E-Card? | بله، ساعت ده وقت دارد. کارت بیمه‌تان را دارید؟
+Reza: Ja, hier, bitte. | بله، بفرمایید.
+Ärztin: Grüß Gott, Herr Ahmadi! Was fehlt Ihnen? | سلام آقای احمدی! چه مشکلی دارید؟
+Reza: Mir tut der Kopf weh, und ich habe Husten. | سرم درد می‌کند و سرفه دارم.
+Ärztin: Seit wann haben Sie Kopfschmerzen? | از کی سردرد دارید؟
+Reza: Seit gestern. | از دیروز.
+Ärztin: Haben Sie Fieber? | تب دارید؟
+Reza: Ja, ein bisschen. | بله، کمی.
+Ärztin: Tut der Hals auch weh? | گلویتان هم درد می‌کند؟
+Reza: Ja, der Hals tut sehr weh. Aber der Bauch tut nicht weh. | بله، گلویم خیلی درد می‌کند. اما شکمم درد نمی‌کند.
+Ärztin: Sie sind erkältet. Sie sollen viel Tee trinken und im Bett bleiben. | سرما خورده‌اید. باید زیاد چای بنوشید و در رختخواب بمانید.
+Reza: Muss ich Tabletten nehmen? | باید قرص بخورم؟
+Ärztin: Ja, hier ist ein Rezept. Nehmen Sie die Tabletten dreimal am Tag. | بله، این نسخه است. قرص‌ها را روزی سه بار بخورید.
+Reza: Ich muss morgen arbeiten. Geht das? | فردا باید کار کنم. می‌شود؟
+Ärztin: Nein, Sie sollen drei Tage zu Hause bleiben. Dann sind Sie wieder gesund. | نه، باید سه روز در خانه بمانید. بعد دوباره سالم می‌شوید.
+Reza: Gut, danke, Frau Doktor. | باشد، ممنون خانم دکتر.
+Ärztin: Bitte. Gute Besserung! | خواهش می‌کنم. زود خوب شوید!
+? Hat Reza einen Termin? | nein | آیا رضا وقت قبلی دارد؟ | Nein, er hat keinen Termin.
+? Tut Reza der Kopf weh? | ja | آیا سر رضا درد می‌کند؟ | Ja, ihm tut der Kopf weh.
+? Hat Reza seit einer Woche Kopfschmerzen? | nein | آیا رضا یک هفته است سردرد دارد؟ | Nein, er hat seit gestern Kopfschmerzen.
+? Tut der Bauch weh? | nein | آیا شکمش درد می‌کند؟ | Nein, der Bauch tut nicht weh.
+? Soll Reza viel Tee trinken? | ja | آیا رضا باید زیاد چای بنوشد؟ | Ja, er soll viel Tee trinken.
+? Soll er die Tabletten einmal am Tag nehmen? | nein | آیا باید قرص‌ها را روزی یک بار بخورد؟ | Nein, er soll sie dreimal am Tag nehmen.
+? Soll Reza morgen arbeiten? | nein | آیا رضا فردا باید کار کند؟ | Nein, er soll drei Tage zu Hause bleiben.
+
+#shadow
+Was fehlt / Ihnen? | چه مشکلی دارید؟
+Mir tut / der Kopf / weh. | سرم درد می‌کند.
+Ich habe / seit gestern / Fieber. | از دیروز تب دارم.
+Der Hals / tut sehr / weh. | گلویم خیلی درد می‌کند.
+Sie sind / erkältet. | سرما خورده‌اید.
+Sie sollen / viel Tee / trinken. | باید زیاد چای بنوشید.
+Nehmen Sie die Tabletten / dreimal / am Tag. | قرص‌ها را روزی سه بار بخورید.
+Gute / Besserung! | زود خوب شوید!
+
+#drill کجایت درد می‌کند؟ | با کلمهٔ روی برچسب آبی بگو کجای چه کسی درد می‌کند؛ علامت سؤال یعنی بپرس.
+= [mir] der Kopf > Mir tut der Kopf weh. | سرم درد می‌کند.
+[mir] der Bauch > Mir tut der Bauch weh. | شکمم درد می‌کند.
+[mir] der Hals > Mir tut der Hals weh. | گلویم درد می‌کند.
+[mir] der Rücken > Mir tut der Rücken weh. | کمرم درد می‌کند.
+[dir?] der Kopf > Tut dir der Kopf weh? | سرت درد می‌کند؟
+[ihm] der Rücken > Ihm tut der Rücken weh. | (او، مرد) کمرش درد می‌کند.
+[ihr] der Bauch > Ihr tut der Bauch weh. | (او، زن) شکمش درد می‌کند.
+[Ihnen?] der Hals > Tut Ihnen der Hals weh? | گلویتان درد می‌کند؟
+[mir nicht] der Kopf > Mir tut der Kopf nicht weh. | سرم درد نمی‌کند.
+[dir?] der Bauch > Tut dir der Bauch weh? | شکمت درد می‌کند؟
+[ihm] der Hals > Ihm tut der Hals weh. | (او، مرد) گلویش درد می‌کند.
+[ihr] der Kopf > Ihr tut der Kopf weh. | (او، زن) سرش درد می‌کند.
+
+#drill توصیه | توصیه را برای شخص روی برچسب آبی بگو؛ علامت سؤال یعنی بپرس.
+= [Sie] viel Tee trinken > Sie sollen viel Tee trinken. | باید زیاد چای بنوشید.
+[du] im Bett bleiben > Du sollst im Bett bleiben. | باید در رختخواب بمانی.
+[er] Tabletten nehmen > Er soll Tabletten nehmen. | او باید قرص بخورد.
+[ich?] die Tabletten nehmen > Soll ich die Tabletten nehmen? | باید قرص‌ها را بخورم؟
+[wir] früh schlafen gehen > Wir sollen früh schlafen gehen. | باید زود بخوابیم.
+[Sie] zu Hause bleiben > Sie sollen zu Hause bleiben. | باید در خانه بمانید.
+[du] viel Wasser trinken > Du sollst viel Wasser trinken. | باید زیاد آب بنوشی.
+[sie] zum Arzt gehen > Sie soll zum Arzt gehen. | او باید پیش دکتر برود.
+[ich? wann] die Tabletten nehmen > Wann soll ich die Tabletten nehmen? | کی باید قرص‌ها را بخورم؟
+[er] drei Tage zu Hause bleiben > Er soll drei Tage zu Hause bleiben. | او باید سه روز در خانه بماند.
+[du] heute nicht arbeiten > Du sollst heute nicht arbeiten. | امروز نباید کار کنی.
+[Sie] dreimal am Tag eine Tablette nehmen > Sie sollen dreimal am Tag eine Tablette nehmen. | باید روزی سه بار یک قرص بخورید.
+
+#drill از کی؟ | به سؤال جواب بده؛ زمانِ روی برچسب آبی را به کار ببر.
+= [seit gestern] Seit wann haben Sie Fieber? > Ich habe seit gestern Fieber. | از دیروز تب دارم.
+[seit Montag] Seit wann haben Sie Husten? > Ich habe seit Montag Husten. | از دوشنبه سرفه دارم.
+[seit drei Tagen] Seit wann sind Sie krank? > Ich bin seit drei Tagen krank. | سه روز است بیمارم.
+[seit einer Woche] Seit wann tut der Rücken weh? > Der Rücken tut seit einer Woche weh. | یک هفته است کمرم درد می‌کند.
+[seit zwei Wochen] Seit wann wohnen Sie in Wien? > Ich wohne seit zwei Wochen in Wien. | دو هفته است در وین زندگی می‌کنم.
+[seit einem Jahr] Seit wann lernen Sie Deutsch? > Ich lerne seit einem Jahr Deutsch. | یک سال است آلمانی یاد می‌گیرم.
+[seit drei Jahren] Seit wann arbeiten Sie als Netzwerktechniker? > Ich arbeite seit drei Jahren als Netzwerktechniker. | سه سال است تکنسین شبکه‌ام.
+[seit Sonntag] Seit wann sind Sie erkältet? > Ich bin seit Sonntag erkältet. | از یکشنبه سرما خورده‌ام.
+[seit heute] Seit wann tut der Bauch weh? > Der Bauch tut seit heute weh. | از امروز شکمم درد می‌کند.
+[seit Freitag] Seit wann ist Carmen krank? > Carmen ist seit Freitag krank. | کارمن از جمعه بیمار است.
+[seit einem Monat] Seit wann hast du die Wohnung? > Ich habe die Wohnung seit einem Monat. | یک ماه است این آپارتمان را دارم.
+
+#qa
+Wo ist Reza? | رضا کجاست؟ > Er ist in der Ordination. | در مطب است.
+Hat Reza einen Termin? | رضا وقت قبلی دارد؟ > Nein, er hat keinen Termin. | نه، وقت قبلی ندارد.
+Was fehlt Reza? | رضا چه مشکلی دارد؟ > Ihm tut der Kopf weh, und er hat Husten. | سرش درد می‌کند و سرفه دارد.
+Seit wann hat er Kopfschmerzen? | از کی سردرد دارد؟ > Er hat seit gestern Kopfschmerzen. | از دیروز سردرد دارد.
+Was soll Reza machen? | رضا باید چه کار کند؟ > Er soll viel Tee trinken und im Bett bleiben. | باید زیاد چای بنوشد و در رختخواب بماند.
+Wie oft soll er die Tabletten nehmen? | چند بار باید قرص بخورد؟ > Er soll sie dreimal am Tag nehmen. | باید روزی سه بار بخورد.
+Wie lange soll er zu Hause bleiben? | چقدر باید در خانه بماند؟ > Er soll drei Tage zu Hause bleiben. | باید سه روز در خانه بماند.
+* Bist du oft krank? | زیاد بیمار می‌شوی؟ > Nein, ich bin nicht oft krank. | نه، زیاد بیمار نمی‌شوم.
+* Seit wann lernst du Deutsch? | از کی آلمانی یاد می‌گیری؟ > Ich lerne seit einem Jahr Deutsch. | یک سال است آلمانی یاد می‌گیرم.
+* Seit wann wohnst du in deiner Wohnung? | از کی در آپارتمانت زندگی می‌کنی؟ > Ich wohne seit drei Jahren in meiner Wohnung. | سه سال است در آپارتمانم زندگی می‌کنم.
+* Tut dir heute etwas weh? | امروز جایی‌ات درد می‌کند؟ > Nein, mir tut nichts weh. | نه، هیچ جایم درد نمی‌کند.
+
+#translate
+سرم درد می‌کند. > Mir tut der Kopf weh. || Ich habe Kopfschmerzen.
+گلویم درد می‌کند. > Mir tut der Hals weh.
+از دیروز تب دارم. > Ich habe seit gestern Fieber. || Seit gestern habe ich Fieber.
+سرما خورده‌ام. > Ich bin erkältet.
+یک وقت قبلی لازم دارم. > Ich brauche einen Termin.
+باید زیاد چای بنوشید. > Sie sollen viel Tee trinken.
+باید در رختخواب بمانی. > Du sollst im Bett bleiben.
+قرص‌ها را روزی سه بار بخورید. > Nehmen Sie die Tabletten dreimal am Tag.
+چه مشکلی دارید؟ > Was fehlt Ihnen?
+بیمارم. > Ich bin krank.
+(او، مرد) کمرش درد می‌کند. > Ihm tut der Rücken weh.
+سرت درد می‌کند؟ > Tut dir der Kopf weh?
+زود خوب شوی! > Gute Besserung!
+یک سال است آلمانی یاد می‌گیرم. > Ich lerne seit einem Jahr Deutsch.
+پیش دکتر می‌روم. > Ich gehe zum Arzt.
+دوباره سالمم. > Ich bin wieder gesund.
+یک نسخه لازم دارم. > Ich brauche ein Rezept.
+کارت بیمه‌تان را دارید؟ > Haben Sie Ihre E-Card?

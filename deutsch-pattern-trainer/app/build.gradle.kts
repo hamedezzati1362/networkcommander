@@ -14,8 +14,8 @@ android {
         applicationId = "de.trainer.app"
         minSdk = 26          // Android 8.0: AudioTrack float PCM, TTS onRangeStart
         targetSdk = 36
-        versionCode = 9
-        versionName = "0.6.1"
+        versionCode = 10
+        versionName = "0.6.2"
         // only 64-bit ARM phones: keeps the APK small (sherpa-onnx ships native libs per ABI)
         ndk { abiFilters += listOf("arm64-v8a") }
     }

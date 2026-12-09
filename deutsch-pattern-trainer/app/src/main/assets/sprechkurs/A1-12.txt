@@ -1,0 +1,140 @@
+#lesson A1-12
+#title Hast du am Freitag Zeit? | جمعه وقت داری؟
+#pattern Hast du am … Zeit? ‖ Treffen wir uns um …? ‖ Geht es auch später? ‖ Passt dir das? ‖ Lena hat am zwölften Mai Geburtstag.
+#why برای پیشنهاد دادن، فعل اولِ جمله می‌آید و بعد «ما». ‖ Treffen wir uns um acht? ‖ Gehen wir ins Kino?
+#why تاریخ را با عدد ترتیبی می‌گویند؛ بعد از «در» پایانهٔ آن کمی عوض می‌شود. ‖ Heute ist der zwölfte Mai. ‖ Lena hat am zwölften Mai Geburtstag.
+#why برای «مناسب بودن» هم، مثل «خوش آمدن»، کسی که برایش مناسب است با «به من» و «به تو» می‌آید. ‖ Passt dir das? ‖ Das passt mir gut.
+#why روز را با یک کلمه و ساعت را با کلمهٔ دیگری می‌گویند. ‖ Hast du am Freitag Zeit? ‖ Wir treffen uns um acht.
+#why در اتریش ماه اول سال را «یِنِر» می‌گویند. ‖ Ich habe im Jänner Geburtstag.
+
+#words
+treffen | دیدن (قرار گذاشتن)، ملاقات کردن | treffe triffst trifft
+das Datum | تاریخ (روز و ماه)
+der Wievielte | چندم (برای تاریخ)
+der Geburtstag | تولد
+übermorgen | پس‌فردا
+nächste | بعدی، آینده | nächsten
+passen | مناسب بودن | passe passt
+vielleicht | شاید
+später | بعداً، دیرتر
+die Party | مهمانی
+das Konzert | کنسرت
+der Vormittag | پیش از ظهر
+der Nachmittag | بعد از ظهر
+absagen | لغو کردن
+frei | آزاد، بی‌کار
+die Lust | حوصله، میل
+die Idee | فکر، ایده
+sicher | حتماً، مطمئن
+schade | حیف
+
+#story Ein Konzert am Freitag | یک کنسرت در روز جمعه
+#cast Carmen f ‖ Reza m
+Carmen: Reza, hast du am Freitag Zeit? | رضا، جمعه وقت داری؟
+Reza: Am Freitag? Ja, warum? | جمعه؟ آره، چطور؟
+Carmen: Am Freitag gibt es ein Konzert. Hast du Lust? | جمعه یک کنسرت هست. حوصله‌اش را داری؟
+Reza: Ja, gern! Wann fängt das Konzert an? | آره، با کمال میل! کنسرت کی شروع می‌شود؟
+Carmen: Um acht. Treffen wir uns um halb acht am Karlsplatz? Passt dir das? | ساعت هشت. ساعت هفت و نیم در کارلس‌پلاتس همدیگر را ببینیم؟ برایت مناسب است؟
+Reza: Am Freitag arbeite ich bis sieben. Geht es auch später? | جمعه تا هفت کار می‌کنم. دیرتر هم می‌شود؟
+Carmen: Kein Problem. Treffen wir uns um Viertel vor acht. | مشکلی نیست. ساعت هشت ربع کم همدیگر را ببینیم.
+Reza: Passt! Und am Samstag? Am Samstag ist der zwölfte Mai, oder? | عالی است! و شنبه؟ شنبه دوازدهم مه است، درست است؟
+Carmen: Ja, warum? | آره، چطور؟
+Reza: Am zwölften Mai hat Lena Geburtstag. Sie macht eine Party. Kommst du auch? | دوازدهم مه تولد لناست. یک مهمانی می‌گیرد. تو هم می‌آیی؟
+Carmen: Leider nicht. Am Samstag fliege ich am Vormittag nach Spanien. | متأسفانه نه. شنبه پیش از ظهر به اسپانیا پرواز می‌کنم.
+Reza: Schade! | حیف شد!
+Carmen: Ja. Am Montag bin ich wieder in Wien. | آره. دوشنبه دوباره در وینم.
+Reza: Und wann hast du Geburtstag? | و تو کی تولد داری؟
+Carmen: Am dritten Juli. Und du? | سوم ژوئیه. و تو؟
+Reza: Im Jänner, am zwanzigsten Jänner. | در ژانویه، بیستم ژانویه.
+Carmen: Jänner? Ah, in Österreich sagt man Jänner, nicht Januar! | یِنِر؟ آهان، در اتریش به ژانویه «یِنِر» می‌گویند، نه «یانوآر»!
+Reza: Genau! Also bis Freitag! | دقیقاً! پس تا جمعه!
+Carmen: Bis Freitag! Um Viertel vor acht am Karlsplatz. | تا جمعه! ساعت هشت ربع کم در کارلس‌پلاتس.
+? Gibt es am Freitag ein Konzert? | ja | آیا جمعه یک کنسرت هست؟ | Ja, am Freitag gibt es ein Konzert.
+? Fängt das Konzert um sieben an? | nein | آیا کنسرت ساعت هفت شروع می‌شود؟ | Nein, das Konzert fängt um acht an.
+? Arbeitet Reza am Freitag bis sieben? | ja | آیا رضا جمعه تا ساعت هفت کار می‌کند؟ | Ja, er arbeitet bis sieben.
+? Treffen sie sich um halb acht? | nein | آیا ساعت هفت و نیم همدیگر را می‌بینند؟ | Nein, sie treffen sich um Viertel vor acht.
+? Hat Lena am zwölften Mai Geburtstag? | ja | آیا تولد لنا دوازدهم مه است؟ | Ja, Lena hat am zwölften Mai Geburtstag.
+? Kommt Carmen zur Party? | nein | آیا کارمن به مهمانی می‌آید؟ | Nein, sie fliegt nach Spanien.
+? Hat Reza im Juli Geburtstag? | nein | آیا تولد رضا در ژوئیه است؟ | Nein, er hat im Jänner Geburtstag.
+
+#shadow
+Hast du / am Freitag / Zeit? | جمعه وقت داری؟
+Hast du / Lust? | حوصله‌اش را داری؟
+Treffen wir uns / um acht / am Karlsplatz? | ساعت هشت در کارلس‌پلاتس همدیگر را ببینیم؟
+Geht es / auch / später? | دیرتر هم می‌شود؟
+Passt / dir / das? | برایت مناسب است؟
+Am zwölften Mai / hat Lena / Geburtstag. | دوازدهم مه تولد لناست.
+Der Wievielte / ist / heute? | امروز چندم است؟
+Also / bis Freitag! | پس تا جمعه!
+
+#drill وقت داری؟ | جواب بده؛ اگر روی برچسب آبی دلیلی آمده، بگو آن روز باید چه کار کنی.
+= [ja] Hast du am Freitag Zeit? > Ja, am Freitag habe ich Zeit. | بله، جمعه وقت دارم.
+[nein, arbeiten] Hast du am Montag Zeit? > Nein, am Montag muss ich arbeiten. | نه، دوشنبه باید کار کنم.
+[ja] Hast du am Sonntag Zeit? > Ja, am Sonntag habe ich Zeit. | بله، یکشنبه وقت دارم.
+[nein, lernen] Hast du am Dienstag Zeit? > Nein, am Dienstag muss ich lernen. | نه، سه‌شنبه باید درس بخوانم.
+[nein, einkaufen] Hast du am Samstag Zeit? > Nein, am Samstag muss ich einkaufen. | نه، شنبه باید خرید کنم.
+[ja] Hast du morgen Zeit? > Ja, morgen habe ich Zeit. | بله، فردا وقت دارم.
+[nein, zum Arzt gehen] Hast du am Mittwoch Zeit? > Nein, am Mittwoch muss ich zum Arzt gehen. | نه، چهارشنبه باید پیش دکتر بروم.
+[ja] Hast du übermorgen Zeit? > Ja, übermorgen habe ich Zeit. | بله، پس‌فردا وقت دارم.
+[nein, arbeiten] Hast du am Donnerstag Zeit? > Nein, am Donnerstag muss ich arbeiten. | نه، پنجشنبه باید کار کنم.
+[nein, meine Eltern anrufen] Hast du am Abend Zeit? > Nein, am Abend muss ich meine Eltern anrufen. | نه، عصر باید به پدر و مادرم زنگ بزنم.
+[ja] Hast du am Vormittag Zeit? > Ja, am Vormittag habe ich Zeit. | بله، پیش از ظهر وقت دارم.
+[nein, kochen] Hast du am Nachmittag Zeit? > Nein, am Nachmittag muss ich kochen. | نه، بعد از ظهر باید آشپزی کنم.
+
+#drill چه روزی؟ | به سؤال با تاریخِ روی برچسب آبی جواب بده؛ عدد را ترتیبی بگو.
+= [12. Mai] Wann hat Lena Geburtstag? > Lena hat am zwölften Mai Geburtstag. | تولد لنا دوازدهم مه است.
+[3. Juli] Wann hat Carmen Geburtstag? > Carmen hat am dritten Juli Geburtstag. | تولد کارمن سوم ژوئیه است.
+[20. Jänner] Wann hat Reza Geburtstag? > Reza hat am zwanzigsten Jänner Geburtstag. | تولد رضا بیستم ژانویه است.
+[1. März] Wann ist der Termin? > Der Termin ist am ersten März. | وقتِ قرار اول مارس است.
+[7. Oktober] Wann ist das Konzert? > Das Konzert ist am siebten Oktober. | کنسرت هفتم اکتبر است.
+[2. Juni] Wann ist die Party? > Die Party ist am zweiten Juni. | مهمانی دوم ژوئن است.
+[15. August] Wann fliegst du nach Teheran? > Ich fliege am fünfzehnten August nach Teheran. | پانزدهم اوت به تهران پرواز می‌کنم.
+[4. April] Wann fängt der Kurs an? > Der Kurs fängt am vierten April an. | کلاس چهارم آوریل شروع می‌شود.
+[31. Dezember] Wann machst du eine Party? > Ich mache am einunddreißigsten Dezember eine Party. | سی‌ویکم دسامبر مهمانی می‌گیرم.
+[heute, 9. Mai] Der Wievielte ist heute? > Heute ist der neunte Mai. | امروز نهم مه است.
+[morgen, 10. Mai] Der Wievielte ist morgen? > Morgen ist der zehnte Mai. | فردا دهم مه است.
+[1. September] Wann fängt die Arbeit an? > Die Arbeit fängt am ersten September an. | کار اول سپتامبر شروع می‌شود.
+
+#drill قرار بگذار | با فعلِ روی برچسب آبی پیشنهاد بده یا بپرس.
+= [treffen] um acht, am Karlsplatz > Treffen wir uns um acht am Karlsplatz? | ساعت هشت در کارلس‌پلاتس همدیگر را ببینیم؟
+[gehen] am Freitag > Geht es am Freitag? | جمعه می‌شود؟
+[passen] um sieben > Passt es dir um sieben? | ساعت هفت برایت مناسب است؟
+[treffen] am Samstag, im Kaffeehaus > Treffen wir uns am Samstag im Kaffeehaus? | شنبه در کافه همدیگر را ببینیم؟
+[gehen] später > Geht es auch später? | دیرتر هم می‌شود؟
+[passen] am Montag > Passt es dir am Montag? | دوشنبه برایت مناسب است؟
+[treffen] um halb neun, am Bahnhof > Treffen wir uns um halb neun am Bahnhof? | ساعت هشت و نیم در ایستگاه قطار همدیگر را ببینیم؟
+[gehen] übermorgen > Geht es übermorgen? | پس‌فردا می‌شود؟
+[passen] am Nachmittag > Passt es dir am Nachmittag? | بعد از ظهر برایت مناسب است؟
+[treffen] morgen, am Stephansplatz > Treffen wir uns morgen am Stephansplatz? | فردا در استفانس‌پلاتس همدیگر را ببینیم؟
+[gehen] am Vormittag > Geht es am Vormittag? | پیش از ظهر می‌شود؟
+[passen] nächste Woche > Passt es dir nächste Woche? | هفتهٔ بعد برایت مناسب است؟
+
+#qa
+Was gibt es am Freitag? | جمعه چه خبر است؟ > Am Freitag gibt es ein Konzert. | جمعه یک کنسرت هست.
+Wann fängt das Konzert an? | کنسرت کی شروع می‌شود؟ > Es fängt um acht an. | ساعت هشت شروع می‌شود.
+Wo treffen sich Carmen und Reza? | کارمن و رضا کجا همدیگر را می‌بینند؟ > Sie treffen sich am Karlsplatz. | در کارلس‌پلاتس.
+Um wie viel Uhr treffen sie sich? | ساعت چند همدیگر را می‌بینند؟ > Sie treffen sich um Viertel vor acht. | ساعت هشت ربع کم.
+Wann hat Lena Geburtstag? | تولد لنا کی است؟ > Sie hat am zwölften Mai Geburtstag. | دوازدهم مه.
+Warum kommt Carmen nicht zur Party? | چرا کارمن به مهمانی نمی‌آید؟ > Sie fliegt am Samstag nach Spanien. | شنبه به اسپانیا پرواز می‌کند.
+* Wann hast du Geburtstag? | تو کی تولد داری؟ > Ich habe am zwanzigsten Jänner Geburtstag. | بیستم ژانویه تولد دارم.
+* Der Wievielte ist heute? | امروز چندم است؟ > Heute ist der neunte Dezember. | امروز نهم دسامبر است.
+* Hast du am Wochenende Zeit? | آخر هفته وقت داری؟ > Ja, am Samstag habe ich Zeit. | بله، شنبه وقت دارم.
+* Was machst du nächste Woche? | هفتهٔ بعد چه کار می‌کنی؟ > Nächste Woche fahre ich nach Salzburg. | هفتهٔ بعد به سالزبورگ می‌روم.
+
+#translate
+جمعه وقت داری؟ > Hast du am Freitag Zeit?
+متأسفانه جمعه وقت ندارم. > Am Freitag habe ich leider keine Zeit. || Leider habe ich am Freitag keine Zeit.
+حوصلهٔ کنسرت داری؟ > Hast du Lust auf ein Konzert?
+ساعت هشت در کارلس‌پلاتس همدیگر را ببینیم؟ > Treffen wir uns um acht am Karlsplatz?
+دیرتر هم می‌شود؟ > Geht es auch später?
+برایم مناسب است! > Das passt mir! || Passt!
+امروز چندم است؟ > Der Wievielte ist heute?
+امروز چه تاریخی است؟ > Welches Datum ist heute?
+امروز دوازدهم مه است. > Heute ist der zwölfte Mai.
+تولدم بیستم ژانویه است. > Ich habe am zwanzigsten Jänner Geburtstag. || Mein Geburtstag ist am zwanzigsten Jänner.
+حیف شد! > Schade!
+شاید شنبه. > Vielleicht am Samstag.
+باید قرارم را لغو کنم. > Ich muss den Termin absagen.
+پس‌فردا آزادم. > Übermorgen bin ich frei.
+فکر خوبی است! > Das ist eine gute Idee! || Gute Idee!
+حتماً می‌آیم. > Ich komme sicher.

@@ -1,0 +1,146 @@
+#lesson A1-14
+#title Was isst du gern? | چه غذایی دوست داری؟
+#pattern Ich esse gern … ‖ Ich trinke lieber … ‖ Am liebsten esse ich … ‖ Magst du …? ‖ Nein, ich mag keinen … / keine … / kein … ‖ Zum Frühstück esse ich …
+#why برای «دوست دارم» دربارهٔ غذا و کارها، یک قید ساده بعد از فعل کافی است. ‖ Ich esse gern Fisch. ‖ Ich trinke nicht gern Milch.
+#why برای «ترجیح می‌دهم» و «از همه بیشتر»، همان قید دو شکل دیگر دارد. ‖ Ich esse lieber Reis. ‖ Am liebsten esse ich Nudeln.
+#why فعل «دوست داشتن» برای «من» و «او» یک شکل دارد و پایانه نمی‌گیرد. ‖ Ich mag Fisch. ‖ Er mag Fisch. ‖ Magst du Fisch?
+#why برای منفی کردن با این فعل، کلمهٔ منفی جلوی اسم می‌آید و مثل حرف تعریف عوض می‌شود. ‖ Ich mag keinen Fisch. ‖ Ich mag keine Wurst. ‖ Ich mag kein Fleisch.
+#why در اتریش وقت ناهار در محل کار به هم «مالتسایت» می‌گویند و به مرغ «هِندل». ‖ Mahlzeit! ‖ Ich esse gern Hendl.
+
+#words
+mögen | دوست داشتن | mag magst mögt
+lieber | ترجیحاً، بیشتر
+am liebsten | از همه بیشتر | liebsten
+das Lieblingsessen | غذای مورد علاقه
+das Fleisch | گوشت
+der Fisch | ماهی
+das Hendl | مرغ (در اتریش) | Huhn
+die Suppe | سوپ
+der Salat | سالاد
+die Nudeln | ماکارونی، رشته | Nudel
+das Schnitzel | شنیتسل (گوشت سوخاری)
+die Wurst | سوسیس، کالباس
+der Kuchen | کیک
+das Eis | بستنی
+das Frühstück | صبحانه
+das Mittagessen | ناهار
+das Abendessen | شام
+süß | شیرین
+scharf | تند
+vegetarisch | گیاهی، بدون گوشت
+manchmal | گاهی
+nie | هیچ‌وقت
+
+#story Mahlzeit! | وقت ناهار!
+#cast Thomas m ‖ Reza m ‖ Carmen f
+Thomas: Mahlzeit! | نوش جان! (سلامِ وقت ناهار)
+Reza: Mahlzeit, Thomas! Was isst du heute? | سلام توماس! امروز چه می‌خوری؟
+Thomas: Ein Wiener Schnitzel mit Salat, natürlich. Das ist mein Lieblingsessen. | شنیتسل وینی با سالاد، معلوم است. غذای مورد علاقه‌ام است.
+Carmen: Du isst jeden Tag Schnitzel! | تو هر روز شنیتسل می‌خوری!
+Thomas: Ja, ich esse sehr gern Schnitzel. Und du, Carmen? Was isst du gern? | آره، شنیتسل خیلی دوست دارم. و تو کارمن؟ چه دوست داری؟
+Carmen: Ich esse gern Fisch. Aber am liebsten esse ich Nudeln. | ماهی دوست دارم. اما از همه بیشتر ماکارونی دوست دارم.
+Thomas: Und du, Reza? Magst du Schnitzel? | و تو رضا؟ شنیتسل دوست داری؟
+Reza: Ja, ich mag Schnitzel, aber ich esse lieber Reis mit Hendl. | آره، شنیتسل دوست دارم، اما برنج با مرغ را ترجیح می‌دهم.
+Carmen: Hendl? Was ist das? | هِندل؟ این چیست؟
+Thomas: Hendl heißt in Deutschland Huhn. | به هِندل در آلمان «هون» می‌گویند، یعنی مرغ.
+Reza: Im Iran essen wir oft Reis mit Fleisch oder Huhn. | در ایران زیاد برنج با گوشت یا مرغ می‌خوریم.
+Thomas: Isst du auch Wurst? | سوسیس هم می‌خوری؟
+Reza: Nein, Wurst mag ich nicht. Ich esse keine Wurst. | نه، سوسیس دوست ندارم. سوسیس نمی‌خورم.
+Thomas: Meine Freundin isst nie Fleisch. Sie isst nur vegetarisch. | دوست‌دخترم هیچ‌وقت گوشت نمی‌خورد. فقط غذای گیاهی می‌خورد.
+Carmen: Und was trinkt ihr? Ich trinke lieber Orangensaft. | و شما چه می‌نوشید؟ من آب پرتقال را ترجیح می‌دهم.
+Thomas: Ich trinke immer Wasser. | من همیشه آب می‌نوشم.
+Reza: Und zum Frühstück? Was esst ihr zum Frühstück? | و صبحانه؟ صبحانه چه می‌خورید؟
+Thomas: Zum Frühstück esse ich Brot mit Käse, und ich trinke Kaffee. | صبحانه نان و پنیر می‌خورم و قهوه می‌نوشم.
+Carmen: Ich esse zum Frühstück nie viel. Nur Obst. | من صبحانه هیچ‌وقت زیاد نمی‌خورم. فقط میوه.
+Reza: Ich esse manchmal Eier. Zum Abendessen koche ich oft Suppe. | من گاهی تخم‌مرغ می‌خورم. شام اغلب سوپ می‌پزم.
+Thomas: Und am Sonntag esse ich Kuchen. Ich mag es süß! | و یکشنبه‌ها کیک می‌خورم. شیرین دوست دارم!
+Reza: Und ich mag es scharf! | و من تند دوست دارم!
+? Isst Thomas gern Schnitzel? | ja | آیا توماس شنیتسل دوست دارد؟ | Ja, Schnitzel ist sein Lieblingsessen.
+? Isst Carmen am liebsten Fisch? | nein | آیا کارمن از همه بیشتر ماهی دوست دارد؟ | Nein, am liebsten isst sie Nudeln.
+? Isst Reza lieber Reis mit Hendl? | ja | آیا رضا برنج با مرغ را ترجیح می‌دهد؟ | Ja, er isst lieber Reis mit Hendl.
+? Mag Reza Wurst? | nein | آیا رضا سوسیس دوست دارد؟ | Nein, Wurst mag er nicht.
+? Trinkt Thomas immer Kaffee? | nein | آیا توماس همیشه قهوه می‌نوشد؟ | Nein, er trinkt immer Wasser.
+? Isst Carmen zum Frühstück viel? | nein | آیا کارمن صبحانه زیاد می‌خورد؟ | Nein, sie isst nur Obst.
+? Kocht Reza zum Abendessen oft Suppe? | ja | آیا رضا شام اغلب سوپ می‌پزد؟ | Ja, er kocht oft Suppe.
+
+#shadow
+Was isst du / gern? | چه دوست داری بخوری؟
+Ich esse / sehr gern / Schnitzel. | شنیتسل خیلی دوست دارم.
+Das ist / mein Lieblingsessen. | غذای مورد علاقه‌ام است.
+Ich esse / lieber / Reis mit Hendl. | برنج با مرغ را ترجیح می‌دهم.
+Am liebsten / esse ich / Nudeln. | از همه بیشتر ماکارونی دوست دارم.
+Magst du / Fisch? | ماهی دوست داری؟
+Nein, Wurst / mag ich / nicht. | نه، سوسیس دوست ندارم.
+Zum Frühstück / esse ich / Brot mit Käse. | صبحانه نان و پنیر می‌خورم.
+
+#drill دوست دارم | بگو چه چیزی را دوست داری یا دوست نداری؛ فعل روی برچسب آبی است.
+= [essen] Fisch > Ich esse gern Fisch. | ماهی دوست دارم.
+[trinken] Tee > Ich trinke gern Tee. | چای دوست دارم.
+[essen] Nudeln > Ich esse gern Nudeln. | ماکارونی دوست دارم.
+[essen, nicht] Wurst > Ich esse nicht gern Wurst. | سوسیس دوست ندارم.
+[trinken] Kaffee > Ich trinke gern Kaffee. | قهوه دوست دارم.
+[essen] Salat > Ich esse gern Salat. | سالاد دوست دارم.
+[essen, nicht] Fleisch > Ich esse nicht gern Fleisch. | گوشت دوست ندارم.
+[trinken, nicht] Milch > Ich trinke nicht gern Milch. | شیر دوست ندارم.
+[essen] Suppe > Ich esse gern Suppe. | سوپ دوست دارم.
+[essen] Kuchen > Ich esse gern Kuchen. | کیک دوست دارم.
+[trinken] Orangensaft > Ich trinke gern Orangensaft. | آب پرتقال دوست دارم.
+[essen, nicht] scharf > Ich esse nicht gern scharf. | غذای تند دوست ندارم.
+
+#drill ترجیح می‌دهم | انتخاب کن: بین دو چیز بگو کدام را ترجیح می‌دهی؛ بین سه چیز بگو کدام را از همه بیشتر دوست داری.
+= [Fisch] Fisch oder Fleisch? > Ich esse lieber Fisch. | ماهی را ترجیح می‌دهم.
+[Tee] Kaffee oder Tee? > Ich trinke lieber Tee. | چای را ترجیح می‌دهم.
+[Reis] Nudeln oder Reis? > Ich esse lieber Reis. | برنج را ترجیح می‌دهم.
+[Suppe] Salat oder Suppe? > Ich esse lieber Suppe. | سوپ را ترجیح می‌دهم.
+[Wasser] Wasser oder Orangensaft? > Ich trinke lieber Wasser. | آب را ترجیح می‌دهم.
+[Eis] Kuchen oder Eis? > Ich esse lieber Eis. | بستنی را ترجیح می‌دهم.
+[Schnitzel] Schnitzel, Hendl oder Fisch? > Am liebsten esse ich Schnitzel. | از همه بیشتر شنیتسل دوست دارم.
+[Tee] Kaffee, Tee oder Milch? > Am liebsten trinke ich Tee. | از همه بیشتر چای دوست دارم.
+[Nudeln] Reis, Nudeln oder Kartoffeln? > Am liebsten esse ich Nudeln. | از همه بیشتر ماکارونی دوست دارم.
+[Obst] Brot, Eier oder Obst? > Am liebsten esse ich Obst. | از همه بیشتر میوه دوست دارم.
+[Hendl] Fleisch, Hendl oder Wurst? > Am liebsten esse ich Hendl. | از همه بیشتر مرغ دوست دارم.
+[Kuchen] Eis, Kuchen oder Apfelstrudel? > Am liebsten esse ich Kuchen. | از همه بیشتر کیک دوست دارم.
+
+#drill او دوست دارد؟ | جمله را برای شخص روی برچسب آبی بگو؛ «نه» یعنی بگو دوست ندارد و علامت سؤال یعنی بپرس.
+= [du?] Ich mag Fisch. > Magst du Fisch? | ماهی دوست داری؟
+[er] Ich mag Schnitzel. > Er mag Schnitzel. | او شنیتسل دوست دارد.
+[wir] Ich mag Eis. > Wir mögen Eis. | ما بستنی دوست داریم.
+[sie] Ich mag Kuchen. > Sie mag Kuchen. | او کیک دوست دارد.
+[du?] Ich mag Wurst. > Magst du Wurst? | سوسیس دوست داری؟
+[ihr?] Ich mag Suppe. > Mögt ihr Suppe? | شما سوپ دوست دارید؟
+[nein] Ich mag Fisch. > Ich mag keinen Fisch. | ماهی دوست ندارم.
+[nein] Ich mag Wurst. > Ich mag keine Wurst. | سوسیس دوست ندارم.
+[nein] Ich mag Fleisch. > Ich mag kein Fleisch. | گوشت دوست ندارم.
+[er, nein] Ich mag Salat. > Er mag keinen Salat. | او سالاد دوست ندارد.
+[sie, nein] Ich mag Milch. > Sie mag keine Milch. | او شیر دوست ندارد.
+[du?] Ich mag scharfes Essen. > Magst du scharfes Essen? | غذای تند دوست داری؟
+
+#qa
+Was ist das Lieblingsessen von Thomas? | غذای مورد علاقهٔ توماس چیست؟ > Sein Lieblingsessen ist Wiener Schnitzel. | غذای مورد علاقه‌اش شنیتسل وینی است.
+Was isst Carmen am liebsten? | کارمن از همه بیشتر چه دوست دارد؟ > Am liebsten isst sie Nudeln. | از همه بیشتر ماکارونی.
+Was isst Reza lieber? | رضا چه چیزی را ترجیح می‌دهد؟ > Er isst lieber Reis mit Hendl. | برنج با مرغ را ترجیح می‌دهد.
+Was ist ein Hendl? | هِندل چیست؟ > Ein Hendl ist ein Huhn. | هِندل یعنی مرغ.
+Was trinkt Thomas immer? | توماس همیشه چه می‌نوشد؟ > Er trinkt immer Wasser. | همیشه آب می‌نوشد.
+Was isst Thomas zum Frühstück? | توماس صبحانه چه می‌خورد؟ > Er isst Brot mit Käse. | نان و پنیر می‌خورد.
+* Was isst du gern? | تو چه دوست داری بخوری؟ > Ich esse gern Reis mit Fleisch. | برنج با گوشت دوست دارم.
+* Was ist dein Lieblingsessen? | غذای مورد علاقه‌ات چیست؟ > Mein Lieblingsessen ist Reis mit Hendl. | غذای مورد علاقه‌ام برنج با مرغ است.
+* Was trinkst du lieber, Kaffee oder Tee? | قهوه را ترجیح می‌دهی یا چای؟ > Ich trinke lieber Tee. | چای را ترجیح می‌دهم.
+* Was isst du zum Frühstück? | صبحانه چه می‌خوری؟ > Zum Frühstück esse ich Brot mit Käse. | صبحانه نان و پنیر می‌خورم.
+* Isst du oft Fisch? | زیاد ماهی می‌خوری؟ > Nein, ich esse nie Fisch. | نه، هیچ‌وقت ماهی نمی‌خورم.
+
+#translate
+ماهی دوست دارم. > Ich esse gern Fisch. || Ich mag Fisch.
+چای را ترجیح می‌دهم. > Ich trinke lieber Tee.
+از همه بیشتر برنج دوست دارم. > Am liebsten esse ich Reis.
+غذای مورد علاقه‌ام شنیتسل است. > Mein Lieblingsessen ist Schnitzel.
+گوشت دوست داری؟ > Magst du Fleisch? || Isst du gern Fleisch?
+سوسیس دوست ندارم. > Ich mag keine Wurst. || Ich esse nicht gern Wurst.
+صبحانه نان و پنیر می‌خورم. > Zum Frühstück esse ich Brot mit Käse.
+شام اغلب سوپ می‌پزم. > Zum Abendessen koche ich oft Suppe.
+هیچ‌وقت قهوه نمی‌نوشم. > Ich trinke nie Kaffee.
+گاهی بستنی می‌خورم. > Manchmal esse ich Eis. || Ich esse manchmal Eis.
+غذای تند دوست دارم. > Ich mag scharfes Essen. || Ich esse gern scharf.
+او (زن) فقط غذای گیاهی می‌خورد. > Sie isst nur vegetarisch.
+کیک خیلی شیرین است. > Der Kuchen ist sehr süß.
+ناهار چه می‌خوری؟ > Was isst du zum Mittagessen?
+سلامِ وقت ناهار در محل کار (در اتریش). > Mahlzeit!

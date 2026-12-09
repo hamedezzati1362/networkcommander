@@ -1,0 +1,146 @@
+#lesson A1-13
+#title Kleidung kaufen | خرید لباس
+#pattern Ich suche eine Jacke. ‖ Welche Größe haben Sie? ‖ Kann ich die Hose anprobieren? ‖ Die Hose ist zu lang. ‖ Die Farbe steht dir gut. ‖ Ich nehme ihn / sie / es.
+#why به جای تکرار اسم، «آن» را با کلمهٔ مناسب مذکر، مؤنث یا خنثی بگو؛ مذکر بعد از فعل شکلش عوض می‌شود. ‖ Den Pullover? Ich nehme ihn. ‖ Die Jacke? Ich nehme sie. ‖ Das Hemd? Ich nehme es.
+#why «زیادی» یعنی بیش از اندازه و درست جلوی صفت می‌آید. ‖ Die Hose ist zu lang. ‖ Die Jacke ist zu eng.
+#why «اندازه بودن» و «به کسی آمدن» هم مثل «خوش آمدن» با «به من» و «به تو» گفته می‌شوند. ‖ Die Jacke passt mir. ‖ Die Farbe steht dir gut.
+#why امتحان کردن لباس فعل دو تکه است. ‖ Ich probiere die Hose an. ‖ Kann ich die Hose anprobieren?
+#why رنگ را می‌شود بعد از «در» آورد و هیچ تغییری نمی‌کند. ‖ Haben Sie die Jacke in Schwarz? ‖ Ich möchte das Hemd in Blau.
+
+#words
+die Kleidung | لباس، پوشاک
+die Jacke | کاپشن، ژاکت
+die Hose | شلوار | Hosen
+das Hemd | پیراهن مردانه | Hemden
+der Pullover | پلیور
+das Kleid | لباس زنانه، پیراهن زنانه
+der Schuh | کفش | Schuhe
+die Größe | اندازه، سایز
+anprobieren | (لباس) امتحان کردن، پرو کردن | probiere probierst probiert
+tragen | پوشیدن، به تن داشتن | trage trägst trägt
+die Farbe | رنگ
+rot | قرمز
+blau | آبی
+schwarz | سیاه
+weiß | سفید
+grün | سبز
+lang | بلند
+kurz | کوتاه
+eng | تنگ
+der Preis | قیمت
+das Angebot | حراج، پیشنهاد ویژه
+die Kasse | صندوق
+
+#story Eine Jacke für Reza | یک کاپشن برای رضا
+#cast Reza m ‖ Carmen f ‖ Verkäuferin f
+Verkäuferin: Grüß Gott! Kann ich Ihnen helfen? | سلام! می‌توانم کمکتان کنم؟
+Reza: Ja, bitte. Ich suche eine Jacke. | بله، لطفاً. دنبال یک کاپشن می‌گردم.
+Verkäuferin: Welche Größe haben Sie? | چه سایزی دارید؟
+Reza: Ich habe Größe 50. | سایز پنجاه دارم.
+Verkäuferin: Und welche Farbe möchten Sie? | و چه رنگی می‌خواهید؟
+Reza: Schwarz oder Blau. | سیاه یا آبی.
+Verkäuferin: Hier ist eine Jacke in Schwarz. Und hier eine in Blau. | این یک کاپشن سیاه است. و این یکی آبی.
+Reza: Kann ich die Jacke in Schwarz anprobieren? | می‌توانم کاپشن سیاه را امتحان کنم؟
+Verkäuferin: Natürlich. Bitte, dort links. | البته. بفرمایید، آن‌جا سمت چپ.
+Reza: Carmen, wie gefällt dir die Jacke? | کارمن، کاپشن به نظرت چطور است؟
+Carmen: Sie steht dir gut, aber sie ist ein bisschen zu lang. | به تو می‌آید، اما کمی زیادی بلند است.
+Reza: Ja, und sie ist zu eng. Haben Sie die Jacke auch in Größe 52? | آره، و تنگ است. این کاپشن را در سایز پنجاه‌ودو هم دارید؟
+Verkäuferin: Ja, hier ist sie in Größe 52. | بله، این سایز پنجاه‌ودو است.
+Reza: Die passt! Was kostet sie? | این اندازه است! قیمتش چند است؟
+Verkäuferin: Die Jacke ist im Angebot. Sie kostet nur 80 Euro. | این کاپشن حراج است. فقط هشتاد یورو است.
+Reza: Das ist ein guter Preis. Ich nehme sie! | قیمت خوبی است. برش می‌دارم!
+Carmen: Und die Hemden hier? Sie sind auch im Angebot. | و این پیراهن‌ها؟ آن‌ها هم حراج‌اند.
+Reza: Das Hemd in Blau gefällt mir. | از پیراهن آبی خوشم می‌آید.
+Carmen: Ja, es ist schön. Nimmst du es? | آره، قشنگ است. برش می‌داری؟
+Reza: Ja, ich nehme es auch. Wo ist die Kasse? | آره، آن را هم برمی‌دارم. صندوق کجاست؟
+Verkäuferin: Die Kasse ist dort rechts. | صندوق آن‌جا سمت راست است.
+Carmen: Ich brauche auch Schuhe. Aber nicht heute! | من هم کفش لازم دارم. اما نه امروز!
+? Sucht Reza einen Pullover? | nein | آیا رضا دنبال پلیور است؟ | Nein, er sucht eine Jacke.
+? Hat Reza Größe 50? | ja | آیا رضا سایز پنجاه دارد؟ | Ja, er hat Größe 50.
+? Möchte Reza die Jacke in Rot? | nein | آیا رضا کاپشن را قرمز می‌خواهد؟ | Nein, er möchte die Jacke in Schwarz oder Blau.
+? Ist die Jacke in Größe 50 zu eng? | ja | آیا کاپشن سایز پنجاه تنگ است؟ | Ja, sie ist zu eng.
+? Kostet die Jacke 120 Euro? | nein | آیا کاپشن صد و بیست یورو است؟ | Nein, sie kostet nur 80 Euro.
+? Nimmt Reza das Hemd in Blau? | ja | آیا رضا پیراهن آبی را برمی‌دارد؟ | Ja, er nimmt es auch.
+? Kauft Carmen heute Schuhe? | nein | آیا کارمن امروز کفش می‌خرد؟ | Nein, heute kauft sie keine Schuhe.
+
+#shadow
+Ich suche / eine Jacke. | دنبال یک کاپشن می‌گردم.
+Welche Größe / haben Sie? | چه سایزی دارید؟
+Kann ich die Jacke / anprobieren? | می‌توانم کاپشن را امتحان کنم؟
+Sie steht dir gut, / aber sie ist / zu lang. | به تو می‌آید، اما زیادی بلند است.
+Haben Sie die Jacke / auch / in Größe 52? | این کاپشن را در سایز پنجاه‌ودو هم دارید؟
+Die Jacke ist / im Angebot. | کاپشن حراج است.
+Das ist / ein guter / Preis. | قیمت خوبی است.
+Ich nehme / sie. | برش می‌دارم.
+
+#drill برش می‌داری؟ | جواب مثبت بده؛ به جای اسم، «آن» مناسب را بگو.
+= Nimmst du den Pullover? > Ja, ich nehme ihn. | بله، برش می‌دارم.
+Nimmst du die Jacke? > Ja, ich nehme sie. | بله، برش می‌دارم.
+Nimmst du das Hemd? > Ja, ich nehme es. | بله، برش می‌دارم.
+Kaufst du die Schuhe? > Ja, ich kaufe sie. | بله، آن‌ها را می‌خرم.
+Probierst du das Kleid an? > Ja, ich probiere es an. | بله، امتحانش می‌کنم.
+Brauchst du den Computer? > Ja, ich brauche ihn. | بله، لازمش دارم.
+Kaufst du die Hose? > Ja, ich kaufe sie. | بله، می‌خرمش.
+Siehst du den Bahnhof? > Ja, ich sehe ihn. | بله، می‌بینمش.
+Findest du die Kasse? > Ja, ich finde sie. | بله، پیدایش می‌کنم.
+Nimmst du den Kaffee? > Ja, ich nehme ihn. | بله، برش می‌دارم.
+Probierst du die Jacke an? > Ja, ich probiere sie an. | بله، امتحانش می‌کنم.
+Rufst du Carmen an? > Ja, ich rufe sie an. | بله، به او زنگ می‌زنم.
+Besuchst du deinen Bruder? > Ja, ich besuche ihn. | بله، به دیدنش می‌روم.
+
+#drill اندازه است؟ | جواب بده؛ کلمهٔ روی برچسب آبی می‌گوید چه مشکلی هست یا اندازه است.
+= [lang] Passt die Hose? > Nein, sie ist zu lang. | نه، زیادی بلند است.
+[groß] Passt der Pullover? > Nein, er ist zu groß. | نه، زیادی بزرگ است.
+[eng] Passt die Jacke? > Nein, sie ist zu eng. | نه، زیادی تنگ است.
+[kurz] Passt das Kleid? > Nein, es ist zu kurz. | نه، زیادی کوتاه است.
+[klein] Passen die Schuhe? > Nein, sie sind zu klein. | نه، زیادی کوچک‌اند.
+[teuer] Nimmst du das Hemd? > Nein, es ist zu teuer. | نه، زیادی گران است.
+[weit] Passt das Hemd? > Nein, es ist zu weit. | نه، زیادی گشاد است.
+[lang] Passen die Hosen? > Nein, sie sind zu lang. | نه، زیادی بلندند.
+[ja] Passt die Jacke? > Ja, sie passt gut. | بله، خوب اندازه است.
+[ja] Passen die Schuhe? > Ja, sie passen gut. | بله، خوب اندازه‌اند.
+[dunkel] Gefällt dir die Farbe? > Nein, sie ist zu dunkel. | نه، زیادی تیره است.
+[laut] Gefällt dir die Musik? > Nein, sie ist zu laut. | نه، صدایش زیادی بلند است.
+
+#drill به تو می‌آید | بگو لباس یا رنگ به چه کسی می‌آید یا نمی‌آید؛ کلمه‌های روی برچسب آبی را به کار ببر.
+= [gut] die Jacke > Die Jacke steht dir gut. | کاپشن به تو می‌آید.
+[sehr gut] der Pullover > Der Pullover steht dir sehr gut. | پلیور خیلی به تو می‌آید.
+[nicht] das Hemd > Das Hemd steht dir nicht. | پیراهن به تو نمی‌آید.
+[gut] die Schuhe > Die Schuhe stehen dir gut. | کفش‌ها به تو می‌آیند.
+[Ihnen gut] das Kleid > Das Kleid steht Ihnen gut. | لباس به شما می‌آید.
+[gut] die Farbe > Die Farbe steht dir gut. | این رنگ به تو می‌آید.
+[nicht] die Hose > Die Hose steht dir nicht. | شلوار به تو نمی‌آید.
+[ihm gut] das Hemd > Das Hemd steht ihm gut. | پیراهن به او (مرد) می‌آید.
+[ihr gut] die Jacke > Die Jacke steht ihr gut. | کاپشن به او (زن) می‌آید.
+[gut] Rot > Rot steht dir gut. | رنگ قرمز به تو می‌آید.
+[sehr gut] Blau > Blau steht dir sehr gut. | رنگ آبی خیلی به تو می‌آید.
+[nicht] Grün > Grün steht dir nicht. | رنگ سبز به تو نمی‌آید.
+
+#qa
+Was sucht Reza? | رضا دنبال چه می‌گردد؟ > Er sucht eine Jacke. | دنبال یک کاپشن می‌گردد.
+Welche Farbe möchte er? | چه رنگی می‌خواهد؟ > Er möchte Schwarz oder Blau. | سیاه یا آبی.
+Wie ist die Jacke in Größe 50? | کاپشن سایز پنجاه چطور است؟ > Sie ist zu eng. | تنگ است.
+Welche Größe passt Reza? | چه سایزی اندازهٔ رضاست؟ > Größe 52 passt ihm. | سایز پنجاه‌ودو اندازه‌اش است.
+Was kostet die Jacke? | کاپشن چند است؟ > Sie kostet nur 80 Euro. | فقط هشتاد یورو.
+Was kauft Reza noch? | رضا دیگر چه می‌خرد؟ > Er kauft noch ein Hemd in Blau. | یک پیراهن آبی هم می‌خرد.
+* Welche Farbe gefällt dir? | از چه رنگی خوشت می‌آید؟ > Blau gefällt mir. | از آبی خوشم می‌آید.
+* Welche Größe hast du? | چه سایزی داری؟ > Ich habe Größe 42. | سایز چهل‌ودو دارم.
+* Kaufst du oft Kleidung? | زیاد لباس می‌خری؟ > Nein, ich kaufe nicht oft Kleidung. | نه، زیاد لباس نمی‌خرم.
+* Was trägst du heute? | امروز چه پوشیده‌ای؟ > Heute trage ich eine Jacke und eine Hose. | امروز یک کاپشن و یک شلوار پوشیده‌ام.
+
+#translate
+دنبال یک کاپشن می‌گردم. > Ich suche eine Jacke.
+چه سایزی دارید؟ > Welche Größe haben Sie?
+می‌توانم شلوار را امتحان کنم؟ > Kann ich die Hose anprobieren?
+شلوار زیادی بلند است. > Die Hose ist zu lang.
+کاپشن تنگ است. > Die Jacke ist eng. || Die Jacke ist zu eng.
+پیراهن به نظرت چطور است؟ > Wie gefällt dir das Hemd?
+این رنگ به تو می‌آید. > Die Farbe steht dir gut.
+(کاپشن را) برمی‌دارم. > Ich nehme sie. || Ich nehme die Jacke.
+پیراهن را برمی‌دارم. > Ich nehme das Hemd.
+کفش‌ها حراج است. > Die Schuhe sind im Angebot.
+صندوق کجاست؟ > Wo ist die Kasse?
+قیمت خوبی است. > Das ist ein guter Preis. || Der Preis ist gut.
+این را در سایز چهل‌ودو هم دارید؟ > Haben Sie das auch in Größe 42?
+رنگ قرمز به من نمی‌آید. > Rot steht mir nicht.
+پیراهن را سفید می‌خواهم. > Ich möchte das Hemd in Weiß.

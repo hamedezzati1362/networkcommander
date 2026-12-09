@@ -1,0 +1,151 @@
+#lesson A1-15
+#title Im Gasthaus | در رستوران
+#pattern Haben Sie einen Tisch für zwei Personen? ‖ Was empfehlen Sie? ‖ Ich nehme den … / die … / das … ‖ Als Vorspeise nehme ich … ‖ Die Suppe schmeckt mir. ‖ Zahlen, bitte! Stimmt so.
+#why «خوشمزه بودن» هم مثل «خوش آمدن» گفته می‌شود: غذا فاعل است و «به من» بعد از فعل می‌آید. ‖ Die Suppe schmeckt mir. ‖ Schmeckt dir der Fisch? ‖ Die Nudeln schmecken mir.
+#why وقت سفارش از روی منو، اسم را با حرف تعریف معین می‌گویند و فقط مذکر عوض می‌شود. ‖ Ich nehme den Fisch. ‖ Ich nehme die Suppe. ‖ Ich nehme das Schnitzel.
+#why اگر جمله را با «به عنوان پیش‌غذا» شروع کنی، فعل باز هم دوم است. ‖ Als Vorspeise nehme ich die Suppe. ‖ Als Hauptspeise nehme ich den Fisch.
+#why در اتریش انعام حدود ده درصد است: مبلغ را گرد می‌کنی و می‌گویی «بقیه‌اش مال شما». ‖ Das macht 42 Euro 50. ‖ 45 Euro. Stimmt so.
+#why در اتریش به دسر «ناخ‌شپایزه» می‌گویند. ‖ Als Nachspeise nehme ich den Kaiserschmarrn.
+
+#words
+das Gasthaus | رستوران سنتی
+die Person | نفر، شخص | Personen
+reservieren | رزرو کردن | reserviere reservierst reserviert
+die Speisekarte | منوی غذا
+das Menü | منوی روز (پیش‌غذا و غذای اصلی)
+empfehlen | پیشنهاد کردن، توصیه کردن | empfehle empfiehlst empfiehlt
+bestellen | سفارش دادن | bestelle bestellst bestellt
+die Vorspeise | پیش‌غذا
+die Hauptspeise | غذای اصلی
+die Nachspeise | دسر
+die Frittatensuppe | سوپ با رشته‌های کرپ (اتریشی)
+der Kaiserschmarrn | کایزرشمارن (دسر اتریشی)
+schmecken | مزه دادن، خوشمزه بودن | schmeckt
+der Kellner | گارسون | Kellnerin
+das Getränk | نوشیدنی | Getränke
+die Rechnung | صورت‌حساب
+das Trinkgeld | انعام
+besetzt | پر، اشغال
+satt | سیر
+der Appetit | اشتها
+
+#story Im Gasthaus | در رستوران
+#cast Kellner m ‖ Reza m ‖ Carmen f
+Reza: Grüß Gott! Haben Sie einen Tisch für zwei Personen? | سلام! یک میز برای دو نفر دارید؟
+Kellner: Haben Sie reserviert? | رزرو کرده‌اید؟
+Reza: Nein, leider nicht. | نه، متأسفانه نه.
+Kellner: Der Tisch dort ist leider besetzt, aber der Tisch am Fenster ist frei. | آن میز متأسفانه پر است، اما میز کنار پنجره خالی است.
+Kellner: Hier ist die Speisekarte. | این منوی غذاست.
+Carmen: Danke. Was empfehlen Sie heute? | ممنون. امروز چه پیشنهاد می‌کنید؟
+Kellner: Heute empfehle ich das Menü. Als Vorspeise gibt es Frittatensuppe, als Hauptspeise Schnitzel mit Salat. | امروز منوی روز را پیشنهاد می‌کنم. پیش‌غذا سوپ فریتاتن است و غذای اصلی شنیتسل با سالاد.
+Carmen: Was ist Frittatensuppe? | سوپ فریتاتن چیست؟
+Kellner: Das ist eine Suppe aus Österreich. Sie schmeckt sehr gut! | یک سوپ اتریشی است. خیلی خوشمزه است!
+Kellner: Möchten Sie jetzt bestellen? | می‌خواهید الان سفارش بدهید؟
+Carmen: Ja. Ich nehme das Menü. | بله. من منوی روز را برمی‌دارم.
+Reza: Für mich bitte die Suppe und Fisch mit Erdäpfeln. | برای من لطفاً سوپ و ماهی با سیب‌زمینی.
+Kellner: Und was möchten Sie trinken? | و چه می‌خواهید بنوشید؟
+Reza: Ein Glas Wasser, bitte. Und für Carmen einen Orangensaft. | یک لیوان آب، لطفاً. و برای کارمن یک آب پرتقال.
+Kellner: Guten Appetit! | نوش جان!
+Kellner: Schmeckt es Ihnen? | خوشمزه است؟
+Carmen: Ja, danke. Die Suppe schmeckt sehr gut! | بله، ممنون. سوپ خیلی خوشمزه است!
+Reza: Der Fisch schmeckt mir auch sehr gut. | ماهی هم برای من خیلی خوشمزه است.
+Kellner: Möchten Sie noch eine Nachspeise? Der Kaiserschmarrn ist heute sehr gut. | دسر هم می‌خواهید؟ کایزرشمارنِ امروز خیلی خوب است.
+Reza: Nein, danke. Ich bin satt. | نه، ممنون. سیرم.
+Carmen: Ich nehme einen Kaiserschmarrn! | من یک کایزرشمارن برمی‌دارم!
+Reza: Die Rechnung, bitte! | صورت‌حساب، لطفاً!
+Kellner: Zusammen oder getrennt? | با هم یا جدا؟
+Reza: Zusammen, bitte. | با هم، لطفاً.
+Kellner: Das macht 42 Euro 50. | می‌شود چهل‌ودو یورو و پنجاه.
+Reza: 45 Euro. Stimmt so. | چهل‌وپنج یورو. بقیه‌اش مال خودتان.
+Kellner: Danke schön! Auf Wiedersehen! | خیلی ممنون! خداحافظ!
+? Haben Reza und Carmen reserviert? | nein | آیا رضا و کارمن رزرو کرده‌اند؟ | Nein, sie haben nicht reserviert.
+? Ist der Tisch am Fenster frei? | ja | آیا میز کنار پنجره خالی است؟ | Ja, der Tisch am Fenster ist frei.
+? Nimmt Carmen das Menü? | ja | آیا کارمن منوی روز را برمی‌دارد؟ | Ja, sie nimmt das Menü.
+? Bestellt Reza Schnitzel? | nein | آیا رضا شنیتسل سفارش می‌دهد؟ | Nein, er bestellt Fisch mit Erdäpfeln.
+? Schmeckt die Suppe gut? | ja | آیا سوپ خوشمزه است؟ | Ja, die Suppe schmeckt sehr gut.
+? Nimmt Reza eine Nachspeise? | nein | آیا رضا دسر برمی‌دارد؟ | Nein, er ist satt.
+? Zahlen sie getrennt? | nein | آیا جدا حساب می‌کنند؟ | Nein, sie zahlen zusammen.
+
+#shadow
+Haben Sie einen Tisch / für zwei Personen? | یک میز برای دو نفر دارید؟
+Was empfehlen / Sie? | چه پیشنهاد می‌کنید؟
+Als Vorspeise / nehme ich / die Suppe. | پیش‌غذا سوپ برمی‌دارم.
+Für mich bitte / Fisch mit Erdäpfeln. | برای من لطفاً ماهی با سیب‌زمینی.
+Die Suppe / schmeckt / sehr gut. | سوپ خیلی خوشمزه است.
+Nein, danke. / Ich bin / satt. | نه، ممنون. سیرم.
+Die Rechnung, / bitte! | صورت‌حساب، لطفاً!
+45 Euro. / Stimmt so. | چهل‌وپنج یورو. بقیه‌اش مال خودتان.
+
+#drill خوشمزه است | با کلمهٔ روی برچسب آبی بگو غذا برای چه کسی خوشمزه است یا نیست؛ علامت سؤال یعنی بپرس.
+= [mir] die Suppe > Die Suppe schmeckt mir. | سوپ برایم خوشمزه است.
+[dir?] der Fisch > Schmeckt dir der Fisch? | ماهی خوشمزه است؟
+[Ihnen?] das Schnitzel > Schmeckt Ihnen das Schnitzel? | شنیتسل خوشمزه است؟ (رسمی)
+[mir nicht] der Salat > Der Salat schmeckt mir nicht. | سالاد به نظرم خوشمزه نیست.
+[mir] die Nudeln > Die Nudeln schmecken mir. | ماکارونی برایم خوشمزه است.
+[ihm] der Kaiserschmarrn > Der Kaiserschmarrn schmeckt ihm. | کایزرشمارن برای او (مرد) خوشمزه است.
+[ihr] die Frittatensuppe > Die Frittatensuppe schmeckt ihr. | سوپ فریتاتن برای او (زن) خوشمزه است.
+[dir?] die Erdäpfel > Schmecken dir die Erdäpfel? | سیب‌زمینی‌ها خوشمزه است؟
+[mir sehr gut] das Essen > Das Essen schmeckt mir sehr gut. | غذا برایم خیلی خوشمزه است.
+[uns] der Kuchen > Der Kuchen schmeckt uns. | کیک برای ما خوشمزه است.
+[euch?] die Suppe > Schmeckt euch die Suppe? | سوپ برایتان خوشمزه است؟ (شما جمع)
+[mir nicht] der Kaffee > Der Kaffee schmeckt mir nicht. | قهوه به نظرم خوشمزه نیست.
+
+#drill سفارش | به سؤال گارسون جواب بده و غذای روی برچسب آبی را سفارش بده.
+= [der Fisch] Was möchten Sie? > Ich nehme den Fisch. | ماهی را برمی‌دارم.
+[die Suppe] Und als Vorspeise? > Als Vorspeise nehme ich die Suppe. | پیش‌غذا سوپ برمی‌دارم.
+[das Schnitzel] Und als Hauptspeise? > Als Hauptspeise nehme ich das Schnitzel. | غذای اصلی شنیتسل برمی‌دارم.
+[der Kaiserschmarrn] Und als Nachspeise? > Als Nachspeise nehme ich den Kaiserschmarrn. | دسر کایزرشمارن برمی‌دارم.
+[der Salat] Was nehmen Sie? > Ich nehme den Salat. | سالاد را برمی‌دارم.
+[das Menü] Was möchten Sie? > Ich nehme das Menü. | منوی روز را برمی‌دارم.
+[die Frittatensuppe] Und als Vorspeise? > Als Vorspeise nehme ich die Frittatensuppe. | پیش‌غذا سوپ فریتاتن برمی‌دارم.
+[der Fisch] Und als Hauptspeise? > Als Hauptspeise nehme ich den Fisch. | غذای اصلی ماهی برمی‌دارم.
+[der Apfelstrudel] Und als Nachspeise? > Als Nachspeise nehme ich den Apfelstrudel. | دسر اشترودل سیب برمی‌دارم.
+[die Nudeln] Was nehmen Sie? > Ich nehme die Nudeln. | ماکارونی را برمی‌دارم.
+[der Kuchen] Und als Nachspeise? > Als Nachspeise nehme ich den Kuchen. | دسر کیک برمی‌دارم.
+[das Hendl] Und als Hauptspeise? > Als Hauptspeise nehme ich das Hendl. | غذای اصلی مرغ برمی‌دارم.
+
+#drill جواب گارسون | به سؤال گارسون با کلمه‌های روی برچسب آبی جواب بده.
+= [zwei] Für wie viele Personen? > Für zwei Personen, bitte. | برای دو نفر، لطفاً.
+[nein] Haben Sie reserviert? > Nein, wir haben nicht reserviert. | نه، رزرو نکرده‌ایم.
+[ja] Haben Sie reserviert? > Ja, wir haben reserviert. | بله، رزرو کرده‌ایم.
+[ja, sehr gut] Schmeckt es Ihnen? > Ja, danke, es schmeckt sehr gut. | بله، ممنون، خیلی خوشمزه است.
+[nein, satt] Möchten Sie noch eine Nachspeise? > Nein, danke, ich bin satt. | نه، ممنون، سیرم.
+[zusammen] Zusammen oder getrennt? > Zusammen, bitte. | با هم، لطفاً.
+[getrennt] Zusammen oder getrennt? > Getrennt, bitte. | جدا، لطفاً.
+[Wasser] Was möchten Sie trinken? > Ein Glas Wasser, bitte. | یک لیوان آب، لطفاً.
+[ja] Möchten Sie jetzt bestellen? > Ja, wir möchten jetzt bestellen. | بله، می‌خواهیم الان سفارش بدهیم.
+[nein, noch nicht] Möchten Sie jetzt bestellen? > Nein, noch nicht, bitte. | نه، هنوز نه، لطفاً.
+[vier] Für wie viele Personen? > Für vier Personen, bitte. | برای چهار نفر، لطفاً.
+[Orangensaft] Was möchten Sie trinken? > Einen Orangensaft, bitte. | یک آب پرتقال، لطفاً.
+
+#qa
+Für wie viele Personen ist der Tisch? | میز برای چند نفر است؟ > Der Tisch ist für zwei Personen. | برای دو نفر.
+Welcher Tisch ist frei? | کدام میز خالی است؟ > Der Tisch am Fenster ist frei. | میز کنار پنجره.
+Was empfiehlt der Kellner? | گارسون چه پیشنهاد می‌کند؟ > Er empfiehlt das Menü. | منوی روز را پیشنهاد می‌کند.
+Was bestellt Reza? | رضا چه سفارش می‌دهد؟ > Er bestellt die Suppe und Fisch mit Erdäpfeln. | سوپ و ماهی با سیب‌زمینی.
+Welche Getränke bestellen sie? | چه نوشیدنی‌هایی سفارش می‌دهند؟ > Sie bestellen Wasser und Orangensaft. | آب و آب پرتقال.
+Warum nimmt Reza keine Nachspeise? | چرا رضا دسر نمی‌خورد؟ > Er ist satt. | سیر است.
+Was kostet das Essen? | غذا چقدر می‌شود؟ > Es kostet 42 Euro 50. | چهل‌ودو یورو و پنجاه.
+* Gehst du oft ins Gasthaus? | زیاد رستوران می‌روی؟ > Nein, ich koche lieber zu Hause. | نه، ترجیح می‌دهم در خانه آشپزی کنم.
+* Was bestellst du gern? | معمولاً چه سفارش می‌دهی؟ > Ich bestelle gern Fisch. | معمولاً ماهی سفارش می‌دهم.
+* Gibst du Trinkgeld? | انعام می‌دهی؟ > Ja, ich gebe immer Trinkgeld. | بله، همیشه انعام می‌دهم.
+
+#translate
+یک میز برای دو نفر دارید؟ > Haben Sie einen Tisch für zwei Personen?
+منو را لطفاً. > Die Speisekarte, bitte.
+چه پیشنهاد می‌کنید؟ > Was empfehlen Sie?
+پیش‌غذا سوپ برمی‌دارم. > Als Vorspeise nehme ich die Suppe. || Als Vorspeise nehme ich eine Suppe.
+غذای اصلی ماهی را برمی‌دارم. > Als Hauptspeise nehme ich den Fisch.
+نوش جان! (پیش از غذا) > Guten Appetit!
+خوشمزه است؟ (رسمی) > Schmeckt es Ihnen?
+سوپ خیلی خوشمزه است. > Die Suppe schmeckt sehr gut.
+سیرم. > Ich bin satt.
+صورت‌حساب، لطفاً. > Die Rechnung, bitte. || Zahlen, bitte.
+جدا حساب می‌کنیم. > Wir zahlen getrennt. || Getrennt, bitte.
+بقیه‌اش مال خودتان. > Stimmt so.
+یک میز رزرو کرده‌ایم. > Wir haben einen Tisch reserviert.
+این میز پر است. > Der Tisch ist besetzt.
+می‌خواهیم سفارش بدهیم. > Wir möchten bestellen.
+گارسون کجاست؟ > Wo ist der Kellner?
+این رستوران خیلی خوب است. > Das Gasthaus ist sehr gut.
+چه نوشیدنی‌هایی دارید؟ > Welche Getränke haben Sie?
