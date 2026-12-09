@@ -64,13 +64,13 @@ Ich komme / aus dem Iran. | من اهل ایرانم.
 13. Kleidung kaufen — Ich suche …، Welche Größe?، anprobieren، zu lang / zu eng، steht dir gut، Ich nehme ihn / sie / es
 14. Was isst du gern? — gern / lieber / am liebsten، mögen + kein، وعده‌های غذا، Mahlzeit!
 15. Im Gasthaus — رزرو میز، Was empfehlen Sie?، Als Vorspeise nehme ich …، schmecken + Dativ، Zahlen, bitte! Stimmt so (انعام)
+16. Was machst du in deiner Freizeit? — gern، چند بار (zweimal in der Woche, jeden Tag, selten, nie)، Hast du Lust auf …?، Gehen wir … tanzen?، sich interessieren für، Das macht Spaß / Das finde ich langweilig
+17. Ich lade dich ein! — einladen (جداشدنی)، für/ohne + Akkusativ، zu meiner Party / zum Essen، Soll ich etwas mitbringen?، Alles Gute zum Geburtstag، Gratuliere!
+18. Im Büro — Darf ich …?، man darf / man darf nicht، امری با du (Hilf mir! Gib mir … Schick mir … Komm mit!)
+19. Am Telefon — معرفی پشت تلفن، Kann ich mit … sprechen?، Ich verbinde Sie، Kann ich etwas ausrichten?، Er soll mich zurückrufen، هجی کردن و گفتن شماره، Tut mir leid, ich habe Sie nicht verstanden
+20. Jahreszeiten und Wetter — Es regnet / schneit / ist windig، Es hat 25 Grad (اتریشی)، im Winter / im Juli، Am Wochenende soll es schneien، an den See / ans Meer
 
 ## برنامهٔ ادامهٔ A1 (پیش‌نویس)
-16. Freizeit — Hast du Lust auf …?، چند بار در هفته
-17. Einladung — Ich lade dich ein، تولد، für/ohne
-18. Im Büro — dürfen، Darf ich …?، امری با du
-19. Telefonieren — Kann ich mit … sprechen?، پیام گذاشتن، هجی کردن
-20. Jahreszeiten und Wetter — ماه‌ها و فصل‌ها، im Winter، es schneit
 21. Fahrkarten und Züge — einfach / hin und zurück، Wann fährt …?، Gleis
 22. Im Hotel — reserviert، Gibt es …؟، ساعت صبحانه
 23. Wo steht der Tisch? — in/auf/unter/neben + Dativ برای جای اشیا

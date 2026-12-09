@@ -24,7 +24,7 @@ das Gramm | گرم
 die Flasche | بطری | Flaschen
 das Stück | عدد، تکه
 brauchen | لازم داشتن | brauche brauchst braucht
-geben | دادن | gebe gibst gibt
+geben | دادن | gebe gibst gibt gib
 sagen | گفتن | sage sagst sagt
 teuer | گران
 billig | ارزان

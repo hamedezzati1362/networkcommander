@@ -1,0 +1,141 @@
+#lesson A1-18
+#title Im Büro | در اداره
+#pattern Darf ich das Fenster öffnen? ‖ Hier darf man nicht rauchen. ‖ Hilf mir bitte! ‖ Schick mir bitte die E-Mail. ‖ Warte, ich komme!
+#why برای اجازه گرفتن «اجازه دارم …؟» می‌پرسی و مصدر را آخر جمله می‌گذاری. ‖ Darf ich das Fenster öffnen? ‖ Darf ich am Freitag früher gehen? ‖ Darf ich Ihr Handy benutzen?
+#why «آدم» در آلمانی یعنی «هر کسی»؛ با آن قانون‌ها را می‌گویی: کجا مجاز است و کجا نه. ‖ Hier darf man nicht rauchen. ‖ Auf dem Balkon darf man rauchen. ‖ Darf man im Büro essen?
+#why وقتی از دوستت چیزی می‌خواهی، «تو» را حذف می‌کنی و فعل را بدون پایانه اول جمله می‌گذاری. ‖ Du schickst mir die E-Mail. ‖ Schick mir bitte die E-Mail! ‖ Mach eine Pause!
+#why بعضی فعل‌ها در امر همان تغییر صدای «تو» را نگه می‌دارند. ‖ Du hilfst mir. ‖ Hilf mir bitte! ‖ Gib mir das Papier! ‖ Nimm den Schlüssel!
+#why در فعل‌های جداشدنی، تکهٔ اول باز هم به آخر می‌رود. ‖ Komm mit! ‖ Ruf mich an! ‖ Bring bitte einen Saft mit!
+
+#words
+dürfen | اجازه داشتن | darf darfst dürft
+das Büro | دفتر، اداره
+der Chef | رئیس | Chefin
+die Besprechung | جلسه
+der Drucker | چاپگر، پرینتر
+drucken | چاپ کردن | drucke druckst druckt
+das Papier | کاغذ
+die E-Mail | ایمیل | E-Mails
+schicken | فرستادن | schicke schickst schickt schick geschickt
+schreiben | نوشتن | schreibe schreibst schreibt schreib geschrieben
+öffnen | باز کردن | öffne öffnest öffnet
+schließen | بستن | schließe schließt schließ
+das Passwort | رمز عبور
+das Handy | تلفن همراه | Handys
+benutzen | استفاده کردن | benutze benutzt
+die Pause | استراحت، وقت استراحت
+rauchen | سیگار کشیدن | rauche rauchst raucht
+erklären | توضیح دادن | erkläre erklärst erklärt erklär
+der Schlüssel | کلید
+warten | صبر کردن، منتظر ماندن | warte wartest wartet
+leise | آهسته، کم‌صدا
+
+#story Ein Montag im Büro | یک دوشنبه در دفتر
+#cast Carmen f ‖ Reza m ‖ Thomas m
+Carmen: Reza, hilf mir bitte! Der Drucker druckt nicht. | رضا، کمکم کن! پرینتر چاپ نمی‌کند.
+Reza: Warte, ich komme. Ah, der Drucker hat kein Papier. | صبر کن، آمدم. آهان، پرینتر کاغذ ندارد.
+Reza: Gib mir bitte das Papier dort. | لطفاً آن کاغذ را به من بده.
+Carmen: Hier, bitte. Danke! Jetzt druckt er wieder. | بفرما. ممنون! حالا دوباره چاپ می‌کند.
+Thomas: Guten Morgen! Um zehn haben wir eine Besprechung. | صبح بخیر! ساعت ده جلسه داریم.
+Reza: Thomas, darf ich am Freitag früher gehen? Ich habe einen Termin beim Arzt. | توماس، اجازه هست جمعه زودتر بروم؟ وقت دکتر دارم.
+Thomas: Ja, natürlich darfst du früher gehen. | بله، البته که می‌توانی زودتر بروی.
+Carmen: Darf ich das Fenster öffnen? Es ist so warm hier. | اجازه هست پنجره را باز کنم؟ اینجا خیلی گرم است.
+Thomas: Ja, aber bitte schließ es vor der Besprechung. | بله، ولی لطفاً پیش از جلسه ببندش.
+Thomas: In der Besprechung bitte keine Handys! Dort darf man nicht telefonieren. | در جلسه لطفاً تلفن همراه نه! آنجا نباید تلفن زد.
+Carmen: Reza, schick mir bitte die E-Mail von Thomas. | رضا، لطفاً ایمیلِ توماس را برایم بفرست.
+Reza: Okay, ich schicke sie dir jetzt. | باشه، الان برایت می‌فرستمش.
+Carmen: Und wie ist das Passwort für den Drucker? Erklär mir das bitte. | رمز پرینتر چیست؟ لطفاً برایم توضیح بده.
+Reza: Das Passwort darf ich dir nicht sagen. Nur der Chef hat das Passwort. | رمز را اجازه ندارم بگویم. فقط رئیس رمز را دارد.
+Carmen: Darf man im Büro rauchen? | در دفتر می‌شود سیگار کشید؟
+Reza: Nein, im Büro darf man nicht rauchen. Mach eine Pause und geh auf den Balkon. | نه، در دفتر نباید سیگار کشید. یک استراحت کن و برو روی بالکن.
+Carmen: Gute Idee! Komm mit! | فکر خوبی است! تو هم بیا!
+Reza: Nein, danke. Ich rauche nicht. Und sprich bitte leise! Thomas telefoniert. | نه، ممنون. من سیگار نمی‌کشم. لطفاً آهسته حرف بزن! توماس دارد تلفن می‌زند.
+? Hat der Drucker Papier? | nein | آیا پرینتر کاغذ دارد؟ | Nein, der Drucker hat kein Papier.
+? Darf Reza am Freitag früher gehen? | ja | آیا رضا اجازه دارد جمعه زودتر برود؟ | Ja, er darf am Freitag früher gehen.
+? Hat Reza am Freitag einen Termin beim Arzt? | ja | آیا رضا جمعه وقت دکتر دارد؟ | Ja, er hat einen Termin beim Arzt.
+? Darf man in der Besprechung telefonieren? | nein | آیا در جلسه می‌شود تلفن زد؟ | Nein, in der Besprechung darf man nicht telefonieren.
+? Sagt Reza Carmen das Passwort? | nein | آیا رضا رمز را به کارمن می‌گوید؟ | Nein, er sagt ihr das Passwort nicht.
+? Darf man im Büro rauchen? | nein | آیا در دفتر می‌شود سیگار کشید؟ | Nein, im Büro darf man nicht rauchen.
+
+#shadow
+Darf ich / das Fenster öffnen? | اجازه هست پنجره را باز کنم؟
+Darf ich am Freitag / früher gehen? | اجازه هست جمعه زودتر بروم؟
+Hier darf man / nicht rauchen. | اینجا نباید سیگار کشید.
+Hilf mir / bitte! | لطفاً کمکم کن!
+Gib mir bitte / das Papier. | لطفاً کاغذ را به من بده.
+Schick mir bitte / die E-Mail. | لطفاً ایمیل را برایم بفرست.
+Warte, / ich komme! | صبر کن، آمدم!
+
+#drill اجازه بگیر | با کاری که روی برچسب آبی آمده مؤدبانه اجازه بگیر.
+= [öffnen] das Fenster > Darf ich das Fenster öffnen? | اجازه هست پنجره را باز کنم؟
+[schließen] das Fenster > Darf ich das Fenster schließen? | اجازه هست پنجره را ببندم؟
+[benutzen] Ihr Handy > Darf ich Ihr Handy benutzen? | اجازه هست از تلفن همراهتان استفاده کنم؟
+[gehen] am Freitag früher > Darf ich am Freitag früher gehen? | اجازه هست جمعه زودتر بروم؟
+[machen] eine Pause > Darf ich eine Pause machen? | اجازه هست استراحت کنم؟
+[benutzen] den Drucker > Darf ich den Drucker benutzen? | اجازه هست از پرینتر استفاده کنم؟
+[rauchen] hier > Darf ich hier rauchen? | اجازه هست اینجا سیگار بکشم؟
+[telefonieren] kurz > Darf ich kurz telefonieren? | اجازه هست یک لحظه تلفن بزنم؟
+[nehmen] den Stuhl > Darf ich den Stuhl nehmen? | اجازه هست این صندلی را بردارم؟
+[helfen] Ihnen > Darf ich Ihnen helfen? | اجازه هست کمکتان کنم؟
+[schicken] Ihnen eine E-Mail > Darf ich Ihnen eine E-Mail schicken? | اجازه هست برایتان ایمیل بفرستم؟
+[essen] im Büro > Darf ich im Büro essen? | اجازه هست در دفتر غذا بخورم؟
+
+#drill مجاز است؟ | بگو این کار مجاز است یا نه؛ «بله» یعنی مجاز است، «نه» یعنی ممنوع و علامت سؤال یعنی بپرس.
+= [nein] im Büro rauchen > Im Büro darf man nicht rauchen. | در دفتر نباید سیگار کشید.
+[ja] auf dem Balkon rauchen > Auf dem Balkon darf man rauchen. | روی بالکن می‌شود سیگار کشید.
+[nein] in der Besprechung telefonieren > In der Besprechung darf man nicht telefonieren. | در جلسه نباید تلفن زد.
+[ja] in der Küche essen > In der Küche darf man essen. | در آشپزخانه می‌شود غذا خورد.
+[nein] im Museum fotografieren > Im Museum darf man nicht fotografieren. | در موزه نباید عکس گرفت.
+[ja] im Park Rad fahren > Im Park darf man Rad fahren. | در پارک می‌شود دوچرخه‌سواری کرد.
+[nein] in der U-Bahn essen > In der U-Bahn darf man nicht essen. | در مترو نباید غذا خورد.
+[ja] im Büro leise Musik hören > Im Büro darf man leise Musik hören. | در دفتر می‌شود آهسته موسیقی گوش داد.
+[nein] im Kino laut sprechen > Im Kino darf man nicht laut sprechen. | در سینما نباید بلند حرف زد.
+[?] hier rauchen > Darf man hier rauchen? | اینجا می‌شود سیگار کشید؟
+[?] im Büro essen > Darf man im Büro essen? | در دفتر می‌شود غذا خورد؟
+[nein] das Passwort sagen > Das Passwort darf man nicht sagen. | رمز را نباید گفت.
+[ja] am Freitag früher gehen > Am Freitag darf man früher gehen. | جمعه‌ها می‌شود زودتر رفت.
+
+#drill از دوستت بخواه | جمله را به خواهش تبدیل کن: «تو» را حذف کن و فعل را اول جمله بگو.
+= [bitte] Du hilfst mir. > Hilf mir bitte! | لطفاً کمکم کن!
+[bitte] Du schickst mir die E-Mail. > Schick mir bitte die E-Mail! | لطفاً ایمیل را برایم بفرست!
+[bitte] Du gibst mir das Papier. > Gib mir bitte das Papier! | لطفاً کاغذ را به من بده!
+[bitte] Du wartest hier. > Warte bitte hier! | لطفاً اینجا صبر کن!
+[bitte] Du öffnest das Fenster. > Öffne bitte das Fenster! | لطفاً پنجره را باز کن!
+[jetzt] Du machst eine Pause. > Mach jetzt eine Pause! | حالا یک استراحت کن!
+[mit] Du kommst mit. > Komm mit! | بیا با ما!
+[bitte] Du nimmst den Schlüssel. > Nimm bitte den Schlüssel! | لطفاً کلید را بردار!
+[bitte] Du erklärst mir das. > Erklär mir das bitte! | لطفاً این را برایم توضیح بده!
+[morgen] Du schreibst mir eine E-Mail. > Schreib mir morgen eine E-Mail! | فردا برایم ایمیل بنویس!
+[am Abend] Du rufst mich an. > Ruf mich am Abend an! | عصر به من زنگ بزن!
+[bitte] Du sprichst leise. > Sprich bitte leise! | لطفاً آهسته حرف بزن!
+[jetzt] Du gehst nach Hause. > Geh jetzt nach Hause! | حالا برو خانه!
+[bitte] Du schließt das Fenster. > Schließ bitte das Fenster! | لطفاً پنجره را ببند!
+
+#qa
+Was ist das Problem mit dem Drucker? | مشکل پرینتر چیست؟ > Der Drucker hat kein Papier. | کاغذ ندارد.
+Warum will Reza am Freitag früher gehen? | چرا رضا می‌خواهد جمعه زودتر برود؟ > Er hat einen Termin beim Arzt. | وقت دکتر دارد.
+Wann ist die Besprechung? | جلسه کی است؟ > Die Besprechung ist um zehn. | ساعت ده.
+Was darf man in der Besprechung nicht machen? | در جلسه چه کاری نباید کرد؟ > Man darf nicht telefonieren. | نباید تلفن زد.
+Was soll Reza Carmen schicken? | رضا باید چه چیزی برای کارمن بفرستد؟ > Er soll ihr die E-Mail von Thomas schicken. | ایمیلِ توماس را.
+Wer hat das Passwort? | رمز دست کیست؟ > Nur der Chef hat das Passwort. | فقط دست رئیس.
+Wo darf man rauchen? | کجا می‌شود سیگار کشید؟ > Man darf auf dem Balkon rauchen. | روی بالکن.
+* Darf man in deinem Büro essen? | در دفتر شما می‌شود غذا خورد؟ > Ja, in der Küche darf man essen. | بله، در آشپزخانه می‌شود.
+* Wie viele E-Mails schreibst du am Tag? | روزی چند ایمیل می‌نویسی؟ > Ich schreibe am Tag zwanzig E-Mails. | روزی بیست ایمیل می‌نویسم.
+* Wann machst du eine Pause? | کی استراحت می‌کنی؟ > Ich mache um zwölf eine Pause. | ساعت دوازده استراحت می‌کنم.
+
+#translate
+اجازه هست پنجره را باز کنم؟ > Darf ich das Fenster öffnen?
+اینجا نباید سیگار کشید. > Hier darf man nicht rauchen.
+لطفاً کمکم کن! > Hilf mir bitte! || Bitte hilf mir!
+لطفاً ایمیل را برایم بفرست. > Schick mir bitte die E-Mail. || Schick mir die E-Mail, bitte.
+صبر کن! > Warte! || Warte bitte!
+ساعت ده جلسه داریم. > Um zehn haben wir eine Besprechung. || Wir haben um zehn eine Besprechung.
+پرینتر کاغذ ندارد. > Der Drucker hat kein Papier.
+رمز را ندارم. > Ich habe das Passwort nicht.
+کلید کجاست؟ > Wo ist der Schlüssel?
+رئیسم امروز در دفتر نیست. > Mein Chef ist heute nicht im Büro.
+لطفاً آهسته حرف بزن! > Sprich bitte leise! || Bitte sprich leise!
+لطفاً این را برایم توضیح بده! > Erklär mir das bitte!
+اجازه هست از پرینتر استفاده کنم؟ > Darf ich den Drucker benutzen?
+یک استراحت کن! > Mach eine Pause!
+باید این را چاپ کنم. > Ich muss das drucken.

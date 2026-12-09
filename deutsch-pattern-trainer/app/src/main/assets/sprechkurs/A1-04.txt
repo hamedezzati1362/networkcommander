@@ -12,8 +12,8 @@ können | توانستن | kann kannst
 müssen | مجبور بودن، باید | muss musst
 wollen | خواستن | will willst
 fahren | (با وسیلهٔ نقلیه) رفتن، راندن | fahre fährst fährt
-gehen | رفتن؛ (دستگاه) کار کردن | gehe gehst geht
-helfen | کمک کردن | helfe hilfst hilft
+gehen | رفتن؛ (دستگاه) کار کردن | gehe gehst geht geh
+helfen | کمک کردن | helfe hilfst hilft hilf
 kochen | پختن، آشپزی کردن | koche kochst kocht
 spielen | بازی کردن؛ نواختن | spiele spielst spielt
 reparieren | تعمیر کردن | repariere reparierst repariert

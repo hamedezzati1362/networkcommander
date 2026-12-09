@@ -1,0 +1,142 @@
+#lesson A1-17
+#title Ich lade dich ein! | دعوت
+#pattern Ich lade dich zu meiner Party ein. ‖ Danke für die Einladung! ‖ Soll ich etwas mitbringen? ‖ Alles Gute zum Geburtstag! ‖ Das Geschenk ist für dich. ‖ Einen Kaffee ohne Zucker, bitte.
+#why «دعوت کردن» فعل جداشدنی است: تکهٔ اولش به آخر جمله می‌رود و مهمان وسط جمله می‌نشیند. ‖ Ich lade dich ein. ‖ Ich lade dich zu meiner Party ein. ‖ Carmen lädt uns zum Essen ein.
+#why بعد از «برای» و «بدون» شکل مفعولی می‌آید: «تو» می‌شود «تو را» و مذکر عوض می‌شود. ‖ Das Geschenk ist für dich. ‖ Die Blumen sind für meinen Vater. ‖ Ich komme ohne meinen Bruder.
+#why «به» جشن یا مهمانی را با «به» و حرف تعریف مفعول‌به‌واسطه می‌گویی: مذکر و خنثی کوتاه می‌شوند، مؤنث عوض می‌شود. ‖ Kommst du zu meinem Geburtstag? ‖ Ich lade dich zum Essen ein. ‖ Kommst du zu meiner Party?
+#why برای تبریک تولد دو جملهٔ آماده هست؛ در اتریش «تبریک می‌گویم» هم زیاد شنیده می‌شود. ‖ Alles Gute zum Geburtstag! ‖ Herzlichen Glückwunsch zum Geburtstag! ‖ Gratuliere!
+#why «بیاورم؟» را با «باید» می‌پرسی؛ این سؤالِ مؤدبانهٔ مهمان است. ‖ Soll ich etwas mitbringen? ‖ Soll ich einen Kuchen mitbringen? ‖ Nein, du musst nichts mitbringen.
+
+#words
+einladen | دعوت کردن | lade lädst lädt eingeladen
+die Einladung | دعوت، دعوت‌نامه
+feiern | جشن گرفتن | feiere feierst feiert gefeiert
+das Fest | جشن
+das Geschenk | هدیه | Geschenke
+mitbringen | با خود آوردن | bringe bringst bringt bring mitgebracht
+die Blume | گل | Blumen
+der Wein | شراب
+der Saft | آب‌میوه
+der Zucker | شکر
+der Gast | مهمان | Gäste
+der Nachbar | همسایه | Nachbarin Nachbarn
+herzlich | صمیمانه | herzlichen
+der Glückwunsch | تبریک
+gratulieren | تبریک گفتن | gratuliere gratulierst gratuliert
+schenken | هدیه دادن | schenke schenkst schenkt geschenkt
+die Überraschung | غافلگیری، سورپرایز
+kennenlernen | آشنا شدن | kennen kenne kennst kennt kennenzulernen
+die Torte | کیک (خامه‌ای)
+der Garten | باغ، حیاط
+
+#story Carmen hat Geburtstag | تولد کارمن
+#cast Carmen f ‖ Reza m ‖ Lena f
+Carmen: Reza, am Samstag habe ich Geburtstag. Ich mache eine Party. | رضا، شنبه تولدم است. مهمانی می‌گیرم.
+Carmen: Ich lade dich ein. Hast du Zeit? | دعوتت می‌کنم. وقت داری؟
+Reza: Am Samstag? Ja, ich habe Zeit. Danke für die Einladung! | شنبه؟ آره، وقت دارم. ممنون برای دعوت!
+Reza: Wann fängt die Party an? | مهمانی کی شروع می‌شود؟
+Carmen: Um sieben. Wir feiern im Garten. Meine Nachbarin hat einen großen Garten. | ساعت هفت. در باغ جشن می‌گیریم. همسایه‌ام یک باغ بزرگ دارد.
+Reza: Super! Soll ich etwas mitbringen? | عالی! چیزی بیاورم؟
+Carmen: Du musst nichts mitbringen. Vielleicht einen Saft. | لازم نیست چیزی بیاوری. شاید یک آب‌میوه.
+Reza: Gut, ich bringe einen Saft mit. Wer kommt noch? | باشه، آب‌میوه می‌آورم. دیگر چه کسی می‌آید؟
+Carmen: Meine Kollegen, meine Nachbarn und Lena. Du kannst sie dann kennenlernen. | همکارانم، همسایه‌هایم و لنا. آن‌وقت می‌توانی با آن‌ها آشنا شوی.
+Reza: Hallo Carmen! Alles Gute zum Geburtstag! | سلام کارمن! تولدت مبارک!
+Reza: Die Blumen sind für dich. Und hier ist ein Geschenk. | این گل‌ها برای توست. این هم یک هدیه.
+Carmen: Oh, danke! Was ist das? Eine Überraschung? | وای، ممنون! این چیست؟ سورپرایز است؟
+Reza: Ja. Ein Buch über Spanien. | آره. یک کتاب دربارهٔ اسپانیا.
+Carmen: Toll! Danke schön! Reza, das ist Lena. | عالی! خیلی ممنون! رضا، این لناست.
+Lena: Hallo Reza! Freut mich, dich kennenzulernen. | سلام رضا! از آشنایی‌ات خوشحالم.
+Reza: Freut mich auch! | من هم خوشحالم!
+Lena: Herzlichen Glückwunsch, Carmen! Hier ist eine Torte für dich. Ich habe sie gemacht. | تبریک می‌گویم کارمن! این کیک برای توست. خودم درستش کرده‌ام.
+Carmen: Danke! Kommt, wir feiern! Wer möchte Wein? | ممنون! بیایید جشن بگیریم! چه کسی شراب می‌خواهد؟
+Reza: Für mich keinen Wein, bitte. Ich trinke Saft. | برای من شراب نه، لطفاً. آب‌میوه می‌خورم.
+? Hat Carmen am Samstag Geburtstag? | ja | آیا شنبه تولد کارمن است؟ | Ja, sie hat am Samstag Geburtstag.
+? Feiert Carmen in ihrer Wohnung? | nein | آیا کارمن در خانه‌اش جشن می‌گیرد؟ | Nein, sie feiert im Garten von ihrer Nachbarin.
+? Muss Reza etwas mitbringen? | nein | آیا رضا باید چیزی بیاورد؟ | Nein, er muss nichts mitbringen.
+? Bringt Reza Blumen mit? | ja | آیا رضا گل می‌آورد؟ | Ja, er bringt Blumen und ein Geschenk mit.
+? Schenkt Reza Carmen ein Buch? | ja | آیا رضا به کارمن کتاب هدیه می‌دهد؟ | Ja, er schenkt ihr ein Buch über Spanien.
+? Trinkt Reza Wein? | nein | آیا رضا شراب می‌نوشد؟ | Nein, er trinkt Saft.
+
+#shadow
+Ich lade dich / zu meiner Party ein. | تو را به مهمانی‌ام دعوت می‌کنم.
+Danke / für die Einladung! | ممنون برای دعوت!
+Soll ich / etwas mitbringen? | چیزی بیاورم؟
+Alles Gute / zum Geburtstag! | تولدت مبارک!
+Die Blumen / sind für dich. | این گل‌ها برای توست.
+Freut mich, / dich kennenzulernen. | از آشنایی‌ات خوشحالم.
+Für mich / keinen Wein, bitte. | برای من شراب نه، لطفاً.
+
+#drill دعوت کن | کسی را که روی برچسب آبی آمده به برنامه‌ای که نوشته شده دعوت کن.
+= [dich] zu meiner Party > Ich lade dich zu meiner Party ein. | تو را به مهمانی‌ام دعوت می‌کنم.
+[Sie] zu meinem Geburtstag > Ich lade Sie zu meinem Geburtstag ein. | شما را به تولدم دعوت می‌کنم.
+[euch] zum Essen > Ich lade euch zum Essen ein. | شما (جمع) را به غذا دعوت می‌کنم.
+[meine Nachbarn] zum Fest > Ich lade meine Nachbarn zum Fest ein. | همسایه‌هایم را به جشن دعوت می‌کنم.
+[mich?] zu deiner Party > Lädst du mich zu deiner Party ein? | مرا به مهمانی‌ات دعوت می‌کنی؟
+[Lena] zum Kaffee > Ich lade Lena zum Kaffee ein. | لنا را به قهوه دعوت می‌کنم.
+[uns] Carmen, zu ihrer Party > Carmen lädt uns zu ihrer Party ein. | کارمن ما را به مهمانی‌اش دعوت می‌کند.
+[meine Kollegen] zum Mittagessen > Ich lade meine Kollegen zum Mittagessen ein. | همکارانم را به ناهار دعوت می‌کنم.
+[ihn] zum Konzert > Ich lade ihn zum Konzert ein. | او (مرد) را به کنسرت دعوت می‌کنم.
+[dich] ins Kino > Ich lade dich ins Kino ein. | تو را به سینما دعوت می‌کنم.
+[alle Gäste] in den Garten > Ich lade alle Gäste in den Garten ein. | همهٔ مهمان‌ها را به باغ دعوت می‌کنم.
+[meine Familie] zum Abendessen > Ich lade meine Familie zum Abendessen ein. | خانواده‌ام را به شام دعوت می‌کنم.
+[dich] auf einen Kaffee > Ich lade dich auf einen Kaffee ein. | یک قهوه مهمان من باش.
+
+#drill برای و بدون | با کلمه‌های روی برچسب آبی جمله بساز: چیزی برای کسی است، یا چیزی را بدون چیز دیگری می‌خواهی.
+= [für, du] das Geschenk > Das Geschenk ist für dich. | این هدیه برای توست.
+[für, er] die Blumen > Die Blumen sind für ihn. | این گل‌ها برای اوست (مرد).
+[für, sie] die Torte > Die Torte ist für sie. | این کیک برای اوست (زن).
+[für, wir] der Kuchen > Der Kuchen ist für uns. | این کیک برای ماست.
+[für, Sie] der Wein > Der Wein ist für Sie. | این شراب برای شماست.
+[ohne, Zucker] einen Kaffee > Einen Kaffee ohne Zucker, bitte. | یک قهوه بدون شکر، لطفاً.
+[ohne, Milch] einen Tee > Einen Tee ohne Milch, bitte. | یک چای بدون شیر، لطفاً.
+[ohne, Fleisch] eine Suppe > Eine Suppe ohne Fleisch, bitte. | یک سوپ بدون گوشت، لطفاً.
+[ohne, mein Bruder] Ich komme. > Ich komme ohne meinen Bruder. | بدون برادرم می‌آیم.
+[für, mein Vater] das Buch > Das Buch ist für meinen Vater. | این کتاب برای پدرم است.
+[für, meine Mutter] die Blumen > Die Blumen sind für meine Mutter. | این گل‌ها برای مادرم است.
+[ohne, unsere Kinder] Wir kommen. > Wir kommen ohne unsere Kinder. | بدون بچه‌هایمان می‌آییم.
+[für, ihr] der Saft > Der Saft ist für euch. | این آب‌میوه برای شماست (جمع).
+
+#drill تبریک و تشکر | به جمله جواب بده؛ کلمهٔ روی برچسب آبی راهنمای توست.
+= [danke] Ich lade dich zu meiner Party ein. > Danke für die Einladung! | ممنون برای دعوت!
+[alles Gute] Ich habe heute Geburtstag. > Alles Gute zum Geburtstag! | تولدت مبارک!
+[herzlich] Ich habe heute Geburtstag. > Herzlichen Glückwunsch zum Geburtstag! | تولدت را صمیمانه تبریک می‌گویم!
+[mitbringen?] Ich mache am Samstag eine Party. > Super! Soll ich etwas mitbringen? | عالی! چیزی بیاورم؟
+[nichts] Soll ich etwas mitbringen? > Nein, du musst nichts mitbringen. | نه، لازم نیست چیزی بیاوری.
+[Saft] Soll ich etwas mitbringen? > Ja, bring bitte einen Saft mit. | آره، لطفاً یک آب‌میوه بیاور.
+[ja, gern] Kommst du zu meiner Party? > Ja, gern! Ich komme. | آره، با کمال میل! می‌آیم.
+[nein, leider] Kommst du zu meiner Party? > Nein, leider kann ich nicht kommen. | نه، متأسفانه نمی‌توانم بیایم.
+[danke, Überraschung] Das Geschenk ist für dich. > Oh, danke! Das ist eine schöne Überraschung! | وای، ممنون! چه سورپرایز قشنگی!
+[Nachbarin] Wer ist das? > Das ist Lena, meine Nachbarin. | این لناست، همسایه‌ام.
+[kennenlernen] Das ist Lena. > Freut mich, dich kennenzulernen! | از آشنایی‌ات خوشحالم!
+[feiern] Was machst du am Samstag? > Am Samstag feiere ich meinen Geburtstag. | شنبه تولدم را جشن می‌گیرم.
+[schenken, Buch] Was schenkst du Carmen? > Ich schenke ihr ein Buch. | به او یک کتاب هدیه می‌دهم.
+
+#qa
+Wann hat Carmen Geburtstag? | تولد کارمن کی است؟ > Sie hat am Samstag Geburtstag. | شنبه.
+Wann fängt die Party an? | مهمانی کی شروع می‌شود؟ > Die Party fängt um sieben an. | ساعت هفت.
+Wo feiert Carmen? | کارمن کجا جشن می‌گیرد؟ > Sie feiert im Garten von ihrer Nachbarin. | در باغ همسایه‌اش.
+Was bringt Reza mit? | رضا چه می‌آورد؟ > Er bringt Blumen und ein Geschenk mit. | گل و یک هدیه.
+Was schenkt Reza Carmen? | رضا به کارمن چه هدیه می‌دهد؟ > Er schenkt ihr ein Buch über Spanien. | یک کتاب دربارهٔ اسپانیا.
+Wen lernt Reza auf der Party kennen? | رضا در مهمانی با چه کسی آشنا می‌شود؟ > Er lernt Lena kennen. | با لنا.
+Was hat Lena gemacht? | لنا چه درست کرده است؟ > Sie hat eine Torte gemacht. | یک کیک درست کرده است.
+* Wie feierst du deinen Geburtstag? | تولدت را چطور جشن می‌گیری؟ > Ich feiere mit meiner Familie. | با خانواده‌ام جشن می‌گیرم.
+* Was schenkst du deiner Mutter zum Geburtstag? | برای تولد مادرت چه هدیه می‌دهی؟ > Ich schenke ihr Blumen. | به او گل هدیه می‌دهم.
+* Trinkst du Kaffee mit Zucker? | قهوه را با شکر می‌خوری؟ > Nein, ich trinke Kaffee ohne Zucker. | نه، قهوه را بدون شکر می‌خورم.
+
+#translate
+تو را به مهمانی‌ام دعوت می‌کنم. > Ich lade dich zu meiner Party ein.
+ممنون برای دعوت! > Danke für die Einladung!
+چیزی بیاورم؟ > Soll ich etwas mitbringen?
+تولدت مبارک! > Alles Gute zum Geburtstag! || Herzlichen Glückwunsch zum Geburtstag!
+این هدیه برای توست. > Das Geschenk ist für dich.
+یک قهوه بدون شکر، لطفاً. > Einen Kaffee ohne Zucker, bitte.
+جشن کی شروع می‌شود؟ > Wann fängt das Fest an? || Wann fängt die Party an?
+در باغ جشن می‌گیریم. > Wir feiern im Garten.
+چند مهمان می‌آیند؟ > Wie viele Gäste kommen?
+همسایه‌ام هم می‌آید. > Meine Nachbarin kommt auch. || Mein Nachbar kommt auch.
+برای من شراب نه، لطفاً. > Für mich keinen Wein, bitte.
+تبریک می‌گویم! > Ich gratuliere dir! || Gratuliere!
+چه سورپرایز قشنگی! > Was für eine schöne Überraschung!
+این گل‌ها برای مادرم است. > Die Blumen sind für meine Mutter.
+می‌خواهم با او آشنا شوم. > Ich möchte sie kennenlernen. || Ich möchte ihn kennenlernen.
+یک کیک برایت آورده‌ام. > Ich habe eine Torte für dich mitgebracht.

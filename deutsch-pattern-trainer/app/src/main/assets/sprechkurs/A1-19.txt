@@ -1,0 +1,147 @@
+#lesson A1-19
+#title Am Telefon | پشت تلفن
+#pattern Kann ich bitte mit Herrn Wagner sprechen? ‖ Einen Moment, bitte. Ich verbinde Sie. ‖ Kann ich etwas ausrichten? ‖ Er soll mich bitte zurückrufen. ‖ Können Sie das bitte buchstabieren? ‖ Tut mir leid, ich habe Sie nicht verstanden.
+#why برای خواهش مؤدبانه «می‌توانید …؟» می‌پرسی و مصدر را آخر جمله می‌گذاری. ‖ Können Sie das bitte wiederholen? ‖ Können Sie bitte langsamer sprechen? ‖ Können Sie mich bitte zurückrufen?
+#why برای رساندن پیغام می‌گویی «او باید …»؛ این همان فعلِ توصیه در درس دکتر است. ‖ Er soll mich bitte zurückrufen. ‖ Sie soll mir eine E-Mail schicken. ‖ Herr Wagner soll mich heute anrufen.
+#why پشت تلفن اول نام شرکت یا نام خانوادگی‌ات را می‌گویی؛ «سلام» تنها کافی نیست. ‖ Firma Wagner, Novak, guten Tag! ‖ Hier spricht Reza Ahmadi. ‖ Grüß Gott, hier ist Ahmadi.
+#why وقتی چیزی را نفهمیدی، نترس: این سه جمله همیشه نجاتت می‌دهند. ‖ Tut mir leid, ich habe Sie nicht verstanden. ‖ Können Sie das bitte wiederholen? ‖ Langsamer, bitte.
+#why اسم را حرف‌به‌حرف هجی می‌کنی؛ شماره را دوتا دوتا یا رقم‌به‌رقم می‌گویند. ‖ A-H-M-A-D-I. ‖ Null sechs sechs vier, drei acht eins, fünf zwei, sieben null.
+
+#words
+das Telefon | تلفن
+die Nummer | شماره | Nummern
+die Telefonnummer | شمارهٔ تلفن
+die Durchwahl | شمارهٔ داخلی
+der Anruf | تماس تلفنی | Anrufe
+der Name | نام | Namen
+der Moment | لحظه
+verbinden | وصل کردن | verbinde verbindest verbindet verbunden
+ausrichten | (پیغام) رساندن | richte richtest richtet
+die Nachricht | پیغام، پیام | Nachrichten
+zurückrufen | دوباره زنگ زدن، جواب تماس را دادن | zurück
+erreichen | (به کسی) دسترسی پیدا کردن | erreiche erreichst erreicht
+buchstabieren | هجی کردن | buchstabiere buchstabierst buchstabiert
+wiederholen | تکرار کردن | wiederhole wiederholst wiederholt
+verstehen | فهمیدن | verstehe verstehst versteht verstanden
+langsam | آهسته، کُند
+fragen | پرسیدن | frage fragst fragt gefragt
+die Frage | سؤال
+falsch | غلط، اشتباه
+dringend | فوری
+leid tun | متأسف بودن | leid
+
+#story Ein Anruf | یک تماس تلفنی
+#cast Frau Novak f ‖ Reza m ‖ Herr Wagner m
+Frau Novak: Firma Wagner, Julia Novak, guten Tag! | شرکت واگنر، یولیا نواک، روز بخیر!
+Reza: Grüß Gott, hier spricht Reza Ahmadi. Kann ich bitte mit Herrn Wagner sprechen? | سلام، رضا احمدی هستم. می‌توانم با آقای واگنر صحبت کنم؟
+Frau Novak: Einen Moment, bitte. Ich verbinde Sie. | یک لحظه، لطفاً. وصلتان می‌کنم.
+Frau Novak: Tut mir leid, Herr Wagner ist in einer Besprechung. | متأسفم، آقای واگنر در جلسه است.
+Frau Novak: Kann ich etwas ausrichten? | پیغامی دارید برسانم؟
+Reza: Ja, bitte. Er soll mich zurückrufen. Es ist dringend. | بله، لطفاً. به من زنگ بزند. فوری است.
+Frau Novak: Wie ist Ihr Name, bitte? | اسمتان چیست، لطفاً؟
+Reza: Ahmadi. | احمدی.
+Frau Novak: Können Sie das bitte buchstabieren? | می‌شود لطفاً هجی کنید؟
+Reza: A-H-M-A-D-I. | آ-ها-اِم-آ-د-ای.
+Frau Novak: Danke. Und wie ist Ihre Telefonnummer? | ممنون. شمارهٔ تلفنتان چند است؟
+Reza: 0664 381 52 70. | ۰۶۶۴ ۳۸۱ ۵۲ ۷۰.
+Frau Novak: Entschuldigung, ich habe Sie nicht verstanden. Können Sie das bitte wiederholen? Langsam, bitte. | ببخشید، متوجه نشدم. می‌شود لطفاً تکرار کنید؟ آهسته، لطفاً.
+Reza: Null sechs sechs vier, drei acht eins, fünf zwei, sieben null. | صفر شش شش چهار، سه هشت یک، پنج دو، هفت صفر.
+Frau Novak: Danke. Ich richte es Herrn Wagner aus. | ممنون. به آقای واگنر می‌گویم.
+Herr Wagner: Hallo, Herr Ahmadi? Hier ist Wagner. Sie haben angerufen? | الو، آقای احمدی؟ واگنر هستم. زنگ زده بودید؟
+Reza: Ja, danke für den Anruf! Ich habe eine Frage. | بله، ممنون که زنگ زدید! یک سؤال دارم.
+Herr Wagner: Bitte, fragen Sie! | بفرمایید، بپرسید!
+Reza: Ich erreiche Sie nie im Büro. Wie ist Ihre Durchwahl? | هیچ‌وقت در دفتر به شما دسترسی ندارم. شمارهٔ داخلی‌تان چند است؟
+Herr Wagner: Meine Durchwahl ist 25. Sie können mir auch eine Nachricht schreiben. | شمارهٔ داخلی من ۲۵ است. می‌توانید برایم پیام هم بنویسید.
+? Kann Reza mit Herrn Wagner sprechen? | nein | آیا رضا می‌تواند با آقای واگنر صحبت کند؟ | Nein, Herr Wagner ist in einer Besprechung.
+? Soll Herr Wagner Reza zurückrufen? | ja | آیا آقای واگنر باید به رضا زنگ بزند؟ | Ja, er soll ihn zurückrufen.
+? Buchstabiert Reza seinen Namen? | ja | آیا رضا اسمش را هجی می‌کند؟ | Ja, er buchstabiert seinen Namen.
+? Versteht Frau Novak die Nummer zuerst? | nein | آیا خانم نواک اول شماره را می‌فهمد؟ | Nein, sie versteht die Nummer zuerst nicht.
+? Ruft Herr Wagner zurück? | ja | آیا آقای واگنر زنگ می‌زند؟ | Ja, er ruft Reza zurück.
+? Ist die Durchwahl von Herrn Wagner 52? | nein | آیا شمارهٔ داخلی آقای واگنر ۵۲ است؟ | Nein, seine Durchwahl ist 25.
+
+#shadow
+Kann ich bitte / mit Herrn Wagner sprechen? | می‌توانم با آقای واگنر صحبت کنم؟
+Einen Moment, bitte. / Ich verbinde Sie. | یک لحظه، لطفاً. وصلتان می‌کنم.
+Kann ich / etwas ausrichten? | پیغامی دارید برسانم؟
+Er soll mich / bitte zurückrufen. | لطفاً به من زنگ بزند.
+Können Sie das / bitte buchstabieren? | می‌شود لطفاً هجی کنید؟
+Können Sie das / bitte wiederholen? | می‌شود لطفاً تکرار کنید؟
+Tut mir leid, / ich habe Sie nicht verstanden. | متأسفم، متوجه نشدم.
+Langsamer, / bitte. | آهسته‌تر، لطفاً.
+
+#drill خواهش پشت تلفن | با کاری که روی برچسب آبی آمده مؤدبانه خواهش کن؛ با «می‌توانید» شروع کن.
+= [wiederholen] das > Können Sie das bitte wiederholen? | می‌شود لطفاً تکرار کنید؟
+[buchstabieren] Ihren Namen > Können Sie bitte Ihren Namen buchstabieren? | می‌شود لطفاً اسمتان را هجی کنید؟
+[sprechen] langsamer > Können Sie bitte langsamer sprechen? | می‌شود لطفاً آهسته‌تر صحبت کنید؟
+[zurückrufen] mich > Können Sie mich bitte zurückrufen? | می‌شود لطفاً به من زنگ بزنید؟
+[verbinden] mich mit Frau Novak > Können Sie mich bitte mit Frau Novak verbinden? | می‌شود لطفاً مرا به خانم نواک وصل کنید؟
+[ausrichten] etwas > Können Sie bitte etwas ausrichten? | می‌شود لطفاً پیغامی برسانید؟
+[sagen] mir Ihre Telefonnummer > Können Sie mir bitte Ihre Telefonnummer sagen? | می‌شود لطفاً شماره تلفنتان را بگویید؟
+[schicken] mir eine E-Mail > Können Sie mir bitte eine E-Mail schicken? | می‌شود لطفاً برایم ایمیل بفرستید؟
+[wiederholen] die Nummer > Können Sie bitte die Nummer wiederholen? | می‌شود لطفاً شماره را تکرار کنید؟
+[sagen] mir Ihre Durchwahl > Können Sie mir bitte Ihre Durchwahl sagen? | می‌شود لطفاً شمارهٔ داخلی‌تان را بگویید؟
+[buchstabieren] die Straße > Können Sie bitte die Straße buchstabieren? | می‌شود لطفاً اسم خیابان را هجی کنید؟
+[sprechen] lauter > Können Sie bitte lauter sprechen? | می‌شود لطفاً بلندتر صحبت کنید؟
+[helfen] mir > Können Sie mir bitte helfen? | می‌شود لطفاً کمکم کنید؟
+
+#drill پیغام | پیغام را برسان: بگو کسی که روی برچسب آبی آمده باید چه کار کند.
+= [er] mich zurückrufen > Er soll mich bitte zurückrufen. | لطفاً به من زنگ بزند.
+[sie] mir eine E-Mail schicken > Sie soll mir bitte eine E-Mail schicken. | لطفاً برایم ایمیل بفرستد.
+[Herr Wagner] mich heute anrufen > Herr Wagner soll mich heute anrufen. | آقای واگنر امروز به من زنگ بزند.
+[Frau Novak] mir die Nummer sagen > Frau Novak soll mir die Nummer sagen. | خانم نواک شماره را به من بگوید.
+[er] morgen zurückrufen > Er soll morgen zurückrufen. | فردا زنگ بزند.
+[sie] mir eine Nachricht schreiben > Sie soll mir eine Nachricht schreiben. | برایم پیام بنویسد.
+[Thomas] um drei ins Büro kommen > Thomas soll um drei ins Büro kommen. | توماس ساعت سه به دفتر بیاید.
+[er] mir die Rechnung schicken > Er soll mir die Rechnung schicken. | صورت‌حساب را برایم بفرستد.
+[Lena] mich am Abend anrufen > Lena soll mich am Abend anrufen. | لنا عصر به من زنگ بزند.
+[Herr Wagner] nach der Besprechung zurückrufen > Herr Wagner soll nach der Besprechung zurückrufen. | آقای واگنر بعد از جلسه زنگ بزند.
+[sie] den Termin absagen > Sie soll den Termin absagen. | قرار را لغو کند.
+[er] mir seine Durchwahl geben > Er soll mir seine Durchwahl geben. | شمارهٔ داخلی‌اش را به من بدهد.
+
+#drill جواب تلفنی | به جملهٔ پشت تلفن جواب بده؛ کلمه‌های روی برچسب آبی راهنمای توست.
+= [Moment] Kann ich mit Herrn Wagner sprechen? > Einen Moment, bitte. Ich verbinde Sie. | یک لحظه، لطفاً. وصلتان می‌کنم.
+[leider, Besprechung] Kann ich mit Herrn Wagner sprechen? > Tut mir leid, er ist in einer Besprechung. | متأسفم، در جلسه است.
+[nicht verstanden] Meine Nummer ist 0664 381 52 70. > Entschuldigung, ich habe Sie nicht verstanden. | ببخشید، متوجه نشدم.
+[Ahmadi] Wie ist Ihr Name? > Mein Name ist Ahmadi. | اسمم احمدی است.
+[buchstabieren] Wie schreibt man das? > A-H-M-A-D-I. | آ-ها-اِم-آ-د-ای.
+[ja, zurückrufen] Kann ich etwas ausrichten? > Ja, bitte. Er soll mich zurückrufen. | بله، لطفاً. به من زنگ بزند.
+[nein, später] Kann ich etwas ausrichten? > Nein, danke. Ich rufe später wieder an. | نه، ممنون. بعداً دوباره زنگ می‌زنم.
+[falsch] Ist dort die Firma Wagner? > Nein, Sie sind falsch verbunden. | نه، اشتباه گرفته‌اید.
+[ja, dringend] Ist es dringend? > Ja, es ist sehr dringend. | بله، خیلی فوری است.
+[nein] Ist es dringend? > Nein, es ist nicht dringend. | نه، فوری نیست.
+[Telefonnummer] Wie kann er Sie erreichen? > Meine Telefonnummer ist 0664 381 52 70. | شمارهٔ تلفنم ۰۶۶۴ ۳۸۱ ۵۲ ۷۰ است.
+[25] Wie ist Ihre Durchwahl? > Meine Durchwahl ist 25. | شمارهٔ داخلی من ۲۵ است.
+[ja, Frage] Haben Sie eine Frage? > Ja, ich habe eine Frage. | بله، یک سؤال دارم.
+
+#qa
+Mit wem möchte Reza sprechen? | رضا می‌خواهد با چه کسی صحبت کند؟ > Er möchte mit Herrn Wagner sprechen. | با آقای واگنر.
+Warum kann Herr Wagner nicht sprechen? | چرا آقای واگنر نمی‌تواند صحبت کند؟ > Er ist in einer Besprechung. | در جلسه است.
+Was soll Frau Novak ausrichten? | خانم نواک چه پیغامی باید برساند؟ > Herr Wagner soll Reza zurückrufen. | آقای واگنر به رضا زنگ بزند.
+Was muss Reza buchstabieren? | رضا چه چیزی را باید هجی کند؟ > Er muss seinen Namen buchstabieren. | اسمش را.
+Warum muss Reza die Nummer wiederholen? | چرا رضا باید شماره را تکرار کند؟ > Frau Novak hat ihn nicht verstanden. | خانم نواک متوجه نشده است.
+Wie ist die Durchwahl von Herrn Wagner? | شمارهٔ داخلی آقای واگنر چند است؟ > Seine Durchwahl ist 25. | ۲۵.
+Warum fragt Reza nach der Durchwahl? | چرا رضا شمارهٔ داخلی را می‌پرسد؟ > Er erreicht Herrn Wagner nie im Büro. | هیچ‌وقت در دفتر به آقای واگنر دسترسی ندارد.
+* Telefonierst du gern auf Deutsch? | دوست داری به آلمانی تلفنی حرف بزنی؟ > Nein, am Telefon verstehe ich nicht alles. | نه، پشت تلفن همه چیز را نمی‌فهمم.
+* Rufst du deine Eltern oft an? | زیاد به پدر و مادرت زنگ می‌زنی؟ > Ja, ich rufe sie jeden Sonntag an. | بله، هر یکشنبه به آن‌ها زنگ می‌زنم.
+* Was sagst du am Telefon zuerst? | پشت تلفن اول چه می‌گویی؟ > Zuerst sage ich meinen Namen. | اول اسمم را می‌گویم.
+
+#translate
+می‌توانم با آقای واگنر صحبت کنم؟ > Kann ich bitte mit Herrn Wagner sprechen? || Kann ich mit Herrn Wagner sprechen?
+یک لحظه، لطفاً. > Einen Moment, bitte.
+متأسفم، او در جلسه است. > Tut mir leid, er ist in einer Besprechung.
+پیغامی دارید برسانم؟ > Kann ich etwas ausrichten?
+لطفاً به من زنگ بزند. > Er soll mich bitte zurückrufen. || Er soll mich zurückrufen.
+می‌شود لطفاً اسمتان را هجی کنید؟ > Können Sie bitte Ihren Namen buchstabieren? || Können Sie Ihren Namen bitte buchstabieren?
+متوجه نشدم. > Ich habe Sie nicht verstanden. || Ich habe das nicht verstanden.
+می‌شود لطفاً تکرار کنید؟ > Können Sie das bitte wiederholen?
+آهسته‌تر، لطفاً. > Langsamer, bitte. || Bitte langsamer.
+شمارهٔ تلفنتان چند است؟ > Wie ist Ihre Telefonnummer? || Wie ist Ihre Nummer?
+اشتباه گرفته‌اید. > Sie sind falsch verbunden.
+فوری است. > Es ist dringend.
+بعداً دوباره زنگ می‌زنم. > Ich rufe später wieder an.
+یک سؤال دارم. > Ich habe eine Frage.
+پشت تلفن کیست؟ > Wer ist am Telefon?
+ممنون برای تماستان! > Danke für Ihren Anruf! || Danke für den Anruf!
+برایتان پیغام دارم. > Ich habe eine Nachricht für Sie.
+به او دسترسی ندارم. > Ich erreiche ihn nicht.
+لطفاً آهسته صحبت کنید. > Bitte sprechen Sie langsam. || Sprechen Sie bitte langsam.

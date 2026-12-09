@@ -10,12 +10,12 @@
 #words
 möchten | میل داشتن، خواستن (مؤدبانه) | möchte möchtest
 hätte gern | … میل دارم (برای سفارش) | hätte
-nehmen | گرفتن، برداشتن | nehme nimmst nimmt
+nehmen | گرفتن، برداشتن | nehme nimmst nimmt nimm
 trinken | نوشیدن | trinke trinkst trinkt
 essen | خوردن | esse isst
 kosten | قیمت داشتن | kostet
 zahlen | پرداختن، حساب کردن | zahle zahlst zahlt
-machen | کردن؛ (در حساب) شدن | mache machst macht
+machen | کردن؛ (در حساب) شدن | mache machst macht mach
 stimmen | درست بودن | stimmt
 der Kaffee | قهوه
 die Melange | ملانژ (قهوه با شیر، به سبک وین)

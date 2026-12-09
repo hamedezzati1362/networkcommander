@@ -1,0 +1,146 @@
+#lesson A1-16
+#title Was machst du in deiner Freizeit? | وقت آزاد
+#pattern Was machst du in deiner Freizeit? ‖ Ich lese gern. ‖ Wie oft …? Zweimal in der Woche. ‖ Hast du Lust auf Tennis? ‖ Ich interessiere mich für Musik. ‖ Das macht Spaß! ‖ Das finde ich langweilig.
+#why وقتی کاری را دوست داری، فعل را عادی صرف می‌کنی و فقط «با میل» را بعدش می‌گذاری. ‖ Ich lese gern. ‖ Er tanzt gern. ‖ Wir spielen gern Tennis.
+#why «چند بار» را با عدد و «بار» می‌گویی و بعد بازه را: در هفته، در ماه، هر روز. ‖ Ich spiele zweimal in der Woche Tennis. ‖ Ich gehe einmal im Monat ins Kino. ‖ Ich lese jeden Tag.
+#why برای پیشنهاد می‌پرسی «حوصلهٔ … داری؟» و بعد اسم آن فعالیت را می‌آوری. ‖ Hast du Lust auf Kino? ‖ Hast du am Samstag Lust auf Tennis? ‖ Ja, gern!
+#why «علاقه داشتن» در آلمانی با «خودم را» گفته می‌شود و بعدش «برای» می‌آید. ‖ Ich interessiere mich für Musik. ‖ Interessierst du dich für Sport? ‖ Er interessiert sich für Fußball.
+#why برای بعضی کارها «رفتن» را با مصدر می‌گویی؛ مصدر به آخر جمله می‌رود. ‖ Ich gehe laufen. ‖ Ich gehe am Sonntag schwimmen. ‖ Gehen wir am Freitag tanzen?
+
+#words
+die Freizeit | وقت آزاد، اوقات فراغت
+das Hobby | سرگرمی | Hobbys
+lesen | خواندن | lese liest
+das Buch | کتاب | Bücher
+tanzen | رقصیدن | tanze tanzt
+singen | آواز خواندن | singe singst singt
+laufen | دویدن | laufe läufst läuft
+das Rad | دوچرخه
+der Sport | ورزش
+das Tennis | تنیس
+das Fitnessstudio | باشگاه بدنسازی
+der Park | پارک
+der Verein | باشگاه، انجمن
+interessieren | علاقه داشتن (به چیزی) | interessiere interessierst interessiert
+selten | به‌ندرت
+fotografieren | عکاسی کردن | fotografiere fotografierst fotografiert
+die Natur | طبیعت
+langweilig | خسته‌کننده
+interessant | جالب
+der Chor | گروه کُر
+der Spaß | کیف، لذت
+
+#story Am Freitag in der Firma | جمعه در شرکت
+#cast Thomas m ‖ Reza m
+Thomas: Reza, was machst du in deiner Freizeit? | رضا، در وقت آزادت چه کار می‌کنی؟
+Reza: Ich lese gern. Und ich gehe oft laufen. | کتاب خواندن دوست دارم. و زیاد می‌روم بدوم.
+Thomas: Wo gehst du laufen? | کجا می‌روی بدوی؟
+Reza: Im Prater. Der Park ist in der Nähe von meiner Wohnung. | در پراتر. این پارک نزدیک خانه‌ام است.
+Thomas: Und wie oft gehst du laufen? | و چند وقت یک بار می‌روی بدوی؟
+Reza: Dreimal in der Woche, am Morgen vor der Arbeit. | هفته‌ای سه بار، صبح پیش از کار.
+Thomas: Super! Ich laufe nicht gern. Laufen finde ich langweilig. | عالی! من دویدن دوست ندارم. به نظرم خسته‌کننده است.
+Thomas: Ich spiele lieber Tennis. Ich spiele in einem Verein. | من ترجیح می‌دهم تنیس بازی کنم. در یک باشگاه بازی می‌کنم.
+Reza: Wie oft spielst du? | چند وقت یک بار بازی می‌کنی؟
+Thomas: Zweimal in der Woche, am Dienstag und am Donnerstag. | هفته‌ای دو بار، سه‌شنبه و پنجشنبه.
+Thomas: Und am Sonntag singe ich im Chor. | یکشنبه‌ها هم در گروه کر آواز می‌خوانم.
+Reza: Toll! Ich singe nie. Ich kann nicht singen. | عالی! من هیچ‌وقت آواز نمی‌خوانم. بلد نیستم.
+Thomas: Hast du Lust auf Tennis? Am Samstag spiele ich mit Lena. | حوصلهٔ تنیس داری؟ شنبه با لنا بازی می‌کنم.
+Reza: Ich spiele selten Tennis, aber ich komme gern mit. | من کم پیش می‌آید تنیس بازی کنم، ولی با کمال میل می‌آیم.
+Thomas: Kein Problem. Wir spielen nur zum Spaß. | مشکلی نیست. فقط برای تفریح بازی می‌کنیم.
+Reza: Und am Sonntag fahre ich Rad. Ich interessiere mich für die Natur und fotografiere gern. | یکشنبه هم دوچرخه‌سواری می‌کنم. به طبیعت علاقه دارم و عکاسی دوست دارم.
+Thomas: Fährst du auf die Donauinsel? | به دونائواینزل می‌روی؟
+Reza: Ja, genau. Das macht Spaß! | بله، دقیقاً. خیلی کیف می‌دهد!
+Thomas: Und gehst du auch ins Fitnessstudio? | باشگاه بدنسازی هم می‌روی؟
+Reza: Nein, das ist nicht mein Hobby. Das finde ich langweilig. | نه، آن سرگرمی من نیست. به نظرم خسته‌کننده است.
+? Liest Reza gern? | ja | آیا رضا کتاب خواندن دوست دارد؟ | Ja, er liest gern.
+? Geht Reza oft laufen? | ja | آیا رضا زیاد می‌دود؟ | Ja, er geht dreimal in der Woche laufen.
+? Läuft Thomas gern? | nein | آیا توماس دویدن دوست دارد؟ | Nein, er läuft nicht gern.
+? Spielt Thomas in einem Verein Tennis? | ja | آیا توماس در یک باشگاه تنیس بازی می‌کند؟ | Ja, er spielt in einem Verein Tennis.
+? Singt Reza im Chor? | nein | آیا رضا در گروه کر آواز می‌خواند؟ | Nein, Thomas singt im Chor.
+? Spielt Reza oft Tennis? | nein | آیا رضا زیاد تنیس بازی می‌کند؟ | Nein, er spielt selten Tennis.
+? Findet Reza das Fitnessstudio interessant? | nein | آیا رضا باشگاه بدنسازی را جالب می‌داند؟ | Nein, er findet es langweilig.
+
+#shadow
+Was machst du / in deiner Freizeit? | در وقت آزادت چه کار می‌کنی؟
+Ich lese gern / und ich gehe oft laufen. | کتاب خواندن دوست دارم و زیاد می‌روم بدوم.
+Wie oft / spielst du Tennis? | چند وقت یک بار تنیس بازی می‌کنی؟
+Zweimal / in der Woche. | هفته‌ای دو بار.
+Hast du Lust / auf Tennis? | حوصلهٔ تنیس داری؟
+Ich interessiere mich / für die Natur. | به طبیعت علاقه دارم.
+Das macht / Spaß! | کیف می‌دهد!
+Das finde ich / langweilig. | به نظرم خسته‌کننده است.
+
+#drill با میل | بگو چه کسی چه کاری را دوست دارد؛ کار روی برچسب آبی است، علامت سؤال یعنی بپرس و «نه» یعنی دوست ندارد.
+= [lesen] ich > Ich lese gern. | کتاب خواندن دوست دارم.
+[tanzen] er > Er tanzt gern. | او (مرد) رقصیدن دوست دارد.
+[singen] wir > Wir singen gern. | ما آواز خواندن دوست داریم.
+[laufen] Lena > Lena läuft gern. | لنا دویدن دوست دارد.
+[Tennis spielen] du? > Spielst du gern Tennis? | تنیس بازی کردن دوست داری؟
+[Rad fahren] Reza > Reza fährt gern Rad. | رضا دوچرخه‌سواری دوست دارد.
+[fotografieren] ich > Ich fotografiere gern. | عکاسی دوست دارم.
+[lesen] du? > Liest du gern? | کتاب خواندن دوست داری؟
+[lesen] Thomas, nicht > Thomas liest nicht gern. | توماس کتاب خواندن دوست ندارد.
+[tanzen] ihr? > Tanzt ihr gern? | شما (جمع) رقصیدن دوست دارید؟
+[kochen] mein Vater > Mein Vater kocht gern. | پدرم آشپزی دوست دارد.
+[im Chor singen] Lena > Lena singt gern im Chor. | لنا دوست دارد در گروه کر آواز بخواند.
+[laufen] ich, nicht > Ich laufe nicht gern. | دویدن دوست ندارم.
+
+#drill چند بار؟ | به سؤال جواب بده؛ روی برچسب آبی آمده چند بار و در چه بازه‌ای.
+= [zweimal, Woche] Wie oft spielst du Tennis? > Ich spiele zweimal in der Woche Tennis. | هفته‌ای دو بار تنیس بازی می‌کنم.
+[dreimal, Woche] Wie oft gehst du laufen? > Ich gehe dreimal in der Woche laufen. | هفته‌ای سه بار می‌روم بدوم.
+[einmal, Monat] Wie oft gehst du ins Kino? > Ich gehe einmal im Monat ins Kino. | ماهی یک بار به سینما می‌روم.
+[jeden Tag] Wie oft liest du? > Ich lese jeden Tag. | هر روز کتاب می‌خوانم.
+[selten] Wie oft tanzt du? > Ich tanze selten. | به‌ندرت می‌رقصم.
+[nie] Wie oft gehst du ins Fitnessstudio? > Ich gehe nie ins Fitnessstudio. | هیچ‌وقت به باشگاه بدنسازی نمی‌روم.
+[zweimal, Monat] Wie oft fährst du Rad? > Ich fahre zweimal im Monat Rad. | ماهی دو بار دوچرخه‌سواری می‌کنم.
+[jeden Sonntag] Wie oft singt Thomas im Chor? > Thomas singt jeden Sonntag im Chor. | توماس هر یکشنبه در گروه کر آواز می‌خواند.
+[einmal, Woche] Wie oft spielt ihr Fußball? > Wir spielen einmal in der Woche Fußball. | هفته‌ای یک بار فوتبال بازی می‌کنیم.
+[manchmal] Wie oft gehst du schwimmen? > Ich gehe manchmal schwimmen. | گاهی شنا می‌روم.
+[oft] Wie oft fotografierst du? > Ich fotografiere oft. | زیاد عکاسی می‌کنم.
+[jeden Morgen] Wie oft läuft Reza? > Reza läuft jeden Morgen. | رضا هر روز صبح می‌دود.
+
+#drill پیشنهاد بده | اگر روی برچسب آبی یک کار آمده، با زمانِ داده‌شده پیشنهاد بده؛ اگر سؤال آمده، با کلمه‌های روی برچسب جواب بده.
+= [Kino] am Freitag > Hast du am Freitag Lust auf Kino? | جمعه حوصلهٔ سینما داری؟
+[Tennis] am Samstag > Hast du am Samstag Lust auf Tennis? | شنبه حوصلهٔ تنیس داری؟
+[ja, Idee] Hast du Lust auf Kino? > Ja, gern! Das ist eine gute Idee. | آره، با کمال میل! فکر خوبی است.
+[nein, keine Zeit] Hast du Lust auf Tennis? > Nein, leider habe ich keine Zeit. | نه، متأسفانه وقت ندارم.
+[Fußball] morgen > Hast du morgen Lust auf Fußball? | فردا حوصلهٔ فوتبال داری؟
+[ja, wann?] Hast du Lust auf ein Konzert? > Ja, gern! Wann fängt es an? | آره، با کمال میل! کی شروع می‌شود؟
+[nein, müde] Hast du heute Lust auf Tanzen? > Nein, heute nicht. Ich bin müde. | نه، امروز نه. خسته‌ام.
+[Party] am Samstag > Hast du am Samstag Lust auf eine Party? | شنبه حوصلهٔ مهمانی داری؟
+[schwimmen gehen] am Sonntag > Gehen wir am Sonntag schwimmen? | یکشنبه برویم شنا؟
+[ja, Spaß] Gehen wir am Sonntag schwimmen? > Ja, gern! Das macht Spaß. | آره، با کمال میل! کیف می‌دهد.
+[nein, langweilig] Gehen wir ins Museum? > Nein, danke. Das finde ich langweilig. | نه، ممنون. به نظرم خسته‌کننده است.
+[ja, interessant] Gehen wir ins Museum? > Ja, gern! Das finde ich interessant. | آره، با کمال میل! به نظرم جالب است.
+[tanzen gehen] am Freitag > Gehen wir am Freitag tanzen? | جمعه برویم برقصیم؟
+
+#qa
+Was macht Reza in seiner Freizeit? | رضا در وقت آزادش چه کار می‌کند؟ > Er liest gern und geht oft laufen. | کتاب می‌خواند و زیاد می‌دود.
+Wo läuft Reza? | رضا کجا می‌دود؟ > Er läuft im Prater. | در پراتر.
+Warum läuft Thomas nicht gern? | چرا توماس دویدن دوست ندارد؟ > Er findet Laufen langweilig. | به نظرش خسته‌کننده است.
+Wie oft spielt Thomas Tennis? | توماس چند وقت یک بار تنیس بازی می‌کند؟ > Er spielt zweimal in der Woche Tennis. | هفته‌ای دو بار.
+Was macht Thomas am Sonntag? | توماس یکشنبه چه کار می‌کند؟ > Er singt im Chor. | در گروه کر آواز می‌خواند.
+Wohin fährt Reza am Sonntag? | رضا یکشنبه کجا می‌رود؟ > Er fährt mit dem Rad auf die Donauinsel. | با دوچرخه به دونائواینزل می‌رود.
+Was fotografiert Reza gern? | رضا از چه چیزی عکس گرفتن را دوست دارد؟ > Er fotografiert gern die Natur. | از طبیعت.
+* Was machst du in deiner Freizeit? | در وقت آزادت چه کار می‌کنی؟ > Ich lese gern und ich höre Musik. | کتاب می‌خوانم و موسیقی گوش می‌دهم.
+* Wie oft machst du Sport? | چند وقت یک بار ورزش می‌کنی؟ > Ich mache zweimal in der Woche Sport. | هفته‌ای دو بار ورزش می‌کنم.
+* Hast du ein Hobby? | سرگرمی‌ای داری؟ > Ja, mein Hobby ist Fotografieren. | بله، سرگرمی‌ام عکاسی است.
+* Interessierst du dich für Fußball? | به فوتبال علاقه داری؟ > Nein, ich interessiere mich nicht für Fußball. | نه، به فوتبال علاقه ندارم.
+
+#translate
+در وقت آزادت چه کار می‌کنی؟ > Was machst du in deiner Freizeit?
+کتاب خواندن دوست دارم. > Ich lese gern. || Ich lese gern Bücher.
+هفته‌ای دو بار تنیس بازی می‌کنم. > Ich spiele zweimal in der Woche Tennis.
+چند وقت یک بار به باشگاه بدنسازی می‌روی؟ > Wie oft gehst du ins Fitnessstudio?
+حوصلهٔ سینما داری؟ > Hast du Lust auf Kino?
+به موسیقی علاقه دارم. > Ich interessiere mich für Musik.
+به‌ندرت می‌رقصم. > Ich tanze selten.
+کیف می‌دهد! > Das macht Spaß! || Das macht viel Spaß!
+به نظرم خسته‌کننده است. > Das finde ich langweilig. || Ich finde das langweilig.
+این کتاب جالب است. > Das Buch ist interessant.
+آخر هفته دوچرخه‌سواری می‌کنم. > Am Wochenende fahre ich Rad. || Ich fahre am Wochenende Rad.
+در پارک می‌دوم. > Ich laufe im Park.
+در یک باشگاه فوتبال بازی می‌کنم. > Ich spiele in einem Verein Fußball.
+سرگرمی تو چیست؟ > Was ist dein Hobby?
+در گروه کر آواز می‌خوانم. > Ich singe im Chor.
+طبیعت را دوست دارم. > Ich mag die Natur.

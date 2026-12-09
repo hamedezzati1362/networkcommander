@@ -1,0 +1,140 @@
+#lesson A1-20
+#title Jahreszeiten und Wetter | فصل‌ها و هوا
+#pattern Wie ist das Wetter heute? ‖ Es regnet. Es schneit. Die Sonne scheint. ‖ Es hat 25 Grad. ‖ Im Winter fahre ich Ski. ‖ Welche Jahreszeit magst du am liebsten? ‖ Am Wochenende soll es schneien.
+#why برای هوا فاعلِ «آن» را می‌آوری، حتی وقتی کسی کاری نمی‌کند. ‖ Es regnet. ‖ Es schneit. ‖ Es ist kalt.
+#why فصل‌ها و ماه‌ها با «در» کوتاه‌شده می‌آیند و بعد فعل دوم است. ‖ Im Winter schneit es. ‖ Im Sommer ist es heiß. ‖ Im Juli mache ich Urlaub.
+#why در اتریش دما را با «دارد» می‌گویند؛ در آلمان بیشتر با «هست». ‖ Es hat 25 Grad. ‖ Es sind 25 Grad. ‖ Es hat minus zehn Grad.
+#why برای خبرِ پیش‌بینی هوا «قرار است» را با همان فعل «باید» می‌گویی. ‖ Am Wochenende soll es schneien. ‖ Morgen soll es regnen. ‖ Am Montag soll die Sonne scheinen.
+#why رفتن به کنار دریا یا دریاچه را با «کنارِ» می‌گویی: مذکر شکل مفعولی می‌گیرد و خنثی شکل کوتاه‌شده. ‖ Ich fahre an den See. ‖ Ich fahre ans Meer. ‖ Wir fahren an den Wörthersee.
+
+#words
+die Jahreszeit | فصل | Jahreszeiten
+der Frühling | بهار
+der Sommer | تابستان
+der Herbst | پاییز
+der Winter | زمستان
+schneien | برف باریدن | schneit geschneit
+der Schnee | برف
+die Sonne | خورشید، آفتاب
+scheinen | تابیدن | scheint
+der Regen | باران
+windig | بادی، توفانی
+bewölkt | ابری
+das Grad | درجه
+heiß | داغ، خیلی گرم
+kühl | خنک
+der Urlaub | مرخصی، تعطیلات
+Ski fahren | اسکی کردن | Ski
+baden | آب‌تنی کردن، شنا کردن | bade badest badet
+der See | دریاچه
+das Meer | دریا
+minus | منفی، زیر صفر
+
+#story Im November in Wien | نوامبر در وین
+#cast Carmen f ‖ Reza m
+Carmen: Heute ist es aber kalt! Wie viel Grad hat es? | امروز چه سرد است! چند درجه است؟
+Reza: Nur vier Grad. Und am Wochenende soll es schneien. | فقط چهار درجه. آخر هفته هم قرار است برف ببارد.
+Carmen: Schnee im November? In Spanien scheint jetzt die Sonne! | برف در نوامبر؟ الان در اسپانیا آفتاب است!
+Reza: Welche Jahreszeit magst du am liebsten? | کدام فصل را از همه بیشتر دوست داری؟
+Carmen: Den Sommer natürlich! Im Sommer ist es heiß und ich gehe jeden Tag baden. | تابستان را، معلوم است! تابستان هوا داغ است و هر روز می‌روم آب‌تنی.
+Carmen: In Spanien fahre ich im Sommer immer ans Meer. | در اسپانیا تابستان همیشه می‌روم کنار دریا.
+Reza: Ich mag den Herbst am liebsten. Im Herbst ist es nicht zu heiß und nicht zu kalt. | من پاییز را از همه بیشتر دوست دارم. پاییز نه زیادی گرم است نه زیادی سرد.
+Carmen: Aber im Herbst regnet es oft und es ist bewölkt. | ولی پاییز زیاد باران می‌آید و هوا ابری است.
+Reza: Das stimmt. Und es ist oft windig. | درست است. زیاد هم باد می‌آید.
+Carmen: Und was machst du im Winter? | زمستان چه کار می‌کنی؟
+Reza: Im Winter fahre ich gern Ski. Im Jänner mache ich eine Woche Urlaub in Tirol. | زمستان اسکی را دوست دارم. ژانویه یک هفته در تیرول مرخصی می‌گیرم.
+Carmen: Ich kann nicht Ski fahren. | من بلد نیستم اسکی کنم.
+Reza: Kein Problem, ich helfe dir! In Tirol gibt es viel Schnee. | مشکلی نیست، کمکت می‌کنم! در تیرول برف زیادی هست.
+Carmen: Und im Frühling? | و بهار؟
+Reza: Im Frühling ist es warm, aber nicht heiß. Dann fahre ich wieder Rad. | بهار هوا گرم است ولی داغ نیست. آن‌وقت دوباره دوچرخه‌سواری می‌کنم.
+Carmen: Im Sommer möchte ich an den Wörthersee. Dort kann man baden. | تابستان می‌خواهم به دریاچهٔ ورترزه بروم. آنجا می‌شود آب‌تنی کرد.
+Reza: Gute Idee! Der See ist im Sommer sehr warm. | فکر خوبی است! این دریاچه تابستان خیلی گرم است.
+? Ist es heute warm? | nein | آیا امروز هوا گرم است؟ | Nein, heute ist es kalt.
+? Soll es am Wochenende schneien? | ja | آیا قرار است آخر هفته برف ببارد؟ | Ja, am Wochenende soll es schneien.
+? Mag Carmen den Winter am liebsten? | nein | آیا کارمن زمستان را از همه بیشتر دوست دارد؟ | Nein, sie mag den Sommer am liebsten.
+? Mag Reza den Herbst am liebsten? | ja | آیا رضا پاییز را از همه بیشتر دوست دارد؟ | Ja, er mag den Herbst am liebsten.
+? Kann Carmen Ski fahren? | nein | آیا کارمن اسکی بلد است؟ | Nein, sie kann nicht Ski fahren.
+? Macht Reza im Jänner Urlaub in Tirol? | ja | آیا رضا ژانویه در تیرول مرخصی می‌گیرد؟ | Ja, er macht eine Woche Urlaub in Tirol.
+
+#shadow
+Wie ist / das Wetter heute? | هوا امروز چطور است؟
+Heute ist es / aber kalt! | امروز چه سرد است!
+Es hat / nur vier Grad. | فقط چهار درجه است.
+Am Wochenende / soll es schneien. | آخر هفته قرار است برف ببارد.
+Im Sommer / scheint die Sonne. | تابستان آفتاب می‌تابد.
+Welche Jahreszeit / magst du am liebsten? | کدام فصل را از همه بیشتر دوست داری؟
+Im Winter / fahre ich Ski. | زمستان اسکی می‌کنم.
+
+#drill هوا چطور است؟ | به سؤال جواب بده؛ روی برچسب آبی آمده هوا چطور است.
+= [Sonne] Wie ist das Wetter heute? > Die Sonne scheint. | آفتاب می‌تابد.
+[regnen] Wie ist das Wetter heute? > Es regnet. | باران می‌آید.
+[schneien] Wie ist das Wetter in Innsbruck? > In Innsbruck schneit es. | در اینسبروک برف می‌بارد.
+[kalt] Wie ist das Wetter in Salzburg? > In Salzburg ist es kalt. | در سالزبورگ هوا سرد است.
+[bewölkt] Wie ist das Wetter in Linz? > In Linz ist es bewölkt. | در لینتس هوا ابری است.
+[heiß] Wie ist das Wetter in Teheran? > In Teheran ist es heiß. | در تهران هوا داغ است.
+[windig] Wie ist das Wetter in Graz? > In Graz ist es windig. | در گراتس باد می‌آید.
+[25 Grad] Wie viel Grad hat es? > Es hat 25 Grad. | بیست‌وپنج درجه است.
+[minus fünf Grad] Wie viel Grad hat es in Tirol? > In Tirol hat es minus fünf Grad. | در تیرول منفی پنج درجه است.
+[kühl] Wie ist das Wetter am Abend? > Am Abend ist es kühl. | عصر هوا خنک است.
+[sonnig] Wie ist das Wetter morgen? > Morgen ist es sonnig. | فردا آفتابی است.
+[Regen, viel] Wie ist das Wetter in Wien? > In Wien gibt es heute viel Regen. | امروز در وین باران زیادی می‌آید.
+
+#drill فصل‌ها | بگو در آن فصل یا ماه هوا چطور است یا چه کار می‌کنی؛ کلمه‌های روی برچسب آبی را به کار ببر.
+= [schneien] der Winter > Im Winter schneit es. | زمستان برف می‌بارد.
+[heiß] der Sommer > Im Sommer ist es heiß. | تابستان هوا داغ است.
+[regnen, oft] der Herbst > Im Herbst regnet es oft. | پاییز زیاد باران می‌آید.
+[warm] der Frühling > Im Frühling ist es warm. | بهار هوا گرم است.
+[Ski fahren] der Winter > Im Winter fahre ich Ski. | زمستان اسکی می‌کنم.
+[baden gehen] der Sommer > Im Sommer gehe ich baden. | تابستان آب‌تنی می‌روم.
+[Rad fahren] der Frühling > Im Frühling fahre ich Rad. | بهار دوچرخه‌سواری می‌کنم.
+[ans Meer fahren] der Sommer > Im Sommer fahre ich ans Meer. | تابستان به کنار دریا می‌روم.
+[Urlaub machen] der August > Im August mache ich Urlaub. | اوت مرخصی می‌گیرم.
+[oft bewölkt] der November > Im November ist es oft bewölkt. | نوامبر هوا اغلب ابری است.
+[Geburtstag] der März > Im März habe ich Geburtstag. | تولدم در مارس است.
+[viel Schnee] Tirol, der Winter > Im Winter gibt es in Tirol viel Schnee. | زمستان در تیرول برف زیادی هست.
+[kühl] der Herbst > Im Herbst ist es kühl. | پاییز هوا خنک است.
+
+#drill کدام فصل؟ | جواب بده؛ اگر روی برچسب آبی دو کلمه آمده، دلیلش را هم بگو.
+= [Sommer, baden] Welche Jahreszeit magst du am liebsten? > Ich mag den Sommer am liebsten. Im Sommer kann ich baden. | تابستان را از همه بیشتر دوست دارم. تابستان می‌توانم آب‌تنی کنم.
+[Winter, Ski fahren] Welche Jahreszeit magst du am liebsten? > Ich mag den Winter am liebsten. Im Winter kann ich Ski fahren. | زمستان را از همه بیشتر دوست دارم. زمستان می‌توانم اسکی کنم.
+[Herbst, nicht zu heiß] Welche Jahreszeit magst du am liebsten? > Ich mag den Herbst am liebsten. Im Herbst ist es nicht zu heiß. | پاییز را از همه بیشتر دوست دارم. پاییز زیادی گرم نیست.
+[Frühling, warm] Welche Jahreszeit magst du am liebsten? > Ich mag den Frühling am liebsten. Im Frühling ist es warm. | بهار را از همه بیشتر دوست دارم. بهار هوا گرم است.
+[Ski] Was machst du im Winter? > Im Winter fahre ich Ski. | زمستان اسکی می‌کنم.
+[Meer] Was machst du im Sommer? > Im Sommer fahre ich ans Meer. | تابستان به کنار دریا می‌روم.
+[Urlaub, Tirol] Was machst du im Jänner? > Im Jänner mache ich Urlaub in Tirol. | ژانویه در تیرول مرخصی می‌گیرم.
+[Wörthersee] Wohin fährst du im Sommer? > Im Sommer fahre ich an den Wörthersee. | تابستان به دریاچهٔ ورترزه می‌روم.
+[nein, zu kalt] Gehst du im Mai baden? > Nein, im Mai ist das Wasser noch zu kalt. | نه، ماه مه آب هنوز زیادی سرد است.
+[ja, manchmal] Schneit es in Wien im Winter? > Ja, im Winter schneit es manchmal. | بله، زمستان گاهی برف می‌بارد.
+[nein, regnen] Scheint heute die Sonne? > Nein, heute regnet es. | نه، امروز باران می‌آید.
+[ja, sehr heiß] Ist es in Teheran im Sommer heiß? > Ja, im Sommer ist es in Teheran sehr heiß. | بله، تابستان در تهران خیلی داغ است.
+
+#qa
+Wie ist das Wetter heute in Wien? | امروز هوای وین چطور است؟ > Es ist kalt, es hat nur vier Grad. | سرد است، فقط چهار درجه.
+Wie soll das Wetter am Wochenende sein? | قرار است آخر هفته هوا چطور باشد؟ > Am Wochenende soll es schneien. | قرار است برف ببارد.
+Welche Jahreszeit mag Carmen am liebsten? | کارمن کدام فصل را از همه بیشتر دوست دارد؟ > Sie mag den Sommer am liebsten. | تابستان را.
+Was macht Carmen im Sommer in Spanien? | کارمن تابستان در اسپانیا چه کار می‌کند؟ > Sie fährt ans Meer und geht baden. | کنار دریا می‌رود و آب‌تنی می‌کند.
+Warum mag Reza den Herbst? | چرا رضا پاییز را دوست دارد؟ > Im Herbst ist es nicht zu heiß und nicht zu kalt. | پاییز نه زیادی گرم است نه زیادی سرد.
+Was macht Reza im Winter? | رضا زمستان چه کار می‌کند؟ > Er fährt Ski. | اسکی می‌کند.
+Wohin möchte Carmen im Sommer? | کارمن تابستان می‌خواهد کجا برود؟ > Sie möchte an den Wörthersee. | به دریاچهٔ ورترزه.
+* Welche Jahreszeit magst du am liebsten? | کدام فصل را از همه بیشتر دوست داری؟ > Ich mag den Frühling am liebsten. | بهار را از همه بیشتر دوست دارم.
+* Wie ist das Wetter heute bei dir? | امروز هوای شهر تو چطور است؟ > Heute ist es kalt und bewölkt. | امروز سرد و ابری است.
+* Wie ist das Wetter im Sommer im Iran? | تابستان هوای ایران چطور است؟ > Im Sommer ist es im Iran sehr heiß. | تابستان در ایران خیلی داغ است.
+
+#translate
+هوا امروز چطور است؟ > Wie ist das Wetter heute? || Wie ist heute das Wetter?
+باران می‌آید. > Es regnet.
+برف می‌بارد. > Es schneit.
+آفتاب می‌تابد. > Die Sonne scheint.
+هوا ابری است. > Es ist bewölkt.
+باد می‌آید. > Es ist windig.
+بیست‌وپنج درجه است. > Es hat 25 Grad. || Es sind 25 Grad.
+منفی ده درجه است. > Es hat minus zehn Grad. || Es sind minus zehn Grad.
+تابستان خیلی گرم است. > Im Sommer ist es sehr heiß.
+کدام فصل را از همه بیشتر دوست داری؟ > Welche Jahreszeit magst du am liebsten?
+زمستان اسکی می‌کنم. > Im Winter fahre ich Ski.
+ژوئیه مرخصی می‌گیرم. > Im Juli mache ich Urlaub.
+آخر هفته قرار است برف ببارد. > Am Wochenende soll es schneien.
+تابستان به کنار دریا می‌روم. > Im Sommer fahre ich ans Meer.
+در دریاچه آب‌تنی می‌کنیم. > Wir baden im See. || Wir gehen im See baden.
+پاییز هوا خنک است. > Im Herbst ist es kühl.
+در تیرول برف زیادی هست. > In Tirol gibt es viel Schnee.

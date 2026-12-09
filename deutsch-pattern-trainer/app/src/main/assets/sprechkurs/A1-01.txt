@@ -9,11 +9,11 @@
 
 #words
 heißen | نام داشتن | heiße heißt
-kommen | آمدن؛ اهل جایی بودن | komme kommst kommt
+kommen | آمدن؛ اهل جایی بودن | komme kommst kommt komm
 wohnen | ساکن بودن، زندگی کردن | wohne wohnst wohnt
 leben | زندگی کردن | lebe lebst lebt
 arbeiten | کار کردن | arbeite arbeitest arbeitet
-sprechen | صحبت کردن | spreche sprichst spricht
+sprechen | صحبت کردن | spreche sprichst spricht sprich
 lernen | یاد گرفتن | lerne lernst lernt
 alt | (برای سن) ساله؛ پیر
 das Jahr | سال | Jahre Jahren

@@ -13,7 +13,7 @@ duschen | دوش گرفتن | dusche duschst duscht
 frühstücken | صبحانه خوردن | frühstücke frühstückst frühstückt
 anfangen | شروع شدن، شروع کردن | fange fängst fängt
 einkaufen | خرید کردن | kaufe kaufst kauft
-anrufen | تلفن زدن | rufe rufst ruft
+anrufen | تلفن زدن | rufe rufst ruft ruf
 fernsehen | تلویزیون نگاه کردن | sehe siehst sieht fern
 schlafen | خوابیدن | schlafe schläfst schläft
 die Arbeit | کار، محل کار

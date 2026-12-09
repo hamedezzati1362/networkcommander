@@ -5,7 +5,7 @@ der die das den dem des ein eine einen einem einer eines
 kein keine keinen keinem keiner jeder jede jedes jeden nichts etwas alles alle viel viele
 mein meine meinen meinem meiner dein deine deinen deinem deiner sein seine seinen seinem seiner
 ihr ihre ihren ihrem ihrer unser unsere unseren unserem euer eure Ihr Ihre Ihren
-als wie in im ins aus mit von vom zu zum zur nach bei beim für ohne an am auf um über unter vor hinter neben bis seit
+als wie in im ins ans aus mit von vom zu zum zur nach bei beim für ohne an am auf um über unter vor hinter neben bis seit
 und oder aber denn sondern auch nur noch schon sehr so hier da dort jetzt dann heute immer oft wieder zusammen
 ja nein nicht doch gern gerne bitte danke schön genau richtig klar also
 wer wen wem was wo woher wohin wie wann warum welche welcher welches welchen welchem
@@ -17,5 +17,6 @@ erste erster ersten zweite zweiten dritte vierte fünfte sechste siebte achte ne
 Montag Dienstag Mittwoch Donnerstag Freitag Samstag Sonntag Uhr
 Januar Jänner Februar März April Mai Juni Juli August September Oktober November Dezember
 null eins zwei drei vier fünf sechs sieben acht neun zehn elf zwölf dreizehn vierzehn fünfzehn sechzehn siebzehn achtzehn neunzehn zwanzig dreißig vierzig fünfzig sechzig siebzig achtzig neunzig hundert tausend
-Deutsch Deutschland Österreich Schweiz Iran Spanien Italien Türkei Wien Graz Salzburg Linz Innsbruck Berlin Teheran Schiras Isfahan Stephansplatz Karlsplatz Westbahnhof Schönbrunn Naschmarkt Ottakring
-Reza Ahmadi Maria Berger Carmen Karim Parisa Amir Neda Sara Mina Tom Thomas Huber David Anna Lena Ali Max Paul Julia
+Deutsch Deutschland Österreich Schweiz Iran Spanien Italien Türkei Wien Graz Salzburg Linz Innsbruck Berlin Teheran Schiras Isfahan Stephansplatz Karlsplatz Westbahnhof Schönbrunn Naschmarkt Ottakring Prater Donauinsel Donau Tirol Kärnten Wörthersee
+Reza Ahmadi Maria Berger Carmen Karim Parisa Amir Neda Sara Mina Tom Thomas Huber David Anna Lena Ali Max Paul Julia Wagner Novak
+A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
