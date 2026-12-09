@@ -1,0 +1,147 @@
+#lesson A1-01
+#title Neu in Wien | تازه‌وارد در وین
+#pattern Ich heiße … ‖ Ich komme aus … ‖ Ich wohne in … ‖ Ich arbeite als … ‖ Ich spreche …
+#why فعل همیشه در جایگاه دوم جمله است؛ در سؤال با کلمهٔ پرسشی هم همین‌طور. ‖ Ich komme aus dem Iran. ‖ Woher kommst du?
+#why پایانهٔ فعل با فاعل عوض می‌شود: برای من، تو و او سه شکل متفاوت می‌شنوی. ‖ Ich wohne in Wien. ‖ Wo wohnst du? ‖ Er wohnt in Graz.
+#why برای دوست، همکلاسی و همکارِ هم‌سن «تو» به کار می‌رود؛ برای غریبه، رئیس و اداره «شما». ‖ Wie heißt du? ‖ Wie heißen Sie?
+#why اسم بیشتر کشورها حرف تعریف ندارد، اما چند کشور دارند؛ این‌ها را همراه حرف تعریف حفظ کن. ‖ Ich komme aus Spanien. ‖ Ich komme aus dem Iran. ‖ Ich komme aus der Türkei.
+#why فعل «صحبت کردن» برای تو و او شکلش کمی عوض می‌شود. ‖ Ich spreche Persisch. ‖ Sprichst du Englisch? ‖ Er spricht Deutsch.
+
+#words
+heißen | نام داشتن | heiße heißt
+kommen | آمدن؛ اهل جایی بودن | komme kommst kommt
+wohnen | ساکن بودن، زندگی کردن | wohne wohnst wohnt
+leben | زندگی کردن | lebe lebst lebt
+arbeiten | کار کردن | arbeite arbeitest arbeitet
+sprechen | صحبت کردن | spreche sprichst spricht
+lernen | یاد گرفتن | lerne lernst lernt
+alt | (برای سن) ساله؛ پیر
+das Jahr | سال | Jahre Jahren
+der Beruf | شغل
+die Sprache | زبان | Sprachen
+Englisch | انگلیسی
+Persisch | فارسی
+Spanisch | اسپانیایی
+der Netzwerktechniker | تکنسین شبکه | Netzwerktechnikerin
+die Firma | شرکت
+der Kurs | کلاس، دوره
+neu | تازه، جدید
+ein bisschen | کمی
+Freut mich! | خوشبختم! | freut
+der Kollege | همکار (مرد) | Kollegin Kollegen
+
+#story Der erste Tag | روز اول
+#cast Carmen f ‖ Reza m ‖ Herr Huber m
+Carmen: Hallo! Bist du neu hier? | سلام! تو اینجا تازه‌واردی؟
+Reza: Ja, ich bin neu. Ich heiße Reza. | آره، تازه‌واردم. اسمم رضاست.
+Carmen: Freut mich, Reza! Ich bin Carmen. | خوشبختم رضا! من کارمن هستم.
+Reza: Freut mich auch. Woher kommst du? | من هم خوشبختم. اهل کجایی؟
+Carmen: Ich komme aus Spanien. Und du? | من اهل اسپانیا هستم. تو چی؟
+Reza: Ich komme aus dem Iran, aus Schiras. | من اهل ایرانم، اهل شیراز.
+Carmen: Und wo wohnst du jetzt? | الان کجا زندگی می‌کنی؟
+Reza: Ich wohne jetzt in Wien. Und du? | الان در وین زندگی می‌کنم. تو چی؟
+Carmen: Ich wohne auch in Wien. Ich lebe seit fünf Jahren hier. | من هم در وین زندگی می‌کنم. پنج سال است که اینجا زندگی می‌کنم.
+Reza: Was bist du von Beruf? | شغلت چیه؟
+Carmen: Ich bin Netzwerktechnikerin. | من تکنسین شبکه هستم.
+Reza: Super! Ich auch. Ich arbeite als Netzwerktechniker. | عالیه! من هم. من به‌عنوان تکنسین شبکه کار می‌کنم.
+Carmen: Welche Sprachen sprichst du? | به چه زبان‌هایی صحبت می‌کنی؟
+Reza: Ich spreche Persisch, Englisch und ein bisschen Deutsch. | فارسی، انگلیسی و کمی آلمانی صحبت می‌کنم.
+Carmen: Dein Deutsch ist gut! | آلمانی‌ات خوب است!
+Reza: Danke! Ich lerne Deutsch in einem Kurs. | ممنون! آلمانی را در یک کلاس یاد می‌گیرم.
+Herr Huber: Guten Morgen! Sie sind Herr Ahmadi, oder? | صبح بخیر! شما آقای احمدی هستید، درسته؟
+Reza: Ja, guten Morgen! Ich heiße Reza Ahmadi. | بله، صبح بخیر! اسم من رضا احمدی است.
+Herr Huber: Willkommen in der Firma! Ich bin Thomas Huber. | به شرکت خوش آمدید! من توماس هوبر هستم.
+Herr Huber: Und das ist Carmen, Ihre Kollegin. | و این کارمن است، همکار شما.
+Reza: Freut mich, Herr Huber! | از آشنایی‌تان خوشبختم، آقای هوبر!
+? Ist Reza neu in der Firma? | ja | آیا رضا در شرکت تازه‌وارد است؟ | Ja, er ist neu in der Firma.
+? Kommt Carmen aus dem Iran? | nein | آیا کارمن اهل ایران است؟ | Nein, sie kommt aus Spanien.
+? Kommt Reza aus Schiras? | ja | آیا رضا اهل شیراز است؟ | Ja, er kommt aus Schiras.
+? Wohnt Carmen in Graz? | nein | آیا کارمن در گراتس زندگی می‌کند؟ | Nein, sie wohnt in Wien.
+? Lebt Carmen seit fünf Jahren in Wien? | ja | آیا کارمن پنج سال است که در وین زندگی می‌کند؟ | Ja, sie lebt seit fünf Jahren in Wien.
+? Arbeitet Reza als Netzwerktechniker? | ja | آیا رضا به‌عنوان تکنسین شبکه کار می‌کند؟ | Ja, er arbeitet als Netzwerktechniker.
+? Spricht Reza nur Persisch? | nein | آیا رضا فقط فارسی صحبت می‌کند؟ | Nein, er spricht auch Englisch und ein bisschen Deutsch.
+
+#shadow
+Ich heiße / Reza Ahmadi. | اسم من رضا احمدی است.
+Ich komme / aus dem Iran, / aus Schiras. | من اهل ایرانم، اهل شیراز.
+Ich wohne / jetzt / in Wien. | الان در وین زندگی می‌کنم.
+Ich arbeite / als Netzwerktechniker. | به‌عنوان تکنسین شبکه کار می‌کنم.
+Ich spreche Persisch, / Englisch / und ein bisschen Deutsch. | فارسی، انگلیسی و کمی آلمانی صحبت می‌کنم.
+Ich lebe / seit fünf Jahren / in Wien. | پنج سال است که در وین زندگی می‌کنم.
+Woher / kommst du? | اهل کجایی؟
+Was bist du / von Beruf? | شغلت چیه؟
+Welche Sprachen / sprichst du? | به چه زبان‌هایی صحبت می‌کنی؟
+
+#drill اهل کجا، ساکن کجا | با فعل داخل کروشه و کلمهٔ فارسی، یک جملهٔ کامل دربارهٔ خودت بگو.
+= [kommen] اسپانیا > Ich komme aus Spanien. | من اهل اسپانیا هستم.
+[kommen] ایران > Ich komme aus dem Iran. | من اهل ایران هستم.
+[kommen] ترکیه > Ich komme aus der Türkei. | من اهل ترکیه هستم.
+[kommen] اتریش > Ich komme aus Österreich. | من اهل اتریش هستم.
+[wohnen] گراتس > Ich wohne in Graz. | من در گراتس زندگی می‌کنم.
+[wohnen] وین > Ich wohne in Wien. | من در وین زندگی می‌کنم.
+[kommen] سوئیس > Ich komme aus der Schweiz. | من اهل سوئیس هستم.
+[sprechen] انگلیسی > Ich spreche Englisch. | من انگلیسی صحبت می‌کنم.
+[sprechen] فارسی و آلمانی > Ich spreche Persisch und Deutsch. | من فارسی و آلمانی صحبت می‌کنم.
+[arbeiten] تکنسین شبکه > Ich arbeite als Netzwerktechniker. | من به‌عنوان تکنسین شبکه کار می‌کنم.
+[wohnen] سالزبورگ > Ich wohne in Salzburg. | من در سالزبورگ زندگی می‌کنم.
+[kommen] شیراز > Ich komme aus Schiras. | من اهل شیراز هستم.
+[lernen] آلمانی > Ich lerne Deutsch. | من آلمانی یاد می‌گیرم.
+[leben] پنج سال، وین > Ich lebe seit fünf Jahren in Wien. | پنج سال است که در وین زندگی می‌کنم.
+
+#drill او و تو | جمله را برای شخص داخل کروشه بگو؛ علامت سؤال یعنی سؤال بپرس.
+= [er] Ich heiße Reza. > Er heißt Reza. | اسم او رضاست.
+[sie] Ich komme aus Spanien. > Sie kommt aus Spanien. | او اهل اسپانیاست.
+[er] Ich wohne in Wien. > Er wohnt in Wien. | او در وین زندگی می‌کند.
+[sie] Ich arbeite als Netzwerktechnikerin. > Sie arbeitet als Netzwerktechnikerin. | او به‌عنوان تکنسین شبکه کار می‌کند.
+[er] Ich spreche Persisch. > Er spricht Persisch. | او فارسی صحبت می‌کند.
+[sie] Ich lebe seit fünf Jahren in Wien. > Sie lebt seit fünf Jahren in Wien. | پنج سال است که او در وین زندگی می‌کند.
+[du?] Ich wohne in Graz. > Wohnst du in Graz? | تو در گراتس زندگی می‌کنی؟
+[du?] Ich komme aus Italien. > Kommst du aus Italien? | تو اهل ایتالیا هستی؟
+[du?] Ich spreche Englisch. > Sprichst du Englisch? | تو انگلیسی صحبت می‌کنی؟
+[du?] Ich lerne Deutsch. > Lernst du Deutsch? | تو آلمانی یاد می‌گیری؟
+[Sie?] Ich heiße Berger. > Heißen Sie Berger? | اسم شما برگر است؟
+[Sie?] Ich arbeite in Linz. > Arbeiten Sie in Linz? | شما در لینتس کار می‌کنید؟
+[er] Ich bin dreißig Jahre alt. > Er ist dreißig Jahre alt. | او سی سال دارد.
+
+#drill سؤال بپرس | جواب را می‌شنوی؛ سؤالی بپرس که این جوابش باشد.
+= Ich heiße Carmen. > Wie heißt du? | اسمت چیه؟
+Ich komme aus Spanien. > Woher kommst du? | اهل کجایی؟
+Ich wohne in Graz. > Wo wohnst du? | کجا زندگی می‌کنی؟
+Ich bin Netzwerktechniker. > Was bist du von Beruf? | شغلت چیه؟
+Ich spreche Persisch und Englisch. > Welche Sprachen sprichst du? | به چه زبان‌هایی صحبت می‌کنی؟
+Ich bin dreißig Jahre alt. > Wie alt bist du? | چند سالته؟
+Ich lebe seit drei Jahren in Wien. > Seit wann lebst du in Wien? | از کی در وین زندگی می‌کنی؟
+Ich arbeite in Linz. > Wo arbeitest du? | کجا کار می‌کنی؟
+[Sie] Ich heiße Huber. > Wie heißen Sie? | اسم شما چیست؟
+[Sie] Ich komme aus Österreich. > Woher kommen Sie? | شما اهل کجا هستید؟
+[Sie] Ich wohne in Salzburg. > Wo wohnen Sie? | شما کجا زندگی می‌کنید؟
+[Sie] Ich spreche Deutsch und Spanisch. > Welche Sprachen sprechen Sie? | شما به چه زبان‌هایی صحبت می‌کنید؟
+
+#qa
+Woher kommt Carmen? | کارمن اهل کجاست؟ > Sie kommt aus Spanien. | او اهل اسپانیاست.
+Woher kommt Reza? | رضا اهل کجاست؟ > Er kommt aus dem Iran, aus Schiras. | او اهل ایران است، اهل شیراز.
+Wo wohnt Reza jetzt? | رضا الان کجا زندگی می‌کند؟ > Er wohnt jetzt in Wien. | او الان در وین زندگی می‌کند.
+Seit wann lebt Carmen in Wien? | کارمن از کی در وین زندگی می‌کند؟ > Sie lebt seit fünf Jahren in Wien. | پنج سال است که در وین زندگی می‌کند.
+Was ist Carmen von Beruf? | شغل کارمن چیست؟ > Sie ist Netzwerktechnikerin. | او تکنسین شبکه است.
+Welche Sprachen spricht Reza? | رضا به چه زبان‌هایی صحبت می‌کند؟ > Er spricht Persisch, Englisch und ein bisschen Deutsch. | فارسی، انگلیسی و کمی آلمانی.
+* Wie heißen Sie? | اسم شما چیست؟ > Ich heiße Reza Ahmadi. | اسم من رضا احمدی است.
+* Woher kommen Sie? | شما اهل کجا هستید؟ > Ich komme aus dem Iran. | من اهل ایران هستم.
+* Wo wohnen Sie? | شما کجا زندگی می‌کنید؟ > Ich wohne in Wien. | من در وین زندگی می‌کنم.
+* Was sind Sie von Beruf? | شغل شما چیست؟ > Ich bin Netzwerktechniker. | من تکنسین شبکه هستم.
+* Welche Sprachen sprechen Sie? | به چه زبان‌هایی صحبت می‌کنید؟ > Ich spreche Persisch, Englisch und ein bisschen Deutsch. | فارسی، انگلیسی و کمی آلمانی صحبت می‌کنم.
+
+#translate
+اسم من رضاست. > Ich heiße Reza.
+من اهل ایرانم. > Ich komme aus dem Iran.
+در وین زندگی می‌کنم. > Ich wohne in Wien. || Ich lebe in Wien.
+اهل کجایی؟ > Woher kommst du?
+شغلت چیه؟ > Was bist du von Beruf?
+من به‌عنوان تکنسین شبکه کار می‌کنم. > Ich arbeite als Netzwerktechniker.
+او (زن) اهل اسپانیاست. > Sie kommt aus Spanien.
+او (مرد) کمی آلمانی صحبت می‌کند. > Er spricht ein bisschen Deutsch.
+شما کجا زندگی می‌کنید؟ > Wo wohnen Sie?
+چند سالته؟ > Wie alt bist du?
+من سی سال دارم. > Ich bin dreißig Jahre alt.
+سه سال است که در وین زندگی می‌کنم. > Ich lebe seit drei Jahren in Wien. || Ich wohne seit drei Jahren in Wien.
+خوشبختم! > Freut mich!
+به چه زبان‌هایی صحبت می‌کنی؟ > Welche Sprachen sprichst du?

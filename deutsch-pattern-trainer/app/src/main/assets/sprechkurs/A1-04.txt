@@ -1,0 +1,140 @@
+#lesson A1-04
+#title Kannst du mir helfen? | می‌تونی کمکم کنی؟
+#pattern Ich kann … kochen. ‖ Ich muss … arbeiten. ‖ Ich will … gehen. ‖ Kannst du mir … helfen?
+#why وقتی «می‌توانم، باید، می‌خواهم» در جمله است، فعل اصلی بدون تغییر به آخر جمله می‌رود. ‖ Ich kann Reis kochen. ‖ Ich muss heute arbeiten.
+#why این سه فعل برای من و او یک شکل دارند و پایانه نمی‌گیرند. ‖ Ich kann gut kochen. ‖ Er kann gut kochen.
+#why «نه» درست قبل از فعلِ آخر جمله می‌آید. ‖ Ich kann nicht gut schwimmen. ‖ Ich kann morgen nicht kommen.
+#why اگر جمله با «متأسفانه» یا با یک زمان شروع شود، فعل باز هم دوم است و فاعل بعد از آن می‌آید. ‖ Leider kann ich nicht kommen. ‖ Am Samstag muss ich lernen.
+#why فعل «خواستن» صریح است؛ برای درخواست مؤدبانه از فعلِ درس کافه استفاده کن. ‖ Ich will ins Kino gehen. ‖ Ich möchte einen Tee.
+
+#words
+können | توانستن | kann kannst
+müssen | مجبور بودن، باید | muss musst
+wollen | خواستن | will willst
+fahren | (با وسیلهٔ نقلیه) رفتن، راندن | fahre fährst fährt
+gehen | رفتن؛ (دستگاه) کار کردن | gehe gehst geht
+helfen | کمک کردن | helfe hilfst hilft
+kochen | پختن، آشپزی کردن | koche kochst kocht
+spielen | بازی کردن؛ نواختن | spiele spielst spielt
+reparieren | تعمیر کردن | repariere reparierst repariert
+schwimmen | شنا کردن | schwimme schwimmst schwimmt
+das Auto | ماشین
+der Computer | کامپیوتر
+die Zeit | وقت، زمان
+leider | متأسفانه
+natürlich | البته، حتماً
+das Problem | مشکل
+das Wochenende | آخر هفته
+das Kino | سینما
+der Fußball | فوتبال
+die Gitarre | گیتار
+der Reis | برنج
+
+#story Kannst du mir helfen? | می‌تونی کمکم کنی؟
+#cast Carmen f ‖ Reza m
+Carmen: Reza, kannst du mir helfen? Mein Computer geht nicht. | رضا، می‌تونی کمکم کنی؟ کامپیوترم کار نمی‌کند.
+Reza: Natürlich! Ich kann ihn reparieren. | حتماً! می‌توانم تعمیرش کنم.
+Carmen: Danke! Du bist super. | ممنون! تو عالی هستی.
+Reza: Kein Problem. | مشکلی نیست.
+Carmen: Was machst du am Wochenende? | آخر هفته چه کار می‌کنی؟
+Reza: Am Samstag muss ich Deutsch lernen. | شنبه باید آلمانی بخوانم.
+Carmen: Und am Sonntag? | و یکشنبه؟
+Reza: Am Sonntag habe ich Zeit. Warum? | یکشنبه وقت دارم. چرا؟
+Carmen: Wir wollen am Sonntag schwimmen gehen. Willst du auch kommen? | ما می‌خواهیم یکشنبه برویم شنا. تو هم می‌خواهی بیایی؟
+Reza: Leider kann ich nicht gut schwimmen. | متأسفانه خوب نمی‌توانم شنا کنم.
+Carmen: Kein Problem! Dann gehen wir ins Kino. | مشکلی نیست! پس می‌رویم سینما.
+Reza: Ja, gern! Wann? | آره، با کمال میل! کی؟
+Carmen: Um sieben. Wir fahren mit dem Auto. | ساعت هفت. ما با ماشین می‌رویم.
+Reza: Super! Kann ich mit euch fahren? | عالی! می‌توانم با شما بیایم؟
+Carmen: Natürlich! Und dann kochen wir zusammen bei uns. | حتماً! و بعد با هم خانهٔ ما آشپزی می‌کنیم.
+Reza: Toll! Ich kann Reis kochen, persischen Reis! | عالیه! من می‌توانم برنج بپزم، برنج ایرانی!
+Carmen: Super! Jetzt muss ich arbeiten. Tschüss! | عالیه! حالا باید کار کنم. خداحافظ!
+? Kann Reza den Computer reparieren? | ja | آیا رضا می‌تواند کامپیوتر را تعمیر کند؟ | Ja, er kann ihn reparieren.
+? Muss Reza am Samstag arbeiten? | nein | آیا رضا شنبه باید کار کند؟ | Nein, er muss am Samstag Deutsch lernen.
+? Hat Reza am Sonntag Zeit? | ja | آیا رضا یکشنبه وقت دارد؟ | Ja, am Sonntag hat er Zeit.
+? Kann Reza gut schwimmen? | nein | آیا رضا خوب شنا بلد است؟ | Nein, er kann nicht gut schwimmen.
+? Gehen sie am Sonntag ins Kino? | ja | آیا یکشنبه به سینما می‌روند؟ | Ja, sie gehen ins Kino.
+? Fahren sie mit dem Auto? | ja | آیا با ماشین می‌روند؟ | Ja, sie fahren mit dem Auto.
+? Kann Reza Reis kochen? | ja | آیا رضا برنج پختن بلد است؟ | Ja, er kann persischen Reis kochen.
+
+#shadow
+Kannst du / mir helfen? | می‌توانی کمکم کنی؟
+Ich kann / den Computer / reparieren. | می‌توانم کامپیوتر را تعمیر کنم.
+Am Samstag / muss ich / Deutsch lernen. | شنبه باید آلمانی بخوانم.
+Wir wollen / am Sonntag / schwimmen gehen. | می‌خواهیم یکشنبه برویم شنا.
+Leider / kann ich nicht / gut schwimmen. | متأسفانه خوب نمی‌توانم شنا کنم.
+Willst du / ins Kino gehen? | می‌خواهی بروی سینما؟
+Ich muss / heute / arbeiten. | امروز باید کار کنم.
+Ich kann / persischen Reis / kochen. | می‌توانم برنج ایرانی بپزم.
+
+#drill می‌توانم، باید، می‌خواهم | فعلِ داخل کروشه را به جمله اضافه کن؛ فعل اصلی به آخر جمله می‌رود.
+= [können] Ich koche Reis. > Ich kann Reis kochen. | من می‌توانم برنج بپزم.
+[müssen] Ich arbeite heute. > Ich muss heute arbeiten. | امروز باید کار کنم.
+[wollen] Ich gehe ins Kino. > Ich will ins Kino gehen. | می‌خواهم بروم سینما.
+[können] Ich spreche Deutsch. > Ich kann Deutsch sprechen. | می‌توانم آلمانی صحبت کنم.
+[müssen] Ich lerne am Samstag. > Ich muss am Samstag lernen. | شنبه باید درس بخوانم.
+[wollen] Ich fahre nach Salzburg. > Ich will nach Salzburg fahren. | می‌خواهم بروم سالزبورگ.
+[können] Ich repariere den Computer. > Ich kann den Computer reparieren. | می‌توانم کامپیوتر را تعمیر کنم.
+[wollen] Ich spiele Fußball. > Ich will Fußball spielen. | می‌خواهم فوتبال بازی کنم.
+[können] Ich spiele Gitarre. > Ich kann Gitarre spielen. | می‌توانم گیتار بزنم.
+[müssen] Ich zahle heute. > Ich muss heute zahlen. | امروز باید پول بدهم.
+[können] Ich helfe dir. > Ich kann dir helfen. | می‌توانم کمکت کنم.
+[wollen] Ich schwimme am Sonntag. > Ich will am Sonntag schwimmen. | می‌خواهم یکشنبه شنا کنم.
+
+#drill تو، او، ما | جمله را برای شخص داخل کروشه بگو؛ علامت سؤال یعنی سؤال بپرس.
+= [du?] Ich kann gut kochen. > Kannst du gut kochen? | تو خوب آشپزی بلدی؟
+[er] Ich kann gut schwimmen. > Er kann gut schwimmen. | او خوب شنا بلد است.
+[sie] Ich muss heute arbeiten. > Sie muss heute arbeiten. | او امروز باید کار کند.
+[du?] Ich muss morgen arbeiten. > Musst du morgen arbeiten? | فردا باید کار کنی؟
+[wir] Ich will ins Kino gehen. > Wir wollen ins Kino gehen. | ما می‌خواهیم برویم سینما.
+[du?] Ich will Fußball spielen. > Willst du Fußball spielen? | می‌خواهی فوتبال بازی کنی؟
+[Sie?] Ich kann Deutsch sprechen. > Können Sie Deutsch sprechen? | شما می‌توانید آلمانی صحبت کنید؟
+[er] Ich will nach Graz fahren. > Er will nach Graz fahren. | او می‌خواهد برود گراتس.
+[ihr?] Wir können morgen kommen. > Könnt ihr morgen kommen? | شما فردا می‌توانید بیایید؟
+[sie] Ich fahre mit dem Auto. > Sie fährt mit dem Auto. | او با ماشین می‌رود.
+[du?] Ich fahre nach Wien. > Fährst du nach Wien? | تو به وین می‌روی؟
+[er] Ich helfe dir. > Er hilft dir. | او به تو کمک می‌کند.
+[du?] Ich helfe dir. > Hilfst du mir? | به من کمک می‌کنی؟
+
+#drill جواب بده | به سؤال جواب بده؛ کلمهٔ داخل کروشه می‌گوید جوابت مثبت است یا منفی.
+= [natürlich] Kannst du mir helfen? > Natürlich kann ich dir helfen. | حتماً می‌توانم کمکت کنم.
+[leider] Kannst du gut schwimmen? > Leider kann ich nicht gut schwimmen. | متأسفانه خوب نمی‌توانم شنا کنم.
+[natürlich] Kannst du den Computer reparieren? > Natürlich kann ich den Computer reparieren. | حتماً می‌توانم کامپیوتر را تعمیر کنم.
+[leider] Hast du am Samstag Zeit? > Leider habe ich am Samstag keine Zeit. | متأسفانه شنبه وقت ندارم.
+[natürlich] Willst du ins Kino gehen? > Natürlich will ich ins Kino gehen. | البته که می‌خواهم بروم سینما.
+[leider] Kannst du morgen kommen? > Leider kann ich morgen nicht kommen. | متأسفانه فردا نمی‌توانم بیایم.
+[natürlich] Kannst du Reis kochen? > Natürlich kann ich Reis kochen. | البته که برنج پختن بلدم.
+[leider] Musst du heute arbeiten? > Ja, leider muss ich heute arbeiten. | بله، متأسفانه امروز باید کار کنم.
+[leider] Kommst du am Sonntag? > Leider kann ich am Sonntag nicht kommen. | متأسفانه یکشنبه نمی‌توانم بیایم.
+[natürlich] Kann ich mit euch fahren? > Natürlich kannst du mit uns fahren. | حتماً می‌توانی با ما بیایی.
+[leider] Hast du heute Zeit? > Leider habe ich heute keine Zeit. | متأسفانه امروز وقت ندارم.
+[natürlich] Kannst du Deutsch sprechen? > Natürlich kann ich Deutsch sprechen. | البته که می‌توانم آلمانی صحبت کنم.
+
+#qa
+Was kann Reza reparieren? | رضا چه چیزی را می‌تواند تعمیر کند؟ > Er kann den Computer reparieren. | او می‌تواند کامپیوتر را تعمیر کند.
+Was muss Reza am Samstag machen? | رضا شنبه باید چه کار کند؟ > Er muss Deutsch lernen. | او باید آلمانی بخواند.
+Wann hat Reza Zeit? | رضا کی وقت دارد؟ > Am Sonntag hat er Zeit. | یکشنبه وقت دارد.
+Was will Carmen am Sonntag machen? | کارمن یکشنبه می‌خواهد چه کار کند؟ > Sie will schwimmen gehen. | او می‌خواهد برود شنا.
+Kann Reza gut schwimmen? | رضا خوب شنا بلد است؟ > Nein, er kann nicht gut schwimmen. | نه، خوب شنا بلد نیست.
+Wohin gehen sie am Sonntag? | یکشنبه کجا می‌روند؟ > Sie gehen ins Kino. | به سینما می‌روند.
+Was kann Reza kochen? | رضا چه چیزی بلد است بپزد؟ > Er kann persischen Reis kochen. | او می‌تواند برنج ایرانی بپزد.
+* Was kannst du gut machen? | چه کاری را خوب بلدی؟ > Ich kann gut kochen. | خوب آشپزی بلدم.
+* Was musst du heute machen? | امروز باید چه کار کنی؟ > Ich muss heute arbeiten und Deutsch lernen. | امروز باید کار کنم و آلمانی بخوانم.
+* Was willst du am Wochenende machen? | آخر هفته می‌خواهی چه کار کنی؟ > Ich will ins Kino gehen. | می‌خواهم بروم سینما.
+* Kannst du gut schwimmen? | خوب شنا بلدی؟ > Ja, ich kann gut schwimmen. | بله، خوب شنا بلدم.
+
+#translate
+می‌توانی کمکم کنی؟ > Kannst du mir helfen?
+حتماً! > Natürlich!
+امروز باید کار کنم. > Ich muss heute arbeiten. || Heute muss ich arbeiten.
+می‌خواهم بروم سینما. > Ich will ins Kino gehen. || Ich möchte ins Kino gehen.
+متأسفانه وقت ندارم. > Leider habe ich keine Zeit.
+او (مرد) خوب آشپزی بلد است. > Er kann gut kochen.
+شنبه باید آلمانی بخوانم. > Am Samstag muss ich Deutsch lernen. || Ich muss am Samstag Deutsch lernen.
+می‌توانم کامپیوترت را تعمیر کنم. > Ich kann deinen Computer reparieren.
+یکشنبه وقت داری؟ > Hast du am Sonntag Zeit?
+ما با ماشین می‌رویم. > Wir fahren mit dem Auto.
+مشکلی نیست. > Kein Problem.
+آیا می‌توانید آلمانی صحبت کنید؟ (رسمی) > Können Sie Deutsch sprechen?
+متأسفانه خوب نمی‌توانم شنا کنم. > Leider kann ich nicht gut schwimmen.
+می‌خواهی فوتبال بازی کنی؟ > Willst du Fußball spielen?

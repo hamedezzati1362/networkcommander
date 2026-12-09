@@ -1,0 +1,141 @@
+#lesson A1-02
+#title Meine Familie | خانواده‌ام
+#pattern Das ist mein … / meine … ‖ Er heißt … / Sie heißt … ‖ Ich habe einen … / eine … / ein … ‖ Hast du …?
+#why «مال من» برای کلمه‌های مذکر و خنثی کوتاه است و برای مؤنث و جمع یک صدای اضافه در آخر می‌گیرد. ‖ Das ist mein Vater. ‖ Das ist meine Mutter. ‖ Das sind meine Eltern.
+#why بعد از فعل «داشتن»، حرف تعریف مذکر عوض می‌شود؛ مؤنث و خنثی همان می‌مانند. ‖ Ich habe einen Bruder. ‖ Ich habe eine Schwester. ‖ Ich habe ein Kind.
+#why منفیِ «یک …» با کلمهٔ «هیچ» ساخته می‌شود، نه با «نه». ‖ Ich habe keine Kinder. ‖ Ich habe keinen Bruder.
+#why بعد از معرفی یک نفر، به جای اسمش «او»ی مذکر یا مؤنث را می‌گویی. ‖ Das ist mein Vater. Er heißt Ali. ‖ Das ist meine Mutter. Sie heißt Parisa.
+
+#words
+die Familie | خانواده
+das Foto | عکس | Fotos
+der Vater | پدر
+die Mutter | مادر
+die Eltern | پدر و مادر، والدین
+der Bruder | برادر | Brüder
+die Schwester | خواهر | Schwestern
+die Geschwister | خواهر و برادر
+das Kind | بچه، فرزند | Kinder
+der Sohn | پسر (فرزند) | Söhne
+die Tochter | دختر (فرزند) | Töchter
+der Mann | مرد؛ شوهر | Männer
+verheiratet | متأهل
+ledig | مجرد
+der Freund | دوست (مرد) | Freunde Freundin
+der Lehrer | معلم (مرد) | Lehrerin
+studieren | در دانشگاه درس خواندن | studiere studierst studiert
+
+#story Das ist meine Familie | این خانوادهٔ من است
+#cast Carmen f ‖ Reza m
+Carmen: Reza, ist das ein Foto von deiner Familie? | رضا، این عکس خانواده‌ات است؟
+Reza: Ja, das ist meine Familie in Schiras. | آره، این خانواده‌ام در شیراز است.
+Carmen: Wer ist das? | این کیه؟
+Reza: Das ist mein Vater. Er heißt Ali. | این پدرم است. اسمش علی است.
+Carmen: Und die Frau hier? | و این خانم؟
+Reza: Das ist meine Mutter, Parisa. Sie ist Lehrerin. | این مادرم، پریسا است. او معلم است.
+Carmen: Hast du Geschwister? | خواهر و برادر داری؟
+Reza: Ja, ich habe einen Bruder und eine Schwester. | آره، یک برادر و یک خواهر دارم.
+Carmen: Wie alt sind sie? | چند سالشان است؟
+Reza: Mein Bruder Amir ist zwanzig. Er studiert in Teheran. | برادرم امیر بیست سالش است. او در تهران دانشجوست.
+Reza: Meine Schwester Neda ist verheiratet. Sie hat ein Kind. | خواهرم ندا متأهل است. او یک بچه دارد.
+Carmen: Und wer ist das hier? | و این کیه؟
+Reza: Das ist mein Freund Karim. Er wohnt auch in Wien. | این دوستم کریم است. او هم در وین زندگی می‌کند.
+Carmen: Und du? Bist du verheiratet? | و تو؟ تو متأهلی؟
+Reza: Nein, ich bin ledig. Und du? | نه، مجردم. تو چی؟
+Carmen: Ich bin verheiratet. Mein Mann heißt David. | من متأهلم. اسم شوهرم داوید است.
+Reza: Habt ihr Kinder? | بچه دارید؟
+Carmen: Ja, wir haben zwei Kinder, einen Sohn und eine Tochter. | آره، دو تا بچه داریم، یک پسر و یک دختر.
+Reza: Wie heißen sie? | اسمشان چیست؟
+Carmen: Unser Sohn heißt Max, er ist sieben. Unsere Tochter heißt Lena, sie ist vier. | اسم پسرمان ماکس است، هفت سالش است. اسم دخترمان لناست، چهار سالش است.
+Reza: Wohnen deine Eltern auch in Wien? | پدر و مادرت هم در وین زندگی می‌کنند؟
+Carmen: Nein, meine Eltern wohnen in Spanien. | نه، پدر و مادرم در اسپانیا زندگی می‌کنند.
+? Ist das ein Foto von Rezas Familie? | ja | آیا این عکس خانوادهٔ رضاست؟ | Ja, das ist ein Foto von Rezas Familie.
+? Heißt Rezas Vater Amir? | nein | آیا اسم پدر رضا امیر است؟ | Nein, er heißt Ali. Amir ist sein Bruder.
+? Ist Rezas Mutter Lehrerin? | ja | آیا مادر رضا معلم است؟ | Ja, sie ist Lehrerin.
+? Hat Reza zwei Brüder? | nein | آیا رضا دو برادر دارد؟ | Nein, er hat einen Bruder und eine Schwester.
+? Ist Reza verheiratet? | nein | آیا رضا متأهل است؟ | Nein, er ist ledig.
+? Hat Carmen zwei Kinder? | ja | آیا کارمن دو بچه دارد؟ | Ja, sie hat einen Sohn und eine Tochter.
+? Wohnen Carmens Eltern in Wien? | nein | آیا پدر و مادر کارمن در وین زندگی می‌کنند؟ | Nein, sie wohnen in Spanien.
+
+#shadow
+Das ist / meine Familie. | این خانوادهٔ من است.
+Das ist mein Vater. / Er heißt Ali. | این پدرم است. اسمش علی است.
+Ich habe / einen Bruder / und eine Schwester. | یک برادر و یک خواهر دارم.
+Hast du / Geschwister? | خواهر و برادر داری؟
+Meine Schwester / ist verheiratet. | خواهرم متأهل است.
+Wir haben / zwei Kinder. | ما دو بچه داریم.
+Mein Bruder / studiert / in Teheran. | برادرم در تهران دانشجوست.
+Meine Eltern / wohnen / in Spanien. | پدر و مادرم در اسپانیا زندگی می‌کنند.
+
+#drill این … من است | با کلمه‌های فارسی بگو این کیست و اسمش چیست.
+= پدر، علی > Das ist mein Vater. Er heißt Ali. | این پدرم است. اسمش علی است.
+مادر، پریسا > Das ist meine Mutter. Sie heißt Parisa. | این مادرم است. اسمش پریساست.
+برادر، امیر > Das ist mein Bruder. Er heißt Amir. | این برادرم است. اسمش امیر است.
+خواهر، ندا > Das ist meine Schwester. Sie heißt Neda. | این خواهرم است. اسمش نداست.
+دوست، کریم > Das ist mein Freund. Er heißt Karim. | این دوستم است. اسمش کریم است.
+معلم (زن)، خانم برگر > Das ist meine Lehrerin. Sie heißt Frau Berger. | این معلمم است. اسمش خانم برگر است.
+پسر، ماکس > Das ist mein Sohn. Er heißt Max. | این پسرم است. اسمش ماکس است.
+دختر، لنا > Das ist meine Tochter. Sie heißt Lena. | این دخترم است. اسمش لناست.
+شوهر، داوید > Das ist mein Mann. Er heißt David. | این شوهرم است. اسمش داوید است.
+همسر (زن)، ماریا > Das ist meine Frau. Sie heißt Maria. | این همسرم است. اسمش ماریاست.
+همکار (زن)، کارمن > Das ist meine Kollegin. Sie heißt Carmen. | این همکارم است. اسمش کارمن است.
+همکار (مرد)، توماس > Das ist mein Kollege. Er heißt Thomas. | این همکارم است. اسمش توماس است.
+پدر و مادر > Das sind meine Eltern. | این‌ها پدر و مادرم هستند.
+
+#drill چی داری؟ | با «دارم» یا «ندارم» یک جملهٔ کامل بگو.
+= یک برادر > Ich habe einen Bruder. | یک برادر دارم.
+یک خواهر > Ich habe eine Schwester. | یک خواهر دارم.
+یک بچه > Ich habe ein Kind. | یک بچه دارم.
+دو بچه > Ich habe zwei Kinder. | دو بچه دارم.
+یک پسر > Ich habe einen Sohn. | یک پسر دارم.
+یک دختر > Ich habe eine Tochter. | یک دختر دارم.
+دو برادر > Ich habe zwei Brüder. | دو برادر دارم.
+سه خواهر > Ich habe drei Schwestern. | سه خواهر دارم.
+خواهر و برادر ندارم > Ich habe keine Geschwister. | خواهر و برادر ندارم.
+بچه ندارم > Ich habe keine Kinder. | بچه ندارم.
+برادر ندارم > Ich habe keinen Bruder. | برادر ندارم.
+خواهر ندارم > Ich habe keine Schwester. | خواهر ندارم.
+یک برادر و یک خواهر > Ich habe einen Bruder und eine Schwester. | یک برادر و یک خواهر دارم.
+
+#drill بپرس و تعریف کن | جمله را برای شخص داخل کروشه بگو؛ علامت سؤال یعنی سؤال بپرس.
+= [du?] Ich habe Geschwister. > Hast du Geschwister? | خواهر و برادر داری؟
+[du?] Ich bin verheiratet. > Bist du verheiratet? | تو متأهلی؟
+[Sie?] Ich habe Kinder. > Haben Sie Kinder? | شما بچه دارید؟
+[Sie?] Ich bin ledig. > Sind Sie ledig? | شما مجرد هستید؟
+[ihr?] Wir haben zwei Kinder. > Habt ihr zwei Kinder? | شما دو بچه دارید؟
+[ihr?] Wir wohnen in Wien. > Wohnt ihr in Wien? | شما در وین زندگی می‌کنید؟
+[er] Ich habe eine Schwester. > Er hat eine Schwester. | او یک خواهر دارد.
+[sie] Ich bin verheiratet. > Sie ist verheiratet. | او متأهل است.
+[er] Ich studiere in Teheran. > Er studiert in Teheran. | او در تهران دانشجوست.
+[sie] Ich habe zwei Kinder. > Sie hat zwei Kinder. | او دو بچه دارد.
+[wir] Ich habe einen Sohn. > Wir haben einen Sohn. | ما یک پسر داریم.
+[du?] Meine Eltern wohnen in Wien. > Wohnen deine Eltern in Wien? | پدر و مادرت در وین زندگی می‌کنند؟
+[du?] Mein Bruder studiert. > Studiert dein Bruder? | برادرت دانشجوست؟
+
+#qa
+Wie heißt Rezas Vater? | اسم پدر رضا چیست؟ > Er heißt Ali. | اسمش علی است.
+Was ist Rezas Mutter von Beruf? | شغل مادر رضا چیست؟ > Sie ist Lehrerin. | او معلم است.
+Hat Reza Geschwister? | رضا خواهر و برادر دارد؟ > Ja, er hat einen Bruder und eine Schwester. | بله، یک برادر و یک خواهر دارد.
+Wo studiert Amir? | امیر کجا درس می‌خواند؟ > Er studiert in Teheran. | او در تهران درس می‌خواند.
+Ist Carmen verheiratet? | کارمن متأهل است؟ > Ja, sie ist verheiratet. Ihr Mann heißt David. | بله، متأهل است. اسم شوهرش داوید است.
+Wie heißen Carmens Kinder? | اسم بچه‌های کارمن چیست؟ > Sie heißen Max und Lena. | اسمشان ماکس و لناست.
+Wo wohnen Carmens Eltern? | پدر و مادر کارمن کجا زندگی می‌کنند؟ > Sie wohnen in Spanien. | آن‌ها در اسپانیا زندگی می‌کنند.
+* Hast du Geschwister? | خواهر و برادر داری؟ > Ja, ich habe einen Bruder und eine Schwester. | بله، یک برادر و یک خواهر دارم.
+* Bist du verheiratet? | متأهلی؟ > Nein, ich bin ledig. | نه، مجردم.
+* Wo wohnen deine Eltern? | پدر و مادرت کجا زندگی می‌کنند؟ > Meine Eltern wohnen in Schiras. | پدر و مادرم در شیراز زندگی می‌کنند.
+
+#translate
+این پدر من است. > Das ist mein Vater.
+این مادرم است؛ اسمش پریساست. > Das ist meine Mutter. Sie heißt Parisa.
+خواهر و برادر داری؟ > Hast du Geschwister?
+یک برادر و یک خواهر دارم. > Ich habe einen Bruder und eine Schwester.
+من مجردم. > Ich bin ledig.
+خواهرم متأهل است. > Meine Schwester ist verheiratet.
+او (زن) دو بچه دارد. > Sie hat zwei Kinder.
+بچه ندارم. > Ich habe keine Kinder.
+شما بچه دارید؟ (رسمی) > Haben Sie Kinder?
+برادرم در تهران دانشجوست. > Mein Bruder studiert in Teheran.
+پدر و مادرم در شیراز زندگی می‌کنند. > Meine Eltern wohnen in Schiras. || Meine Eltern leben in Schiras.
+این دوستم کریم است. > Das ist mein Freund Karim.
+اسم پسر کارمن ماکس است. > Carmens Sohn heißt Max. || Der Sohn von Carmen heißt Max.
+پدرم معلم است. > Mein Vater ist Lehrer.

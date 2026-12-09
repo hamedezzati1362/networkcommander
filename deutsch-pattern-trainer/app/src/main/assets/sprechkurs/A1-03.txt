@@ -1,0 +1,145 @@
+#lesson A1-03
+#title Im Kaffeehaus | در کافه
+#pattern Ich hätte gern einen … / eine … / ein … ‖ Ich nehme … ‖ Was kostet …? ‖ Das macht … Euro.
+#why مؤدبانه‌ترین شکل سفارش دادن این دو جمله است؛ مثل «… میل دارم» در فارسی. ‖ Ich hätte gern einen Tee. ‖ Ich möchte einen Tee.
+#why بعد از فعل‌های گرفتن، خواستن و داشتن، حرف تعریف مذکر عوض می‌شود؛ مؤنث و خنثی نه. ‖ Ich nehme einen Apfelstrudel. ‖ Ich hätte gern eine Melange. ‖ Ich möchte ein Glas Wasser.
+#why فعل‌های «گرفتن» و «خوردن» برای تو و او شکلشان عوض می‌شود. ‖ Nimmst du einen Tee? ‖ Er isst einen Apfelstrudel.
+#why در سفارش، واحدِ لیوان و فنجان جمع بسته نمی‌شود. ‖ Zwei Kaffee, bitte. ‖ Zwei Glas Wasser, bitte.
+#why قیمت را این‌طور می‌خوانند: اول یورو، بعد سنت؛ کلمهٔ سنت گفته نمی‌شود. ‖ Das macht vier Euro fünfzig.
+
+#words
+möchten | میل داشتن، خواستن (مؤدبانه) | möchte möchtest
+hätte gern | … میل دارم (برای سفارش) | hätte
+nehmen | گرفتن، برداشتن | nehme nimmst nimmt
+trinken | نوشیدن | trinke trinkst trinkt
+essen | خوردن | esse isst
+kosten | قیمت داشتن | kostet
+zahlen | پرداختن، حساب کردن | zahle zahlst zahlt
+machen | کردن؛ (در حساب) شدن | mache machst macht
+stimmen | درست بودن | stimmt
+der Kaffee | قهوه
+die Melange | ملانژ (قهوه با شیر، به سبک وین)
+der Tee | چای
+das Wasser | آب
+die Milch | شیر
+der Orangensaft | آب پرتقال
+der Apfelstrudel | اشترودل سیب
+das Glas | لیوان
+die Tasse | فنجان
+der Euro | یورو
+getrennt | جدا
+der Ober | گارسون (در کافه‌های وین)
+das Kaffeehaus | کافه (به سبک وین)
+
+#story Im Kaffeehaus | در کافه
+#cast Ober m ‖ Carmen f ‖ Reza m
+Ober: Grüß Gott! Was möchten Sie trinken? | سلام! چه میل دارید؟
+Carmen: Ich hätte gern eine Melange, bitte. | من یک ملانژ میل دارم، لطفاً.
+Ober: Und Sie? | و شما؟
+Reza: Was kostet ein Orangensaft? | آب پرتقال چند است؟
+Ober: Ein Orangensaft kostet vier Euro. | آب پرتقال چهار یورو است.
+Reza: Gut, dann nehme ich einen Orangensaft. | خوب، پس یک آب پرتقال می‌گیرم.
+Ober: Möchten Sie auch etwas essen? | چیزی هم میل دارید بخورید؟
+Carmen: Ja, ich nehme einen Apfelstrudel. | بله، من یک اشترودل سیب می‌گیرم.
+Reza: Für mich auch einen Apfelstrudel, bitte. Und ein Glas Wasser. | برای من هم یک اشترودل سیب، لطفاً. و یک لیوان آب.
+Ober: Sehr gern. | با کمال میل.
+Reza: Carmen, was ist eine Melange? | کارمن، ملانژ چیه؟
+Carmen: Das ist ein Kaffee mit Milch. Im Kaffeehaus trinkt man oft Melange. | قهوه با شیر است. در کافه‌های وین زیاد ملانژ می‌نوشند.
+Reza: Und der Apfelstrudel ist super! | و اشترودل سیب عالیه!
+Carmen: Herr Ober, zahlen bitte! | آقا، حساب لطفاً!
+Ober: Zusammen oder getrennt? | با هم یا جدا؟
+Reza: Zusammen, bitte. Ich zahle heute. | با هم، لطفاً. امروز من حساب می‌کنم.
+Carmen: Oh, danke, Reza! | اوه، ممنون رضا!
+Ober: Das macht siebzehn Euro achtzig. | می‌شود هفده یورو و هشتاد سنت.
+Reza: Zwanzig, bitte. Stimmt so. | بیست، لطفاً. باقی‌اش مال خودتان.
+Ober: Danke schön! Auf Wiedersehen! | خیلی ممنون! خداحافظ!
+? Trinkt Carmen eine Melange? | ja | آیا کارمن ملانژ می‌نوشد؟ | Ja, sie trinkt eine Melange.
+? Kostet ein Orangensaft fünf Euro? | nein | آیا آب پرتقال پنج یورو است؟ | Nein, ein Orangensaft kostet vier Euro.
+? Nimmt Reza einen Tee? | nein | آیا رضا چای می‌گیرد؟ | Nein, er nimmt einen Orangensaft.
+? Essen Carmen und Reza einen Apfelstrudel? | ja | آیا کارمن و رضا اشترودل سیب می‌خورند؟ | Ja, sie essen einen Apfelstrudel.
+? Ist eine Melange ein Tee mit Milch? | nein | آیا ملانژ چای با شیر است؟ | Nein, das ist ein Kaffee mit Milch.
+? Zahlen sie getrennt? | nein | آیا جدا حساب می‌کنند؟ | Nein, sie zahlen zusammen. Reza zahlt.
+? Macht das siebzehn Euro achtzig? | ja | آیا حساب هفده یورو و هشتاد سنت می‌شود؟ | Ja, das macht siebzehn Euro achtzig.
+
+#shadow
+Ich hätte gern / eine Melange, / bitte. | یک ملانژ میل دارم، لطفاً.
+Ich möchte / einen Tee / mit Milch. | یک چای با شیر می‌خواهم.
+Was kostet / ein Orangensaft? | آب پرتقال چند است؟
+Ich nehme / einen Apfelstrudel. | یک اشترودل سیب می‌گیرم.
+Für mich / ein Glas Wasser, / bitte. | برای من یک لیوان آب، لطفاً.
+Zahlen, / bitte! | حساب، لطفاً!
+Zusammen / oder getrennt? | با هم یا جدا؟
+Das macht / siebzehn Euro / achtzig. | می‌شود هفده یورو و هشتاد سنت.
+Stimmt so. | باقی‌اش مال خودتان.
+
+#drill سفارش بده | مؤدبانه سفارش بده؛ حرف تعریف را درست بگو.
+= یک چای > Ich hätte gern einen Tee, bitte. | یک چای میل دارم، لطفاً.
+یک قهوه > Ich hätte gern einen Kaffee, bitte. | یک قهوه میل دارم، لطفاً.
+یک ملانژ > Ich hätte gern eine Melange, bitte. | یک ملانژ میل دارم، لطفاً.
+یک آب پرتقال > Ich hätte gern einen Orangensaft, bitte. | یک آب پرتقال میل دارم، لطفاً.
+یک لیوان آب > Ich hätte gern ein Glas Wasser, bitte. | یک لیوان آب میل دارم، لطفاً.
+یک فنجان چای > Ich hätte gern eine Tasse Tee, bitte. | یک فنجان چای میل دارم، لطفاً.
+یک اشترودل سیب > Ich hätte gern einen Apfelstrudel, bitte. | یک اشترودل سیب میل دارم، لطفاً.
+یک آب > Ich hätte gern ein Wasser, bitte. | یک آب میل دارم، لطفاً.
+دو قهوه > Ich hätte gern zwei Kaffee, bitte. | دو قهوه میل دارم، لطفاً.
+یک قهوه با شیر > Ich hätte gern einen Kaffee mit Milch, bitte. | یک قهوه با شیر میل دارم، لطفاً.
+یک چای بدون شیر > Ich hätte gern einen Tee ohne Milch, bitte. | یک چای بدون شیر میل دارم، لطفاً.
+دو لیوان آب > Ich hätte gern zwei Glas Wasser, bitte. | دو لیوان آب میل دارم، لطفاً.
+
+#drill کی چی می‌خواهد؟ | جمله را برای شخص داخل کروشه بگو؛ علامت سؤال یعنی سؤال بپرس.
+= [er] Ich möchte einen Tee. > Er möchte einen Tee. | او یک چای می‌خواهد.
+[sie] Ich möchte eine Melange. > Sie möchte eine Melange. | او یک ملانژ می‌خواهد.
+[du?] Ich möchte einen Kaffee. > Möchtest du einen Kaffee? | قهوه می‌خواهی؟
+[Sie?] Ich möchte etwas essen. > Möchten Sie etwas essen? | چیزی میل دارید بخورید؟
+[wir] Ich möchte zahlen. > Wir möchten zahlen. | ما می‌خواهیم حساب کنیم.
+[er] Ich nehme einen Apfelstrudel. > Er nimmt einen Apfelstrudel. | او یک اشترودل سیب می‌گیرد.
+[du?] Ich nehme einen Orangensaft. > Nimmst du einen Orangensaft? | آب پرتقال می‌گیری؟
+[sie] Ich trinke Kaffee mit Milch. > Sie trinkt Kaffee mit Milch. | او قهوه با شیر می‌نوشد.
+[du?] Ich trinke Tee. > Trinkst du Tee? | چای می‌نوشی؟
+[er] Ich esse einen Apfelstrudel. > Er isst einen Apfelstrudel. | او اشترودل سیب می‌خورد.
+[du?] Ich esse etwas. > Isst du etwas? | چیزی می‌خوری؟
+[er] Ich zahle zusammen. > Er zahlt zusammen. | او حساب همه را با هم می‌پردازد.
+[wir] Ich zahle getrennt. > Wir zahlen getrennt. | ما جدا حساب می‌کنیم.
+
+#drill چند است؟ | به سؤال جواب بده؛ قیمت یا چیزی که می‌خواهی داخل کروشه است.
+= [3,50 €] Was kostet ein Tee? > Ein Tee kostet drei Euro fünfzig. | چای سه یورو و پنجاه سنت است.
+[4,80 €] Was kostet eine Melange? > Eine Melange kostet vier Euro achtzig. | ملانژ چهار یورو و هشتاد سنت است.
+[5,20 €] Was kostet ein Apfelstrudel? > Ein Apfelstrudel kostet fünf Euro zwanzig. | اشترودل سیب پنج یورو و بیست سنت است.
+[2 €] Was kostet ein Glas Wasser? > Ein Glas Wasser kostet zwei Euro. | یک لیوان آب دو یورو است.
+[4 €] Was kostet ein Orangensaft? > Ein Orangensaft kostet vier Euro. | آب پرتقال چهار یورو است.
+[3,90 €] Was kostet ein Kaffee? > Ein Kaffee kostet drei Euro neunzig. | قهوه سه یورو و نود سنت است.
+[12,60 €] Was macht das? > Das macht zwölf Euro sechzig. | می‌شود دوازده یورو و شصت سنت.
+[17,80 €] Was macht das zusammen? > Das macht siebzehn Euro achtzig. | روی هم می‌شود هفده یورو و هشتاد سنت.
+[9,40 €] Was macht das? > Das macht neun Euro vierzig. | می‌شود نه یورو و چهل سنت.
+[Tee] Was möchten Sie trinken? > Ich hätte gern einen Tee, bitte. | یک چای میل دارم، لطفاً.
+[Melange] Was möchten Sie trinken? > Ich hätte gern eine Melange, bitte. | یک ملانژ میل دارم، لطفاً.
+[Apfelstrudel] Möchten Sie etwas essen? > Ja, ich nehme einen Apfelstrudel. | بله، یک اشترودل سیب می‌گیرم.
+[getrennt] Zusammen oder getrennt? > Getrennt, bitte. | جدا، لطفاً.
+
+#qa
+Was trinkt Carmen? | کارمن چه می‌نوشد؟ > Sie trinkt eine Melange. | او ملانژ می‌نوشد.
+Was kostet ein Orangensaft? | آب پرتقال چند است؟ > Ein Orangensaft kostet vier Euro. | آب پرتقال چهار یورو است.
+Was nimmt Reza? | رضا چه می‌گیرد؟ > Er nimmt einen Orangensaft, einen Apfelstrudel und ein Glas Wasser. | یک آب پرتقال، یک اشترودل سیب و یک لیوان آب.
+Was ist eine Melange? | ملانژ چیست؟ > Das ist ein Kaffee mit Milch. | قهوه با شیر است.
+Wer zahlt? | چه کسی حساب می‌کند؟ > Reza zahlt. | رضا حساب می‌کند.
+Was macht das? | حساب چقدر می‌شود؟ > Das macht siebzehn Euro achtzig. | هفده یورو و هشتاد سنت.
+* Was möchten Sie trinken? | چه میل دارید بنوشید؟ > Ich hätte gern einen Tee, bitte. | یک چای میل دارم، لطفاً.
+* Möchten Sie auch etwas essen? | چیزی هم میل دارید بخورید؟ > Ja, ich nehme einen Apfelstrudel. | بله، یک اشترودل سیب می‌گیرم.
+* Zusammen oder getrennt? | با هم یا جدا؟ > Getrennt, bitte. | جدا، لطفاً.
+* Trinkst du Kaffee mit Milch? | قهوه را با شیر می‌نوشی؟ > Ja, ich trinke Kaffee mit Milch. | بله، قهوه را با شیر می‌نوشم.
+
+#translate
+یک ملانژ میل دارم، لطفاً. > Ich hätte gern eine Melange, bitte. || Ich möchte eine Melange, bitte.
+آب پرتقال چند است؟ > Was kostet ein Orangensaft?
+یک اشترودل سیب می‌گیرم. > Ich nehme einen Apfelstrudel.
+یک لیوان آب، لطفاً. > Ein Glas Wasser, bitte.
+حساب، لطفاً! > Zahlen, bitte!
+با هم یا جدا؟ > Zusammen oder getrennt?
+جدا، لطفاً. > Getrennt, bitte.
+می‌شود ده یورو. > Das macht zehn Euro.
+باقی‌اش مال خودتان. > Stimmt so.
+چیزی میل دارید بخورید؟ > Möchten Sie etwas essen?
+قهوه می‌خواهی؟ > Möchtest du einen Kaffee?
+او (مرد) چای بدون شیر می‌نوشد. > Er trinkt Tee ohne Milch.
+در وین زیاد ملانژ می‌نوشند. > In Wien trinkt man oft Melange.
+امروز من حساب می‌کنم. > Ich zahle heute. || Heute zahle ich.

@@ -1,0 +1,144 @@
+#lesson A1-05
+#title Mein Tag | روز من
+#pattern Ich stehe um … auf. ‖ Um sieben stehe ich auf. ‖ Zuerst …, dann …, danach … ‖ Wann fängt … an?
+#why بعضی فعل‌ها دو تکه‌اند: تکهٔ کوچک جدا می‌شود و به آخر جمله می‌رود. ‖ Ich stehe um sechs auf. ‖ Ich rufe meine Mutter an.
+#why اگر جمله با زمان شروع شود، فعل دوم می‌ماند و فاعل بعد از فعل می‌آید. ‖ Um sechs stehe ich auf. ‖ Am Abend lerne ich Deutsch.
+#why «نیم» در ساعت آلمانی یعنی نیم ساعت مانده به ساعت بعد؛ پس ساعت شش و نیم یعنی «نیمِ هفت». ‖ Es ist halb sieben. ‖ Ich stehe um halb sechs auf.
+#why ربع را با «بعد از» و «مانده به» می‌گویند. ‖ Um Viertel nach zwölf. ‖ Um Viertel vor acht.
+#why برنامهٔ روزت را با «اول، بعد، بعدش» تعریف کن؛ بعد از هر کدام فعل می‌آید. ‖ Zuerst dusche ich. ‖ Dann frühstücke ich. ‖ Danach fahre ich zur Arbeit.
+
+#words
+aufstehen | از خواب بیدار شدن، بلند شدن | stehe stehst steht
+duschen | دوش گرفتن | dusche duschst duscht
+frühstücken | صبحانه خوردن | frühstücke frühstückst frühstückt
+anfangen | شروع شدن، شروع کردن | fange fängst fängt
+einkaufen | خرید کردن | kaufe kaufst kauft
+anrufen | تلفن زدن | rufe rufst ruft
+fernsehen | تلویزیون نگاه کردن | sehe siehst sieht fern
+schlafen | خوابیدن | schlafe schläfst schläft
+die Arbeit | کار، محل کار
+nach Hause | به خانه
+die U-Bahn | مترو
+halb | نیم
+das Viertel | ربع
+früh | زود
+spät | دیر
+meistens | معمولاً، بیشتر وقت‌ها
+zuerst | اول
+danach | بعدش، بعد از آن
+der Mittag | ظهر
+der Feierabend | پایان روز کاری
+müde | خسته
+recht haben | حق داشتن | recht
+
+#story Mein Tag | روز من
+#cast Carmen f ‖ Reza m
+Carmen: Guten Morgen, Reza! Du bist so müde. Wann stehst du denn auf? | صبح بخیر رضا! خیلی خسته‌ای. مگر کی بیدار می‌شوی؟
+Reza: Ich stehe jeden Tag um halb sechs auf. | من هر روز ساعت پنج و نیم بیدار می‌شوم.
+Carmen: Um halb sechs? Das ist sehr früh! | پنج و نیم؟ خیلی زود است!
+Reza: Ja. Zuerst dusche ich, dann frühstücke ich. | آره. اول دوش می‌گیرم، بعد صبحانه می‌خورم.
+Reza: Um halb sieben fahre ich mit der U-Bahn zur Arbeit. | ساعت شش و نیم با مترو به سر کار می‌روم.
+Carmen: Und wann fängt deine Arbeit an? | و کارت کی شروع می‌شود؟
+Reza: Meine Arbeit fängt um sieben Uhr an. | کارم ساعت هفت شروع می‌شود.
+Carmen: Und wann hast du Feierabend? | و کی کارت تمام می‌شود؟
+Reza: Um vier. Danach kaufe ich ein. | ساعت چهار. بعدش خرید می‌کنم.
+Carmen: Und am Abend? | و عصر؟
+Reza: Am Abend lerne ich Deutsch. Um neun rufe ich meine Eltern an. | عصر آلمانی می‌خوانم. ساعت نه به پدر و مادرم زنگ می‌زنم.
+Carmen: Siehst du am Abend fern? | عصرها تلویزیون نگاه می‌کنی؟
+Reza: Nein, meistens nicht. Ich habe keine Zeit. | نه، معمولاً نه. وقت ندارم.
+Carmen: Und wann gehst du schlafen? | و کی می‌روی بخوابی؟
+Reza: Meistens spät, um halb zwölf. | معمولاً دیر، ساعت یازده و نیم.
+Carmen: Das ist zu spät, Reza! Du musst früh schlafen gehen. | خیلی دیر است رضا! باید زود بخوابی.
+Reza: Ja, du hast recht. | آره، حق با توست.
+Carmen: Wir essen um zwölf zu Mittag. Isst du heute mit uns? | ما ساعت دوازده ناهار می‌خوریم. امروز با ما ناهار می‌خوری؟
+Reza: Gern! Um Viertel nach zwölf habe ich Zeit. | با کمال میل! ساعت دوازده و ربع وقت دارم.
+? Steht Reza um halb sechs auf? | ja | آیا رضا ساعت پنج و نیم بیدار می‌شود؟ | Ja, er steht um halb sechs auf.
+? Frühstückt Reza zuerst? | nein | آیا رضا اول صبحانه می‌خورد؟ | Nein, zuerst duscht er, dann frühstückt er.
+? Fährt Reza mit der U-Bahn zur Arbeit? | ja | آیا رضا با مترو به سر کار می‌رود؟ | Ja, er fährt mit der U-Bahn zur Arbeit.
+? Fängt seine Arbeit um acht Uhr an? | nein | آیا کارش ساعت هشت شروع می‌شود؟ | Nein, sie fängt um sieben Uhr an.
+? Kauft Reza nach der Arbeit ein? | ja | آیا رضا بعد از کار خرید می‌کند؟ | Ja, nach der Arbeit kauft er ein.
+? Sieht Reza am Abend oft fern? | nein | آیا رضا عصرها زیاد تلویزیون نگاه می‌کند؟ | Nein, meistens sieht er nicht fern.
+? Ruft Reza am Abend seine Eltern an? | ja | آیا رضا عصر به پدر و مادرش زنگ می‌زند؟ | Ja, um neun ruft er seine Eltern an.
+
+#shadow
+Ich stehe / um halb sechs / auf. | ساعت پنج و نیم بیدار می‌شوم.
+Zuerst dusche ich, / dann / frühstücke ich. | اول دوش می‌گیرم، بعد صبحانه می‌خورم.
+Meine Arbeit / fängt um sieben Uhr / an. | کارم ساعت هفت شروع می‌شود.
+Um vier / habe ich / Feierabend. | ساعت چهار کارم تمام می‌شود.
+Danach / kaufe ich / ein. | بعدش خرید می‌کنم.
+Am Abend / rufe ich / meine Eltern an. | عصر به پدر و مادرم زنگ می‌زنم.
+Wann / stehst du / auf? | کی بیدار می‌شوی؟
+Du hast / recht. | حق با توست.
+
+#drill کی؟ | با فعل و زمانِ داده‌شده بگو چه کار می‌کنی؛ تکهٔ کوچک فعل به آخر جمله می‌رود.
+= [aufstehen] um sechs > Ich stehe um sechs auf. | ساعت شش بیدار می‌شوم.
+[aufstehen] um halb sieben > Ich stehe um halb sieben auf. | ساعت شش و نیم بیدار می‌شوم.
+[einkaufen] am Samstag > Ich kaufe am Samstag ein. | شنبه خرید می‌کنم.
+[anrufen] meine Mutter > Ich rufe meine Mutter an. | به مادرم زنگ می‌زنم.
+[fernsehen] am Abend > Ich sehe am Abend fern. | عصر تلویزیون نگاه می‌کنم.
+[anfangen] die Arbeit, um acht > Die Arbeit fängt um acht an. | کار ساعت هشت شروع می‌شود.
+[anrufen] meinen Bruder > Ich rufe meinen Bruder an. | به برادرم زنگ می‌زنم.
+[einkaufen] nach der Arbeit > Ich kaufe nach der Arbeit ein. | بعد از کار خرید می‌کنم.
+[aufstehen] um Viertel nach sechs > Ich stehe um Viertel nach sechs auf. | ساعت شش و ربع بیدار می‌شوم.
+[fernsehen] am Sonntag > Ich sehe am Sonntag fern. | یکشنبه تلویزیون نگاه می‌کنم.
+[anrufen] Carmen > Ich rufe Carmen an. | به کارمن زنگ می‌زنم.
+[anfangen] der Kurs, um sechs > Der Kurs fängt um sechs an. | کلاس ساعت شش شروع می‌شود.
+
+#drill زمان اول | جمله را با کلمه‌های داخل کروشه شروع کن؛ فعل باز هم دوم است.
+= [Um sieben] Ich stehe um sieben auf. > Um sieben stehe ich auf. | ساعت هفت بیدار می‌شوم.
+[Zuerst] Ich dusche zuerst. > Zuerst dusche ich. | اول دوش می‌گیرم.
+[Dann] Ich frühstücke dann. > Dann frühstücke ich. | بعد صبحانه می‌خورم.
+[Am Abend] Ich lerne am Abend Deutsch. > Am Abend lerne ich Deutsch. | عصر آلمانی می‌خوانم.
+[Danach] Ich kaufe danach ein. > Danach kaufe ich ein. | بعدش خرید می‌کنم.
+[Heute] Ich muss heute arbeiten. > Heute muss ich arbeiten. | امروز باید کار کنم.
+[Am Samstag] Ich gehe am Samstag ins Kino. > Am Samstag gehe ich ins Kino. | شنبه به سینما می‌روم.
+[Um vier] Ich habe um vier Feierabend. > Um vier habe ich Feierabend. | ساعت چهار کارم تمام می‌شود.
+[Meistens] Ich sehe meistens nicht fern. > Meistens sehe ich nicht fern. | معمولاً تلویزیون نگاه نمی‌کنم.
+[Um neun] Ich rufe um neun meine Eltern an. > Um neun rufe ich meine Eltern an. | ساعت نه به پدر و مادرم زنگ می‌زنم.
+[Am Sonntag] Ich schlafe am Sonntag bis neun. > Am Sonntag schlafe ich bis neun. | یکشنبه تا ساعت نه می‌خوابم.
+[Um fünf] Ich fahre um fünf nach Hause. > Um fünf fahre ich nach Hause. | ساعت پنج به خانه می‌روم.
+[Leider] Ich habe leider keine Zeit. > Leider habe ich keine Zeit. | متأسفانه وقت ندارم.
+
+#drill بپرس و تعریف کن | جمله را برای شخص داخل کروشه بگو؛ علامت سؤال یعنی سؤال بپرس.
+= [du?] Ich stehe früh auf. > Stehst du früh auf? | زود بیدار می‌شوی؟
+[er] Ich stehe um sechs auf. > Er steht um sechs auf. | او ساعت شش بیدار می‌شود.
+[du? wann] Ich stehe um sechs auf. > Wann stehst du auf? | کی بیدار می‌شوی؟
+[sie] Ich kaufe am Samstag ein. > Sie kauft am Samstag ein. | او شنبه خرید می‌کند.
+[du?] Ich kaufe heute ein. > Kaufst du heute ein? | امروز خرید می‌کنی؟
+[er] Ich rufe meine Mutter an. > Er ruft seine Mutter an. | او به مادرش زنگ می‌زند.
+[du?] Ich rufe Carmen an. > Rufst du Carmen an? | به کارمن زنگ می‌زنی؟
+[sie] Ich sehe am Abend fern. > Sie sieht am Abend fern. | او عصر تلویزیون نگاه می‌کند.
+[du?] Ich sehe oft fern. > Siehst du oft fern? | زیاد تلویزیون نگاه می‌کنی؟
+[er] Ich schlafe meistens spät. > Er schläft meistens spät. | او معمولاً دیر می‌خوابد.
+[du? wann] Meine Arbeit fängt um acht an. > Wann fängt deine Arbeit an? | کارت کی شروع می‌شود؟
+[sie] Ich frühstücke um sieben. > Sie frühstückt um sieben. | او ساعت هفت صبحانه می‌خورد.
+[du? wann] Ich habe um vier Feierabend. > Wann hast du Feierabend? | کی کارت تمام می‌شود؟
+
+#qa
+Wann steht Reza auf? | رضا کی بیدار می‌شود؟ > Er steht um halb sechs auf. | او ساعت پنج و نیم بیدار می‌شود.
+Was macht Reza zuerst? | رضا اول چه کار می‌کند؟ > Zuerst duscht er. | اول دوش می‌گیرد.
+Wie fährt Reza zur Arbeit? | رضا چطور به سر کار می‌رود؟ > Er fährt mit der U-Bahn. | با مترو می‌رود.
+Wann fängt seine Arbeit an? | کارش کی شروع می‌شود؟ > Sie fängt um sieben Uhr an. | ساعت هفت شروع می‌شود.
+Wann hat Reza Feierabend? | کار رضا کی تمام می‌شود؟ > Um vier hat er Feierabend. | ساعت چهار کارش تمام می‌شود.
+Was macht er nach der Arbeit? | بعد از کار چه کار می‌کند؟ > Er kauft ein. | خرید می‌کند.
+Wen ruft Reza am Abend an? | رضا عصر به چه کسی زنگ می‌زند؟ > Er ruft seine Eltern an. | به پدر و مادرش زنگ می‌زند.
+* Wann stehst du auf? | تو کی بیدار می‌شوی؟ > Ich stehe um sechs auf. | ساعت شش بیدار می‌شوم.
+* Wann fängt deine Arbeit an? | کارت کی شروع می‌شود؟ > Meine Arbeit fängt um acht an. | کارم ساعت هشت شروع می‌شود.
+* Was machst du am Abend? | عصرها چه کار می‌کنی؟ > Am Abend lerne ich Deutsch. | عصرها آلمانی می‌خوانم.
+* Siehst du oft fern? | زیاد تلویزیون نگاه می‌کنی؟ > Nein, meistens sehe ich nicht fern. | نه، معمولاً تلویزیون نگاه نمی‌کنم.
+
+#translate
+ساعت شش بیدار می‌شوم. > Ich stehe um sechs auf. || Um sechs stehe ich auf.
+اول دوش می‌گیرم، بعد صبحانه می‌خورم. > Zuerst dusche ich, dann frühstücke ich.
+کارم ساعت هشت شروع می‌شود. > Meine Arbeit fängt um acht an. || Meine Arbeit fängt um acht Uhr an.
+ساعت پنج کارم تمام می‌شود. > Um fünf habe ich Feierabend. || Ich habe um fünf Feierabend.
+بعد از کار خرید می‌کنم. > Nach der Arbeit kaufe ich ein. || Ich kaufe nach der Arbeit ein.
+عصرها به مادرم زنگ می‌زنم. > Am Abend rufe ich meine Mutter an. || Ich rufe am Abend meine Mutter an.
+تو کی بیدار می‌شوی؟ > Wann stehst du auf?
+او (مرد) زیاد تلویزیون نگاه می‌کند. > Er sieht oft fern.
+با مترو به سر کار می‌روم. > Ich fahre mit der U-Bahn zur Arbeit.
+ساعت شش و نیم بیدار می‌شوم. > Ich stehe um halb sieben auf. || Um halb sieben stehe ich auf.
+ساعت هفت و ربع به خانه می‌روم. > Um Viertel nach sieben fahre ich nach Hause. || Ich gehe um Viertel nach sieben nach Hause.
+حق با توست. > Du hast recht.
+خیلی خسته‌ام. > Ich bin sehr müde.
+معمولاً دیر می‌خوابم. > Meistens gehe ich spät schlafen. || Ich gehe meistens spät schlafen.
