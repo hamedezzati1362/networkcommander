@@ -102,12 +102,10 @@ class ProgressRepository(private val dao: ProgressDao, private val fsrs: Fsrs = 
         return passed
     }
 
-    /** A lesson is open when it is the first one or the previous lesson's mastery test was passed. */
-    fun isUnlocked(index: CourseIndex, lesson: Lesson, progress: Map<String, LessonProgressEntity>, unlockAll: Boolean): Boolean {
-        if (unlockAll || !lesson.isWritten) return lesson.isWritten
-        val prev = index.course.lessons.filter { it.globalIndex < lesson.globalIndex }.maxByOrNull { it.globalIndex } ?: return true
-        return progress[prev.id]?.passed == true
-    }
+    /** Every written lesson is open: the learner chooses the order (passing the test only marks the lesson ✅). */
+    @Suppress("UNUSED_PARAMETER")
+    fun isUnlocked(index: CourseIndex, lesson: Lesson, progress: Map<String, LessonProgressEntity>, unlockAll: Boolean): Boolean =
+        lesson.isWritten
 
     /** Mastery of every bank pattern, re-derived from the whole answer history whenever it changes. */
     fun patternProgress(bank: PatternBank, patternsOf: (String) -> List<String>): Flow<Map<String, PatternProgress>> =

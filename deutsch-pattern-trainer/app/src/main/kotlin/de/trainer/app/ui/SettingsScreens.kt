@@ -131,7 +131,6 @@ fun SettingsScreen(course: Course) {
         }
         SectionCard("تمرین") {
             Toggle("بررسی دستوری آنلاین نوشته‌ها (LanguageTool، رایگان، بدون کلید)", s.grammarCheckOnline) { v -> upd { it.copy(grammarCheckOnline = v) } }
-            Toggle("باز کردن همهٔ درس‌ها (بدون قفل)", s.unlockAll) { v -> upd { it.copy(unlockAll = v) } }
         }
         SectionCard("هوش مصنوعی (پارتنر گفت‌وگو / ممتحن — برای ترم‌های بالاتر)") {
             Text("بدون آن همه‌چیز کار می‌کند. با فعال‌کردن Claude، در مرحلهٔ گفت‌وگوی هر درس یک پارتنر آزاد اضافه می‌شود که فقط با الگوها و واژه‌های خوانده‌شده حرف می‌زند و غلط‌ها را تصحیح می‌کند.",

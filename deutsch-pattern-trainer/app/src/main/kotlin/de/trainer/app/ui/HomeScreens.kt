@@ -134,10 +134,7 @@ fun TermScreen(course: Course, termId: String, go: (Screen) -> Unit) {
             }
         }
         if (course.index.examOf(termId) != null) item {
-            val allPassed = lessons.all { progress[it.id]?.passed == true } || settings.unlockAll
-            Button(onClick = { go(Screen.Exam(termId)) }, enabled = allPassed, modifier = Modifier.fillMaxWidth()) {
-                Text(if (allPassed) "آزمون پایان ترم" else "آزمون پایان ترم (بعد از قبولی در همهٔ درس‌ها)")
-            }
+            Button(onClick = { go(Screen.Exam(termId)) }, modifier = Modifier.fillMaxWidth()) { Text("آزمون پایان ترم") }
         }
     }
 }

@@ -27,7 +27,7 @@ assets/content/german_course.content.json ──► CourseLoader ──► Cours
    e.g. “حال ← Perfekt”). UI: overview → section → part (guide → questions → result → next). Finished parts are kept in the `lesson_parts`
    DataStore (included in backups). `cleanFa()` removes internal topic codes (SB01 …) from learner-facing text.
 2. **Every answer** → `ProgressRepository.record`: attempt row; on error an `error_entry` (resolved after 3 correct in a row) and an ERROR card in FSRS.
-3. **Mastery test** (test mode, weighted) passes → the lesson's new words and patterns become VOCAB/PATTERN cards due tomorrow; the next lesson unlocks.
+3. **Mastery test** (test mode, weighted) passes → the lesson's new words and patterns become VOCAB/PATTERN cards due tomorrow. All written lessons are open from the start; passing only marks the lesson as passed.
 4. **Review** replays due cards: items as the original exercise, words as fa→de recall (typed or spoken), patterns as “say this sentence”.
 
 ## Pattern bank and per-pattern mastery
