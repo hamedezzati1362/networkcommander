@@ -1,0 +1,144 @@
+#lesson A1-06
+#title Auf dem Markt | در بازار
+#pattern Ich brauche einen … / eine … / ein … ‖ Haben Sie …? ‖ Was kostet …? / Was kosten …? ‖ Ein Kilo …, bitte. ‖ Sonst noch etwas? Das ist alles.
+#why وقتی چیزی را لازم داری، می‌خری یا برمی‌داری، فقط حرف تعریفِ اسم‌های مذکر عوض می‌شود؛ مؤنث و خنثی همان می‌مانند. ‖ Ich brauche einen Apfel. ‖ Ich brauche eine Tomate. ‖ Ich brauche ein Brot.
+#why برای قیمت یک چیز، فعل یک شکل دارد و برای چند چیز شکل دیگر. ‖ Was kostet der Käse? ‖ Was kosten die Äpfel?
+#why بعد از مقدار، مثل کیلو و گرم و بطری، اسم بدون حرف تعریف می‌آید. ‖ Ein Kilo Äpfel, bitte. ‖ Eine Flasche Wasser, bitte. ‖ 200 Gramm Käse, bitte.
+#why برای «ندارم» یک کلمهٔ منفی جلوی اسم می‌آید که مثل حرف تعریف عوض می‌شود. ‖ Ich habe kein Brot. ‖ Ich habe keinen Käse. ‖ Ich habe keine Milch.
+#why در اتریش برای بعضی خوراکی‌ها کلمهٔ خودشان را دارند؛ هر دو را بشناس. ‖ Paradeiser sind Tomaten. ‖ Erdäpfel sind Kartoffeln.
+
+#words
+der Markt | بازار
+das Obst | میوه
+das Gemüse | سبزی و صیفی
+der Apfel | سیب | Äpfel
+die Tomate | گوجه‌فرنگی | Tomaten
+der Paradeiser | گوجه‌فرنگی (در اتریش) | Paradeiser
+die Kartoffel | سیب‌زمینی | Kartoffeln
+der Erdapfel | سیب‌زمینی (در اتریش) | Erdäpfel
+das Brot | نان
+der Käse | پنیر
+das Ei | تخم‌مرغ | Eier
+das Kilo | کیلو
+das Gramm | گرم
+die Flasche | بطری | Flaschen
+das Stück | عدد، تکه
+brauchen | لازم داشتن | brauche brauchst braucht
+geben | دادن | gebe gibst gibt
+sagen | گفتن | sage sagst sagt
+teuer | گران
+billig | ارزان
+frisch | تازه
+sonst | دیگر، به‌جز این
+
+#story Auf dem Naschmarkt | در ناشمارکت
+#cast Reza m ‖ Carmen f ‖ Frau Berger f
+Reza: Carmen, ich brauche Obst und Gemüse. Kommst du mit auf den Markt? | کارمن، میوه و سبزی لازم دارم. با من به بازار می‌آیی؟
+Carmen: Gern! Ich brauche auch Brot und Käse. | با کمال میل! من هم نان و پنیر لازم دارم.
+Frau Berger: Grüß Gott! Was brauchen Sie? | سلام! چه لازم دارید؟
+Reza: Ein Kilo Äpfel, bitte. Was kosten die Äpfel? | یک کیلو سیب، لطفاً. سیب‌ها چند است؟
+Frau Berger: Zwei Euro fünfzig das Kilo. Sonst noch etwas? | کیلویی دو یورو و پنجاه. چیز دیگری هم می‌خواهید؟
+Reza: Haben Sie auch Tomaten? | گوجه‌فرنگی هم دارید؟
+Frau Berger: Paradeiser? Ja, natürlich. Die sind heute sehr frisch. | پارادایزر؟ بله، البته. امروز خیلی تازه‌اند.
+Carmen: Paradeiser? Was ist das? | پارادایزر؟ این دیگر چیست؟
+Frau Berger: Paradeiser sind Tomaten. In Österreich sagen wir Paradeiser. | پارادایزر همان گوجه‌فرنگی است. در اتریش می‌گوییم پارادایزر.
+Carmen: Ah, danke! Und was sind Erdäpfel? | آهان، ممنون! و اِرداپفل چیست؟
+Frau Berger: Erdäpfel sind Kartoffeln. | اِرداپفل همان سیب‌زمینی است.
+Reza: Und was kostet ein Kilo Paradeiser? | و یک کیلو گوجه‌فرنگی چند است؟
+Frau Berger: Ein Kilo kostet drei Euro. | هر کیلو سه یورو.
+Reza: Das ist nicht teuer. Ich nehme ein Kilo. | گران نیست. یک کیلو برمی‌دارم.
+Carmen: Und ich brauche ein Brot und 200 Gramm Käse. | و من یک نان و دویست گرم پنیر لازم دارم.
+Frau Berger: Brot und Käse habe ich leider nicht. Aber ich habe frische Eier. | نان و پنیر متأسفانه ندارم. اما تخم‌مرغ تازه دارم.
+Carmen: Gut, dann geben Sie mir bitte zehn Stück. | خوب، پس لطفاً ده تا به من بدهید.
+Frau Berger: Zehn Eier, ein Kilo Äpfel, ein Kilo Paradeiser. Sonst noch etwas? | ده تخم‌مرغ، یک کیلو سیب، یک کیلو گوجه‌فرنگی. چیز دیگری هم می‌خواهید؟
+Reza: Nein, danke. Das ist alles. Was macht das zusammen? | نه، ممنون. همین. روی هم چقدر می‌شود؟
+Frau Berger: Das macht neun Euro fünfzig. | می‌شود نه یورو و پنجاه.
+Reza: Hier, bitte. | بفرمایید.
+Frau Berger: Danke schön! Schönes Wochenende! | خیلی ممنون! آخر هفتهٔ خوبی داشته باشید!
+Carmen: Reza, der Käse hier ist billig. Ich kaufe noch Käse und eine Flasche Wasser. | رضا، پنیرِ این‌جا ارزان است. یک کم پنیر و یک بطری آب هم می‌خرم.
+? Braucht Reza Obst und Gemüse? | ja | آیا رضا میوه و سبزی لازم دارد؟ | Ja, er braucht Obst und Gemüse.
+? Sind Paradeiser Kartoffeln? | nein | آیا پارادایزر همان سیب‌زمینی است؟ | Nein, Paradeiser sind Tomaten.
+? Kostet ein Kilo Paradeiser fünf Euro? | nein | آیا یک کیلو گوجه‌فرنگی پنج یورو است؟ | Nein, ein Kilo kostet drei Euro.
+? Kauft Carmen bei Frau Berger Brot? | nein | آیا کارمن از خانم برگر نان می‌خرد؟ | Nein, Frau Berger hat kein Brot.
+? Nimmt Carmen zehn Eier? | ja | آیا کارمن ده تا تخم‌مرغ برمی‌دارد؟ | Ja, sie nimmt zehn Eier.
+? Macht das zusammen neun Euro fünfzig? | ja | آیا روی هم نه یورو و پنجاه می‌شود؟ | Ja, das macht neun Euro fünfzig.
+? Ist der Käse teuer? | nein | آیا پنیر گران است؟ | Nein, der Käse ist billig.
+
+#shadow
+Ich brauche / ein Kilo / Äpfel. | یک کیلو سیب لازم دارم.
+Haben Sie / auch / Tomaten? | گوجه‌فرنگی هم دارید؟
+Was kosten / die Paradeiser? | گوجه‌فرنگی‌ها چند است؟
+Geben Sie mir bitte / zehn Eier. | لطفاً ده تا تخم‌مرغ به من بدهید.
+Sonst / noch etwas? | چیز دیگری هم می‌خواهید؟
+Nein, danke. / Das ist alles. | نه، ممنون. همین.
+Das ist / nicht teuer. | گران نیست.
+Was macht das / zusammen? | روی هم چقدر می‌شود؟
+
+#drill چه لازم داری؟ | چیزی را که می‌شنوی با فعلِ روی برچسب آبی در یک جملهٔ کامل بگو.
+= [brauchen] der Apfel > Ich brauche einen Apfel. | یک سیب لازم دارم.
+[brauchen] die Tomate > Ich brauche eine Tomate. | یک گوجه‌فرنگی لازم دارم.
+[brauchen] das Ei > Ich brauche ein Ei. | یک تخم‌مرغ لازم دارم.
+[brauchen] der Käse, 200 Gramm > Ich brauche 200 Gramm Käse. | دویست گرم پنیر لازم دارم.
+[kaufen] das Brot > Ich kaufe ein Brot. | یک نان می‌خرم.
+[kaufen] die Flasche Wasser > Ich kaufe eine Flasche Wasser. | یک بطری آب می‌خرم.
+[kaufen] der Orangensaft > Ich kaufe einen Orangensaft. | یک آب پرتقال می‌خرم.
+[nehmen] das Kilo Äpfel > Ich nehme ein Kilo Äpfel. | یک کیلو سیب برمی‌دارم.
+[nehmen] der Kaffee > Ich nehme einen Kaffee. | یک قهوه برمی‌دارم.
+[nehmen] die Melange > Ich nehme eine Melange. | یک ملانژ برمی‌دارم.
+[brauchen] der Computer > Ich brauche einen Computer. | یک کامپیوتر لازم دارم.
+[kaufen] das Auto > Ich kaufe ein Auto. | یک ماشین می‌خرم.
+
+#drill چند است؟ | قیمتِ چیزی را که می‌شنوی بپرس؛ برای یک چیز و برای چند چیز فعل فرق دارد.
+= die Äpfel > Was kosten die Äpfel? | سیب‌ها چند است؟
+der Käse > Was kostet der Käse? | پنیر چند است؟
+die Paradeiser > Was kosten die Paradeiser? | گوجه‌فرنگی‌ها چند است؟
+das Brot > Was kostet das Brot? | نان چند است؟
+die Eier > Was kosten die Eier? | تخم‌مرغ‌ها چند است؟
+ein Kilo Kartoffeln > Was kostet ein Kilo Kartoffeln? | یک کیلو سیب‌زمینی چند است؟
+die Flasche Wasser > Was kostet die Flasche Wasser? | بطری آب چند است؟
+die Erdäpfel > Was kosten die Erdäpfel? | سیب‌زمینی‌ها چند است؟
+der Apfelstrudel > Was kostet der Apfelstrudel? | اشترودل سیب چند است؟
+das Gemüse > Was kostet das Gemüse? | سبزی چند است؟
+die Tomaten > Was kosten die Tomaten? | گوجه‌فرنگی‌ها چند است؟
+
+#drill دارید؟ | تو فروشنده‌ای؛ به سؤال جواب بده. برچسب آبی می‌گوید داری یا نداری.
+= [nein] Haben Sie Brot? > Nein, ich habe kein Brot. | نه، نان ندارم.
+[nein] Haben Sie Käse? > Nein, ich habe keinen Käse. | نه، پنیر ندارم.
+[nein] Haben Sie Tomaten? > Nein, ich habe keine Tomaten. | نه، گوجه‌فرنگی ندارم.
+[ja] Haben Sie Eier? > Ja, ich habe Eier. | بله، تخم‌مرغ دارم.
+[nein] Haben Sie Milch? > Nein, ich habe keine Milch. | نه، شیر ندارم.
+[nein] Haben Sie einen Apfelstrudel? > Nein, ich habe keinen Apfelstrudel. | نه، اشترودل سیب ندارم.
+[ja] Haben Sie Kartoffeln? > Ja, ich habe Kartoffeln. | بله، سیب‌زمینی دارم.
+[nein] Haben Sie Orangensaft? > Nein, ich habe keinen Orangensaft. | نه، آب پرتقال ندارم.
+[nein] Haben Sie Wasser? > Nein, ich habe kein Wasser. | نه، آب ندارم.
+[ja] Haben Sie Erdäpfel? > Ja, ich habe Erdäpfel. | بله، سیب‌زمینی دارم.
+[nein] Haben Sie Obst? > Nein, ich habe kein Obst. | نه، میوه ندارم.
+[nein] Haben Sie Gemüse? > Nein, ich habe kein Gemüse. | نه، سبزی ندارم.
+
+#qa
+Wohin gehen Reza und Carmen? | رضا و کارمن کجا می‌روند؟ > Sie gehen auf den Markt. | به بازار می‌روند.
+Was braucht Reza? | رضا چه لازم دارد؟ > Er braucht Obst und Gemüse. | میوه و سبزی لازم دارد.
+Was sind Paradeiser? | پارادایزر چیست؟ > Paradeiser sind Tomaten. | پارادایزر همان گوجه‌فرنگی است.
+Was kosten die Äpfel? | سیب‌ها چند است؟ > Ein Kilo kostet zwei Euro fünfzig. | کیلویی دو یورو و پنجاه.
+Was kauft Carmen bei Frau Berger? | کارمن از خانم برگر چه می‌خرد؟ > Sie kauft zehn Eier. | ده تا تخم‌مرغ می‌خرد.
+Was macht das zusammen? | روی هم چقدر می‌شود؟ > Das macht neun Euro fünfzig. | می‌شود نه یورو و پنجاه.
+* Was kaufst du oft auf dem Markt? | معمولاً از بازار چه می‌خری؟ > Ich kaufe oft Obst und Gemüse. | معمولاً میوه و سبزی می‌خرم.
+* Was brauchst du heute? | امروز چه لازم داری؟ > Ich brauche Brot und Milch. | نان و شیر لازم دارم.
+* Isst du gern Käse? | پنیر دوست داری؟ > Ja, ich esse gern Käse. | بله، پنیر دوست دارم.
+* Ist Obst im Iran teuer? | در ایران میوه گران است؟ > Nein, im Iran ist Obst nicht teuer. | نه، در ایران میوه گران نیست.
+
+#translate
+یک کیلو سیب لازم دارم. > Ich brauche ein Kilo Äpfel.
+گوجه‌فرنگی دارید؟ > Haben Sie Tomaten? || Haben Sie Paradeiser?
+پنیر چند است؟ > Was kostet der Käse?
+سیب‌ها چند است؟ > Was kosten die Äpfel?
+لطفاً ده تا تخم‌مرغ به من بدهید. > Geben Sie mir bitte zehn Eier. || Bitte geben Sie mir zehn Eier.
+یک بطری آب می‌خرم. > Ich kaufe eine Flasche Wasser.
+نه، ممنون. همین. > Nein, danke. Das ist alles.
+روی هم چقدر می‌شود؟ > Was macht das zusammen?
+خیلی گران است. > Das ist sehr teuer. || Das ist zu teuer.
+میوه این‌جا ارزان است. > Das Obst hier ist billig. || Hier ist das Obst billig.
+نان ندارم. > Ich habe kein Brot.
+سیب‌زمینی هم لازم دارم. > Ich brauche auch Kartoffeln. || Ich brauche auch Erdäpfel.
+سبزی‌ها خیلی تازه است. > Das Gemüse ist sehr frisch.
+دویست گرم پنیر، لطفاً. > 200 Gramm Käse, bitte.

@@ -1,0 +1,141 @@
+#lesson A1-07
+#title Wie komme ich zum Bahnhof? | چطور به ایستگاه قطار بروم؟
+#pattern Entschuldigung, ich suche … ‖ Wie komme ich zum … / zur …? ‖ Gehen Sie geradeaus. ‖ Die Apotheke ist neben dem … / neben der … ‖ Am … steigen Sie um.
+#why بعد از کلمه‌هایی مثل «کنارِ»، «روبه‌روی» و «پشتِ»، حرف تعریف عوض می‌شود: مذکر و خنثی یک شکل دارند، مؤنث شکل دیگر. ‖ Die Apotheke ist neben dem Hotel. ‖ Die Apotheke ist neben der Bank.
+#why برای «به» یک جا، جلوی مذکر و خنثی یک کلمه و جلوی مؤنث کلمهٔ دیگری می‌آید. ‖ Wie komme ich zum Bahnhof? ‖ Wie komme ich zur Post?
+#why در راهنمایی مؤدبانه، فعل اولِ جمله می‌آید و بعد «شما». ‖ Gehen Sie geradeaus. ‖ Nehmen Sie die U1.
+#why عوض کردن خط و پیاده شدن هم فعل‌های دو تکه‌اند؛ تکهٔ کوچک به آخر جمله می‌رود. ‖ Am Karlsplatz steigen Sie um. ‖ In Schönbrunn steigen Sie aus.
+#why برای شهر و جایی که حرف تعریف ندارد، «به» کلمهٔ دیگری است. ‖ Ich fahre nach Salzburg. ‖ Wie komme ich nach Schönbrunn?
+
+#words
+der Weg | راه
+die Straße | خیابان | Straßen
+der Bahnhof | ایستگاه قطار
+die Haltestelle | ایستگاه اتوبوس و مترو
+die Apotheke | داروخانه
+die Bank | بانک
+die Post | ادارهٔ پست
+das Hotel | هتل
+das Museum | موزه
+geradeaus | مستقیم
+links | چپ، سمت چپ
+rechts | راست، سمت راست
+weit | دور
+die Nähe | نزدیکی، حوالی
+gegenüber | روبه‌رو
+die Ecke | گوشه، نبش
+umsteigen | (خط یا وسیله را) عوض کردن | steige steigst steigt
+aussteigen | پیاده شدن
+finden | پیدا کردن | finde findest findet
+suchen | دنبال … گشتن | suche suchst sucht
+zu Fuß | پیاده
+die Minute | دقیقه | Minuten
+
+#story Am Stephansplatz | در استفانس‌پلاتس
+#cast Reza m ‖ Anna f
+Reza: Entschuldigung! Ich suche eine Apotheke. Ist hier eine Apotheke in der Nähe? | ببخشید! دنبال یک داروخانه می‌گردم. این نزدیکی داروخانه هست؟
+Anna: Ja, die Apotheke ist nicht weit. Gehen Sie hier geradeaus. | بله، داروخانه دور نیست. از این‌جا مستقیم بروید.
+Anna: Dann nehmen Sie die zweite Straße links. | بعد خیابان دوم سمت چپ را بروید.
+Reza: Die zweite Straße links. Und dann? | خیابان دوم سمت چپ. بعدش؟
+Anna: Die Apotheke ist an der Ecke, gegenüber dem Hotel. | داروخانه سر نبش است، روبه‌روی هتل.
+Reza: Ist das weit? | دور است؟
+Anna: Nein, nur fünf Minuten zu Fuß. | نه، فقط پنج دقیقه پیاده.
+Reza: Danke! Und wie komme ich nach Schönbrunn? | ممنون! و چطور به شونبرون بروم؟
+Anna: Nehmen Sie die U1 bis Karlsplatz. | خط یک مترو را تا کارلس‌پلاتس بگیرید.
+Anna: Am Karlsplatz steigen Sie in die U4 um. | در کارلس‌پلاتس به خط چهار عوض کنید.
+Anna: An der Haltestelle Schönbrunn steigen Sie aus. | در ایستگاه شونبرون پیاده شوید.
+Reza: Und wo ist die U1? Ich finde den Weg nicht. | و خط یک کجاست؟ راه را پیدا نمی‌کنم.
+Anna: Die U1 ist hier am Stephansplatz. Gehen Sie rechts, dann sehen Sie die Haltestelle. | خط یک همین‌جا در استفانس‌پلاتس است. به راست بروید، بعد ایستگاه را می‌بینید.
+Reza: Danke schön! Ich bin nicht von hier. | خیلی ممنون! من اهل این‌جا نیستم.
+Anna: Kein Problem. Die Post und die Bank sind auch dort. | مشکلی نیست. پست و بانک هم همان‌جا هستند.
+Reza: Und das Museum? | و موزه؟
+Anna: Das Museum ist neben der Bank. | موزه کنار بانک است.
+Reza: Super, danke! Auf Wiedersehen! | عالی، ممنون! خداحافظ!
+? Sucht Reza eine Bank? | nein | آیا رضا دنبال بانک می‌گردد؟ | Nein, er sucht eine Apotheke.
+? Ist die Apotheke weit? | nein | آیا داروخانه دور است؟ | Nein, sie ist nur fünf Minuten zu Fuß.
+? Ist die Apotheke gegenüber dem Hotel? | ja | آیا داروخانه روبه‌روی هتل است؟ | Ja, sie ist an der Ecke, gegenüber dem Hotel.
+? Nimmt Reza zuerst die U4? | nein | آیا رضا اول خط چهار را می‌گیرد؟ | Nein, zuerst nimmt er die U1.
+? Steigt Reza am Karlsplatz um? | ja | آیا رضا در کارلس‌پلاتس خطش را عوض می‌کند؟ | Ja, am Karlsplatz steigt er in die U4 um.
+? Ist die U1 am Stephansplatz? | ja | آیا خط یک در استفانس‌پلاتس است؟ | Ja, die U1 ist am Stephansplatz.
+? Ist das Museum neben dem Hotel? | nein | آیا موزه کنار هتل است؟ | Nein, das Museum ist neben der Bank.
+
+#shadow
+Entschuldigung, / ich suche / eine Apotheke. | ببخشید، دنبال یک داروخانه می‌گردم.
+Ist hier eine Apotheke / in der Nähe? | این نزدیکی داروخانه هست؟
+Gehen Sie / hier / geradeaus. | از این‌جا مستقیم بروید.
+Nehmen Sie / die zweite Straße / links. | خیابان دوم سمت چپ را بروید.
+Die Apotheke ist / gegenüber / dem Hotel. | داروخانه روبه‌روی هتل است.
+Wie komme ich / nach Schönbrunn? | چطور به شونبرون بروم؟
+Am Karlsplatz / steigen Sie / in die U4 um. | در کارلس‌پلاتس به خط چهار عوض کنید.
+Nur fünf Minuten / zu Fuß. | فقط پنج دقیقه پیاده.
+
+#drill کجاست؟ | بگو داروخانه کجاست؛ با کلمهٔ روی برچسب آبی و جایی که می‌شنوی.
+= [neben] das Hotel > Die Apotheke ist neben dem Hotel. | داروخانه کنار هتل است.
+[neben] die Bank > Die Apotheke ist neben der Bank. | داروخانه کنار بانک است.
+[gegenüber] der Bahnhof > Die Apotheke ist gegenüber dem Bahnhof. | داروخانه روبه‌روی ایستگاه قطار است.
+[an] die Ecke > Die Apotheke ist an der Ecke. | داروخانه سر نبش است.
+[neben] die Post > Die Apotheke ist neben der Post. | داروخانه کنار پست است.
+[gegenüber] das Museum > Die Apotheke ist gegenüber dem Museum. | داروخانه روبه‌روی موزه است.
+[am] der Stephansplatz > Die Apotheke ist am Stephansplatz. | داروخانه در استفانس‌پلاتس است.
+[neben] das Kaffeehaus > Die Apotheke ist neben dem Kaffeehaus. | داروخانه کنار کافه است.
+[gegenüber] die Haltestelle > Die Apotheke ist gegenüber der Haltestelle. | داروخانه روبه‌روی ایستگاه است.
+[hinter] der Bahnhof > Die Apotheke ist hinter dem Bahnhof. | داروخانه پشت ایستگاه قطار است.
+[neben] der Markt > Die Apotheke ist neben dem Markt. | داروخانه کنار بازار است.
+
+#drill راه را نشان بده | جمله را مثل یک راهنمایی مؤدبانه بگو: فعل اولِ جمله می‌آید.
+= Sie gehen geradeaus. > Gehen Sie geradeaus. | مستقیم بروید.
+Sie nehmen die zweite Straße links. > Nehmen Sie die zweite Straße links. | خیابان دوم سمت چپ را بروید.
+Sie gehen hier rechts. > Gehen Sie hier rechts. | از این‌جا به راست بروید.
+Sie nehmen die U1. > Nehmen Sie die U1. | خط یک را بگیرید.
+Sie steigen am Karlsplatz um. > Steigen Sie am Karlsplatz um. | در کارلس‌پلاتس خط را عوض کنید.
+Sie steigen in Schönbrunn aus. > Steigen Sie in Schönbrunn aus. | در شونبرون پیاده شوید.
+Sie fahren bis Karlsplatz. > Fahren Sie bis Karlsplatz. | تا کارلس‌پلاتس بروید.
+Sie gehen zu Fuß. > Gehen Sie zu Fuß. | پیاده بروید.
+Sie nehmen die erste Straße rechts. > Nehmen Sie die erste Straße rechts. | خیابان اول سمت راست را بروید.
+Sie gehen bis zur Ecke. > Gehen Sie bis zur Ecke. | تا سر نبش بروید.
+Sie fahren mit der U-Bahn. > Fahren Sie mit der U-Bahn. | با مترو بروید.
+Sie steigen am Westbahnhof aus. > Steigen Sie am Westbahnhof aus. | در وست‌بانهوف پیاده شوید.
+
+#drill چطور بروم؟ | بپرس چطور به جایی که می‌شنوی بروی.
+= der Bahnhof > Wie komme ich zum Bahnhof? | چطور به ایستگاه قطار بروم؟
+die Post > Wie komme ich zur Post? | چطور به ادارهٔ پست بروم؟
+das Hotel > Wie komme ich zum Hotel? | چطور به هتل بروم؟
+die Apotheke > Wie komme ich zur Apotheke? | چطور به داروخانه بروم؟
+das Museum > Wie komme ich zum Museum? | چطور به موزه بروم؟
+die Bank > Wie komme ich zur Bank? | چطور به بانک بروم؟
+der Stephansplatz > Wie komme ich zum Stephansplatz? | چطور به استفانس‌پلاتس بروم؟
+die Haltestelle > Wie komme ich zur Haltestelle? | چطور به ایستگاه بروم؟
+das Kaffeehaus > Wie komme ich zum Kaffeehaus? | چطور به کافه بروم؟
+der Markt > Wie komme ich zum Markt? | چطور به بازار بروم؟
+die U-Bahn > Wie komme ich zur U-Bahn? | چطور به مترو بروم؟
+der Westbahnhof > Wie komme ich zum Westbahnhof? | چطور به وست‌بانهوف بروم؟
+
+#qa
+Was sucht Reza? | رضا دنبال چه می‌گردد؟ > Er sucht eine Apotheke. | دنبال یک داروخانه می‌گردد.
+Wo ist die Apotheke? | داروخانه کجاست؟ > Sie ist an der Ecke, gegenüber dem Hotel. | سر نبش است، روبه‌روی هتل.
+Ist die Apotheke weit? | داروخانه دور است؟ > Nein, nur fünf Minuten zu Fuß. | نه، فقط پنج دقیقه پیاده.
+Wie kommt Reza nach Schönbrunn? | رضا چطور به شونبرون می‌رود؟ > Er nimmt die U1 und dann die U4. | خط یک و بعد خط چهار را می‌گیرد.
+Wo steigt Reza um? | رضا کجا خطش را عوض می‌کند؟ > Am Karlsplatz steigt er um. | در کارلس‌پلاتس عوض می‌کند.
+Wo ist das Museum? | موزه کجاست؟ > Das Museum ist neben der Bank. | موزه کنار بانک است.
+* Wie kommst du zur Arbeit? | تو چطور به سر کار می‌روی؟ > Ich fahre mit der U-Bahn zur Arbeit. | با مترو به سر کار می‌روم.
+* Ist deine Arbeit weit? | محل کارت دور است؟ > Nein, nur zehn Minuten zu Fuß. | نه، فقط ده دقیقه پیاده.
+* Gibt es eine Apotheke in der Nähe? | آن نزدیکی داروخانه هست؟ > Ja, an der Ecke ist eine Apotheke. | بله، سر نبش یک داروخانه هست.
+* Wo ist die Haltestelle? | ایستگاه کجاست؟ > Die Haltestelle ist gegenüber der Bank. | ایستگاه روبه‌روی بانک است.
+
+#translate
+ببخشید، دنبال ایستگاه قطار می‌گردم. > Entschuldigung, ich suche den Bahnhof.
+داروخانه کجاست؟ > Wo ist die Apotheke?
+مستقیم بروید. > Gehen Sie geradeaus.
+خیابان اول سمت راست را بروید. > Nehmen Sie die erste Straße rechts.
+چطور به ادارهٔ پست بروم؟ > Wie komme ich zur Post?
+چطور به موزه بروم؟ > Wie komme ich zum Museum?
+بانک کنار هتل است. > Die Bank ist neben dem Hotel.
+دور است؟ > Ist das weit?
+نه، فقط ده دقیقه پیاده. > Nein, nur zehn Minuten zu Fuß.
+در کارلس‌پلاتس خط را عوض کنید. > Steigen Sie am Karlsplatz um.
+در شونبرون پیاده شوید. > Steigen Sie in Schönbrunn aus.
+راه را پیدا نمی‌کنم. > Ich finde den Weg nicht.
+ایستگاه روبه‌روی بانک است. > Die Haltestelle ist gegenüber der Bank.
+من اهل این‌جا نیستم. > Ich bin nicht von hier.
+کجا باید پیاده شوم؟ > Wo muss ich aussteigen?
+کجا باید خط را عوض کنم؟ > Wo muss ich umsteigen?

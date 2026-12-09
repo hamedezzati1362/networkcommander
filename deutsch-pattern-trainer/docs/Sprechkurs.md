@@ -54,3 +54,32 @@ Ich komme / aus dem Iran. | من اهل ایرانم.
 3. Im Kaffeehaus — سفارش مؤدبانه، nehmen/essen، قیمت‌ها، zahlen
 4. Kannst du mir helfen? — können/müssen/wollen + فعل در آخر، leider/natürlich
 5. Mein Tag — فعل‌های جداشدنی، زمان در ابتدای جمله، ساعت (halb, Viertel)
+6. Auf dem Markt — brauchen + einen/eine/ein، مقدارها (Kilo, Gramm, Flasche)، Was kostet/kosten …?، kein/keinen/keine؛ واژه‌های اتریشی (Paradeiser, Erdäpfel)
+7. Wie komme ich zum Bahnhof? — neben/gegenüber/hinter + dem/der، zum/zur، راهنمایی با Sie، umsteigen/aussteigen (خط‌های واقعی مترو وین)
+8. Meine Wohnung — es gibt + Akkusativ، صفت بعد از sein، متضادها، gefallen + mir/dir/ihm/ihr، طبقه با عدد ترتیبی
+9. Was hast du am Wochenende gemacht? — گذشته با haben: ge…t، ge…en، فعل‌های جداشدنی (eingekauft)، بدون ge (telefoniert, besucht)، نفی با nicht/kein
+10. Ein Ausflug nach Salzburg — گذشته با sein (gefahren, gegangen, aufgestanden, geblieben)، haben یا sein؟، Wie war …? Es war …، هوا
+
+## برنامهٔ ادامهٔ A1 (پیش‌نویس)
+11. Beim Arzt — Mir tut … weh، Ich habe Fieber، sollen
+12. Hast du am Freitag Zeit? — قرار گذاشتن، تاریخ (am ersten Mai)، Geht es um …?
+13. Kleidung kaufen — Wie gefällt dir …? passen، Welche Größe?
+14. Was isst du gern? — gern/lieber/am liebsten، mögen
+15. Im Restaurant — سفارش و پرداخت، schmecken
+16. Freizeit — Hast du Lust auf …?، چند بار در هفته
+17. Einladung — Ich lade dich ein، تولد، für/ohne
+18. Im Büro — dürfen، Darf ich …?، امری با du
+19. Telefonieren — Kann ich mit … sprechen?، پیام گذاشتن، هجی کردن
+20. Jahreszeiten und Wetter — ماه‌ها و فصل‌ها، im Winter، es schneit
+21. Fahrkarten und Züge — einfach / hin und zurück، Wann fährt …?، Gleis
+22. Im Hotel — reserviert، Gibt es …؟، ساعت صبحانه
+23. Wo steht der Tisch? — in/auf/unter/neben + Dativ برای جای اشیا
+24. Am Magistrat — فرم و ثبت نشانی (Meldezettel)، Name/Adresse/Geburtsdatum
+25. Bank und Post — حساب باز کردن، بسته فرستادن
+26. Im Supermarkt — Wo finde ich …?، تخفیف و مقایسهٔ ساده
+27. Mit wem? — mit + Dativ (mit meiner Schwester, mit dem Bus)
+28. Mein Leben — Ich bin in … geboren، seit، گذشته برای زندگی‌نامه
+29. Bitten und Fragen — آمادگی بخش گفتاری ÖSD A1 (کارت واژه، درخواست مؤدبانه)
+30. Wiederholung A1 — مرور همهٔ الگوها در گفت‌وگوهای تازه
+
+بعد از هر پنج درس یک بلوک «خواندن و نوشتن» (متن کوتاه، فرم، پیام کوتاه در قالب ÖSD) و سپس A2.

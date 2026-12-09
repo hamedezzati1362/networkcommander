@@ -1,0 +1,141 @@
+#lesson A1-08
+#title Meine Wohnung | آپارتمان من
+#pattern Die Wohnung hat … Zimmer. ‖ Es gibt einen … / eine … / ein … ‖ Das Zimmer ist groß und hell. ‖ Die Wohnung gefällt mir. ‖ Gefällt dir …?
+#why برای گفتن «… هست» یک قالب ثابت به کار می‌رود؛ بعد از آن، مثل «لازم داشتن»، حرف تعریفِ مذکر عوض می‌شود. ‖ Es gibt einen Balkon. ‖ Es gibt eine Küche. ‖ Es gibt ein Bad.
+#why صفت بعد از فعل «بودن» هیچ تغییری نمی‌کند، چه مذکر باشد چه مؤنث چه جمع. ‖ Der Balkon ist groß. ‖ Die Küche ist groß. ‖ Die Zimmer sind groß.
+#why «خوشم می‌آید» در آلمانی برعکس گفته می‌شود: چیزی که دوستش داری فاعل است و «به من» بعد از فعل می‌آید. ‖ Die Wohnung gefällt mir. ‖ Die Stühle gefallen mir. ‖ Gefällt dir die Küche?
+#why طبقه را با عدد ترتیبی می‌گویند. ‖ Die Wohnung ist im dritten Stock. ‖ Ich wohne im ersten Stock.
+#why به جای تکرار اسم، «او»ی مناسبش را بگو: مذکر، مؤنث و خنثی هر کدام یک کلمه دارند. ‖ Der Balkon ist klein. Er ist aber ruhig. ‖ Die Küche ist neu. Sie ist sehr schön. ‖ Das Bad ist alt. Es ist klein.
+
+#words
+die Wohnung | آپارتمان، خانه
+das Zimmer | اتاق
+die Küche | آشپزخانه
+das Bad | حمام
+das Schlafzimmer | اتاق خواب
+das Wohnzimmer | اتاق نشیمن
+der Balkon | بالکن
+der Stock | طبقه
+die Miete | اجاره
+der Monat | ماه
+groß | بزرگ
+klein | کوچک
+hell | روشن، پرنور
+dunkel | تاریک
+ruhig | آرام
+laut | پرسروصدا
+der Tisch | میز
+das Bett | تخت
+der Stuhl | صندلی | Stühle
+das Fenster | پنجره
+gefallen | خوش آمدن | gefällt
+mieten | اجاره کردن | mietest mietet
+
+#story Eine neue Wohnung | یک آپارتمان تازه
+#cast Frau Berger f ‖ Reza m
+Frau Berger: Grüß Gott, Herr Ahmadi! Bitte, kommen Sie! | سلام آقای احمدی! بفرمایید داخل!
+Reza: Grüß Gott, Frau Berger! Die Wohnung ist im dritten Stock, oder? | سلام خانم برگر! آپارتمان در طبقهٔ سوم است، درست است؟
+Frau Berger: Ja. Hier ist das Wohnzimmer. Es ist groß und hell. | بله. این اتاق نشیمن است. بزرگ و پرنور است.
+Reza: Oh, das Wohnzimmer ist sehr schön! Und es gibt einen Balkon! | اوه، اتاق نشیمن خیلی قشنگ است! بالکن هم دارد!
+Frau Berger: Ja, der Balkon ist klein, aber sehr ruhig. | بله، بالکن کوچک است، اما خیلی آرام است.
+Reza: Wie viele Zimmer hat die Wohnung? | آپارتمان چند اتاق دارد؟
+Frau Berger: Die Wohnung hat zwei Zimmer, eine Küche und ein Bad. | آپارتمان دو اتاق، یک آشپزخانه و یک حمام دارد.
+Frau Berger: Hier ist das Schlafzimmer. Es gibt ein Bett, einen Tisch und zwei Stühle. | این اتاق خواب است. یک تخت، یک میز و دو صندلی دارد.
+Reza: Das Schlafzimmer ist ein bisschen dunkel. | اتاق خواب کمی تاریک است.
+Frau Berger: Ja, es hat nur ein Fenster. Aber es ist sehr ruhig. | بله، فقط یک پنجره دارد. اما خیلی آرام است.
+Reza: Und wo ist die Küche? | آشپزخانه کجاست؟
+Frau Berger: Die Küche ist hier links. Sie ist neu und sehr schön. | آشپزخانه این‌جا سمت چپ است. نو و خیلی قشنگ است.
+Reza: Und das Bad? | و حمام؟
+Frau Berger: Das Bad ist gegenüber der Küche. Es ist klein, aber neu. | حمام روبه‌روی آشپزخانه است. کوچک است، اما نو.
+Reza: Ist die Straße laut? | خیابان پرسروصداست؟
+Frau Berger: Nein, die Straße ist sehr ruhig. | نه، خیابان خیلی آرام است.
+Reza: Und was kostet die Wohnung? | و اجارهٔ آپارتمان چقدر است؟
+Frau Berger: Die Miete ist 750 Euro im Monat. | اجاره ماهی هفتصد و پنجاه یورو است.
+Reza: Die Wohnung gefällt mir sehr. Ich möchte die Wohnung mieten. | از آپارتمان خیلی خوشم می‌آید. می‌خواهم آن را اجاره کنم.
+Frau Berger: Sehr gut! Dann willkommen! | خیلی خوب! پس خوش آمدید!
+? Ist die Wohnung im dritten Stock? | ja | آیا آپارتمان در طبقهٔ سوم است؟ | Ja, sie ist im dritten Stock.
+? Ist das Wohnzimmer dunkel? | nein | آیا اتاق نشیمن تاریک است؟ | Nein, das Wohnzimmer ist groß und hell.
+? Gibt es einen Balkon? | ja | آیا بالکن دارد؟ | Ja, es gibt einen Balkon.
+? Hat das Schlafzimmer zwei Fenster? | nein | آیا اتاق خواب دو پنجره دارد؟ | Nein, es hat nur ein Fenster.
+? Ist die Straße laut? | nein | آیا خیابان پرسروصداست؟ | Nein, die Straße ist sehr ruhig.
+? Ist die Miete 750 Euro im Monat? | ja | آیا اجاره ماهی هفتصد و پنجاه یورو است؟ | Ja, die Miete ist 750 Euro im Monat.
+? Gefällt Reza die Wohnung? | ja | آیا رضا از آپارتمان خوشش می‌آید؟ | Ja, die Wohnung gefällt ihm sehr.
+
+#shadow
+Die Wohnung hat / zwei Zimmer, / eine Küche / und ein Bad. | آپارتمان دو اتاق، یک آشپزخانه و یک حمام دارد.
+Es gibt / einen Balkon. | یک بالکن هم دارد.
+Das Wohnzimmer ist / groß und hell. | اتاق نشیمن بزرگ و پرنور است.
+Das Schlafzimmer ist / ein bisschen / dunkel. | اتاق خواب کمی تاریک است.
+Die Straße ist / sehr / ruhig. | خیابان خیلی آرام است.
+Die Miete ist / 750 Euro / im Monat. | اجاره ماهی هفتصد و پنجاه یورو است.
+Die Wohnung / gefällt mir / sehr. | از آپارتمان خیلی خوشم می‌آید.
+Ich möchte / die Wohnung / mieten. | می‌خواهم آپارتمان را اجاره کنم.
+
+#drill چه چیزی هست؟ | بگو در آپارتمان یا آن نزدیکی چه چیزی هست؛ اگر برچسب آبی بود، بگو نیست.
+= der Balkon > Es gibt einen Balkon. | یک بالکن هست.
+die Küche > Es gibt eine Küche. | یک آشپزخانه هست.
+das Bad > Es gibt ein Bad. | یک حمام هست.
+der Tisch > Es gibt einen Tisch. | یک میز هست.
+das Bett > Es gibt ein Bett. | یک تخت هست.
+der Stuhl > Es gibt einen Stuhl. | یک صندلی هست.
+zwei Zimmer > Es gibt zwei Zimmer. | دو اتاق هست.
+die Apotheke, in der Nähe > Es gibt eine Apotheke in der Nähe. | آن نزدیکی یک داروخانه هست.
+der Markt, in der Nähe > Es gibt einen Markt in der Nähe. | آن نزدیکی یک بازار هست.
+die Haltestelle, in der Nähe > Es gibt eine Haltestelle in der Nähe. | آن نزدیکی یک ایستگاه هست.
+[kein] der Balkon > Es gibt keinen Balkon. | بالکن ندارد.
+[kein] die Küche > Es gibt keine Küche. | آشپزخانه ندارد.
+
+#drill نه، برعکس! | جواب منفی بده و کلمهٔ مخالف را بگو.
+= Ist das Zimmer groß? > Nein, das Zimmer ist klein. | نه، اتاق کوچک است.
+Ist die Küche dunkel? > Nein, die Küche ist hell. | نه، آشپزخانه روشن است.
+Ist die Straße laut? > Nein, die Straße ist ruhig. | نه، خیابان آرام است.
+Ist die Miete billig? > Nein, die Miete ist teuer. | نه، اجاره گران است.
+Ist das Bad alt? > Nein, das Bad ist neu. | نه، حمام نو است.
+Ist der Balkon klein? > Nein, der Balkon ist groß. | نه، بالکن بزرگ است.
+Ist das Schlafzimmer hell? > Nein, das Schlafzimmer ist dunkel. | نه، اتاق خواب تاریک است.
+Ist die Wohnung ruhig? > Nein, die Wohnung ist laut. | نه، آپارتمان پرسروصداست.
+Ist der Tisch neu? > Nein, der Tisch ist alt. | نه، میز کهنه است.
+Ist das Wohnzimmer klein? > Nein, das Wohnzimmer ist groß. | نه، اتاق نشیمن بزرگ است.
+Ist das Hotel teuer? > Nein, das Hotel ist billig. | نه، هتل ارزان است.
+
+#drill خوشم می‌آید | با کلمهٔ روی برچسب آبی بگو چه کسی از چه خوشش می‌آید؛ علامت سؤال یعنی بپرس.
+= [mir] die Wohnung > Die Wohnung gefällt mir. | از آپارتمان خوشم می‌آید.
+[mir] das Wohnzimmer > Das Wohnzimmer gefällt mir. | از اتاق نشیمن خوشم می‌آید.
+[dir?] die Küche > Gefällt dir die Küche? | از آشپزخانه خوشت می‌آید؟
+[mir] der Balkon > Der Balkon gefällt mir. | از بالکن خوشم می‌آید.
+[dir?] das Bad > Gefällt dir das Bad? | از حمام خوشت می‌آید؟
+[mir] die Stühle > Die Stühle gefallen mir. | از صندلی‌ها خوشم می‌آید.
+[Ihnen?] die Wohnung > Gefällt Ihnen die Wohnung? | از آپارتمان خوشتان می‌آید؟
+[mir nicht] das Schlafzimmer > Das Schlafzimmer gefällt mir nicht. | از اتاق خواب خوشم نمی‌آید.
+[dir?] Wien > Gefällt dir Wien? | از وین خوشت می‌آید؟
+[mir] Salzburg > Salzburg gefällt mir. | از سالزبورگ خوشم می‌آید.
+[ihm] die Wohnung > Die Wohnung gefällt ihm. | (او، مرد) از آپارتمان خوشش می‌آید.
+[ihr] die Küche > Die Küche gefällt ihr. | (او، زن) از آشپزخانه خوشش می‌آید.
+
+#qa
+In welchem Stock ist die Wohnung? | آپارتمان در کدام طبقه است؟ > Sie ist im dritten Stock. | در طبقهٔ سوم است.
+Wie viele Zimmer hat die Wohnung? | آپارتمان چند اتاق دارد؟ > Sie hat zwei Zimmer. | دو اتاق دارد.
+Wie ist das Wohnzimmer? | اتاق نشیمن چطور است؟ > Es ist groß und hell. | بزرگ و پرنور است.
+Was gibt es im Schlafzimmer? | در اتاق خواب چه هست؟ > Es gibt ein Bett, einen Tisch und zwei Stühle. | یک تخت، یک میز و دو صندلی.
+Wie ist die Straße? | خیابان چطور است؟ > Sie ist sehr ruhig. | خیلی آرام است.
+Was kostet die Wohnung? | اجارهٔ آپارتمان چقدر است؟ > Die Miete ist 750 Euro im Monat. | ماهی هفتصد و پنجاه یورو.
+* Wie viele Zimmer hat deine Wohnung? | آپارتمانت چند اتاق دارد؟ > Meine Wohnung hat drei Zimmer. | آپارتمانم سه اتاق دارد.
+* Wie ist deine Wohnung? | آپارتمانت چطور است؟ > Meine Wohnung ist klein, aber hell. | آپارتمانم کوچک است، اما پرنور.
+* Hast du einen Balkon? | بالکن داری؟ > Ja, ich habe einen Balkon. | بله، بالکن دارم.
+* Wie viel Miete zahlst du? | چقدر اجاره می‌دهی؟ > Ich zahle 800 Euro im Monat. | ماهی هشتصد یورو می‌دهم.
+
+#translate
+آپارتمان من دو اتاق دارد. > Meine Wohnung hat zwei Zimmer.
+یک بالکن هم هست. > Es gibt auch einen Balkon.
+آشپزخانه بزرگ و پرنور است. > Die Küche ist groß und hell.
+اتاق خواب کمی تاریک است. > Das Schlafzimmer ist ein bisschen dunkel.
+خیابان خیلی آرام است. > Die Straße ist sehr ruhig.
+اجاره ماهی هفتصد یورو است. > Die Miete ist 700 Euro im Monat.
+از آپارتمان خوشم می‌آید. > Die Wohnung gefällt mir.
+از آشپزخانه خوشت می‌آید؟ > Gefällt dir die Küche?
+آپارتمان در طبقهٔ دوم است. > Die Wohnung ist im zweiten Stock.
+می‌خواهم یک آپارتمان اجاره کنم. > Ich möchte eine Wohnung mieten. || Ich will eine Wohnung mieten.
+دنبال آپارتمان می‌گردم. > Ich suche eine Wohnung.
+حمام ندارد. > Es gibt kein Bad.
+اتاق خواب فقط یک پنجره دارد. > Das Schlafzimmer hat nur ein Fenster.
+خیابان پرسروصداست. > Die Straße ist laut.

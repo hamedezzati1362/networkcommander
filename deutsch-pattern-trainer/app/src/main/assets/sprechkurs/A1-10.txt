@@ -1,0 +1,142 @@
+#lesson A1-10
+#title Ein Ausflug nach Salzburg | گردش به سالزبورگ
+#pattern Wir sind nach … gefahren. ‖ Ich bin um … aufgestanden. ‖ Wie war …? Es war … ‖ Am Sonntag hat es geregnet.
+#why فعل‌هایی که رفتن از جایی به جای دیگر را نشان می‌دهند، گذشته را با «بودن» می‌سازند نه با «داشتن». ‖ Ich bin nach Salzburg gefahren. ‖ Wir sind spazieren gegangen.
+#why بیدار شدن، رسیدن و ماندن هم با «بودن» می‌آیند. ‖ Ich bin um sechs aufgestanden. ‖ Wir sind um zehn angekommen. ‖ Wir sind im Hotel geblieben.
+#why بقیهٔ فعل‌ها با «داشتن» می‌آیند؛ در یک جمله هر دو می‌توانند کنار هم بیایند. ‖ Wir sind im Hotel geblieben und haben Kaffee getrunken.
+#why برای «بود» در گفتار هم همان شکل کوتاه گذشته را به کار می‌برند. ‖ Wie war das Wetter? ‖ Es war kalt. ‖ Das war sehr schön!
+#why برای هوا، فاعلِ جمله همیشه «آن»ِ خنثی است. ‖ Es regnet. ‖ Es hat geregnet. ‖ Es war sonnig.
+
+#words
+gefahren | (با وسیله) رفته
+gegangen | (پیاده) رفته
+gekommen | آمده
+geflogen | با هواپیما رفته | fliegen fliegt
+aufgestanden | بیدار شده
+angekommen | رسیده
+geblieben | مانده | bleiben bleibe bleibt
+gewandert | در طبیعت پیاده‌روی کرده | wandern
+spazieren gehen | قدم زدن | spazieren
+der Ausflug | گردش، سفر یک‌روزه
+der Zug | قطار | Züge
+die Stadt | شهر | Städte
+die Altstadt | بافت قدیمی شهر
+der Berg | کوه | Berge Bergen
+die Festung | قلعه
+das Wetter | هوا، وضع هوا
+warm | گرم
+kalt | سرد
+sonnig | آفتابی
+regnen | باران آمدن | regnet geregnet
+
+#story Wie war dein Wochenende? | آخر هفته‌ات چطور بود؟
+#cast Reza m ‖ Carmen f
+Reza: Hallo Carmen! Wie war dein Wochenende? | سلام کارمن! آخر هفته‌ات چطور بود؟
+Carmen: Super! Meine Eltern sind aus Spanien gekommen. | عالی! پدر و مادرم از اسپانیا آمدند.
+Reza: Toll! Sind sie nach Wien geflogen? | چه خوب! با هواپیما به وین آمدند؟
+Carmen: Ja, am Freitag. Und am Samstag sind wir zusammen nach Salzburg gefahren. | بله، جمعه. و شنبه با هم به سالزبورگ رفتیم.
+Reza: Mit dem Auto? | با ماشین؟
+Carmen: Nein, mit dem Zug. Wir sind um sechs aufgestanden. | نه، با قطار. ساعت شش بیدار شدیم.
+Carmen: Um zehn sind wir in Salzburg angekommen. | ساعت ده به سالزبورگ رسیدیم.
+Reza: Und was habt ihr gemacht? | و چه کار کردید؟
+Carmen: Zuerst sind wir in der Altstadt spazieren gegangen. | اول در بافت قدیمی شهر قدم زدیم.
+Carmen: Dann sind wir auf die Festung gegangen. Das war sehr schön! | بعد به قلعه رفتیم. خیلی قشنگ بود!
+Reza: Wie war das Wetter? | هوا چطور بود؟
+Carmen: Am Samstag war es sonnig und warm. | شنبه آفتابی و گرم بود.
+Carmen: Aber am Sonntag hat es geregnet, und es war kalt. | اما یکشنبه باران آمد و سرد بود.
+Reza: Seid ihr am Sonntag in den Bergen gewandert? | یکشنبه در کوه پیاده‌روی کردید؟
+Carmen: Nein, leider nicht. Wir sind im Hotel geblieben und haben Kaffee getrunken. | نه، متأسفانه نه. در هتل ماندیم و قهوه خوردیم.
+Carmen: Am Abend sind wir nach Wien gefahren. | عصر به وین برگشتیم.
+Reza: Wie lange bleiben deine Eltern in Wien? | پدر و مادرت چقدر در وین می‌مانند؟
+Carmen: Zwei Tage. Am Mittwoch fliegen sie nach Spanien. | دو روز. چهارشنبه به اسپانیا پرواز می‌کنند.
+Reza: Hast du Fotos von der Stadt? | از شهر عکس داری؟
+Carmen: Ja, hier! Das sind die Berge und die Altstadt. | آره، این‌جا! این‌ها کوه‌ها و بافت قدیمی شهرند.
+Reza: Oh, Salzburg ist sehr schön! Der Ausflug war toll, oder? | وای، سالزبورگ خیلی قشنگ است! گردش عالی بود، نه؟
+? Sind Carmens Eltern aus Italien gekommen? | nein | آیا پدر و مادر کارمن از ایتالیا آمدند؟ | Nein, sie sind aus Spanien gekommen.
+? Sind sie mit dem Zug nach Salzburg gefahren? | ja | آیا آن‌ها با قطار به سالزبورگ رفتند؟ | Ja, sie sind mit dem Zug gefahren.
+? Sind sie um zehn in Salzburg angekommen? | ja | آیا ساعت ده به سالزبورگ رسیدند؟ | Ja, sie sind um zehn angekommen.
+? War das Wetter am Sonntag schön? | nein | آیا هوای یکشنبه خوب بود؟ | Nein, am Sonntag hat es geregnet.
+? Sind sie am Sonntag gewandert? | nein | آیا یکشنبه در کوه پیاده‌روی کردند؟ | Nein, sie sind im Hotel geblieben.
+? Sind sie auf die Festung gegangen? | ja | آیا به قلعه رفتند؟ | Ja, sie sind auf die Festung gegangen.
+? Fliegen Carmens Eltern am Mittwoch nach Spanien? | ja | آیا پدر و مادر کارمن چهارشنبه به اسپانیا پرواز می‌کنند؟ | Ja, am Mittwoch fliegen sie nach Spanien.
+
+#shadow
+Wie war / dein Wochenende? | آخر هفته‌ات چطور بود؟
+Wir sind / nach Salzburg / gefahren. | به سالزبورگ رفتیم.
+Wir sind / um sechs / aufgestanden. | ساعت شش بیدار شدیم.
+Um zehn / sind wir / angekommen. | ساعت ده رسیدیم.
+Wir sind / in der Altstadt / spazieren gegangen. | در بافت قدیمی شهر قدم زدیم.
+Am Sonntag / hat es / geregnet. | یکشنبه باران آمد.
+Wir sind / im Hotel / geblieben. | در هتل ماندیم.
+Das war / sehr schön! | خیلی قشنگ بود!
+
+#drill رفتم، آمدم | جمله را در گذشته بگو؛ این فعل‌ها با «بودن» می‌آیند.
+= Ich fahre nach Salzburg. > Ich bin nach Salzburg gefahren. | به سالزبورگ رفتم.
+Ich gehe ins Kino. > Ich bin ins Kino gegangen. | به سینما رفتم.
+Ich komme um acht nach Hause. > Ich bin um acht nach Hause gekommen. | ساعت هشت به خانه آمدم.
+Ich fliege nach Teheran. > Ich bin nach Teheran geflogen. | به تهران پرواز کردم.
+Ich stehe um sechs auf. > Ich bin um sechs aufgestanden. | ساعت شش بیدار شدم.
+Ich komme in Salzburg an. > Ich bin in Salzburg angekommen. | به سالزبورگ رسیدم.
+Ich bleibe zu Hause. > Ich bin zu Hause geblieben. | در خانه ماندم.
+Ich wandere in den Bergen. > Ich bin in den Bergen gewandert. | در کوه‌ها پیاده‌روی کردم.
+Ich gehe spazieren. > Ich bin spazieren gegangen. | قدم زدم.
+Ich fahre mit dem Zug. > Ich bin mit dem Zug gefahren. | با قطار رفتم.
+Ich gehe zu Fuß zur Arbeit. > Ich bin zu Fuß zur Arbeit gegangen. | پیاده سر کار رفتم.
+Ich fahre mit der U-Bahn nach Hause. > Ich bin mit der U-Bahn nach Hause gefahren. | با مترو به خانه رفتم.
+
+#drill بودن یا داشتن؟ | جمله را در گذشته بگو؛ خودت تشخیص بده با «داشتن» می‌آید یا با «بودن».
+= Wir fahren nach Graz. > Wir sind nach Graz gefahren. | به گراتس رفتیم.
+Wir essen in der Altstadt. > Wir haben in der Altstadt gegessen. | در بافت قدیمی شهر غذا خوردیم.
+Er kommt aus Spanien. > Er ist aus Spanien gekommen. | او از اسپانیا آمد.
+Sie kauft ein. > Sie hat eingekauft. | او خرید کرد.
+Wir gehen spazieren. > Wir sind spazieren gegangen. | قدم زدیم.
+Er trinkt Kaffee. > Er hat Kaffee getrunken. | او قهوه خورد.
+Ich stehe früh auf. > Ich bin früh aufgestanden. | زود بیدار شدم.
+Ich rufe meine Eltern an. > Ich habe meine Eltern angerufen. | به پدر و مادرم زنگ زدم.
+Wir bleiben im Hotel. > Wir sind im Hotel geblieben. | در هتل ماندیم.
+Sie sieht einen Film. > Sie hat einen Film gesehen. | او یک فیلم دید.
+Wir wandern. > Wir sind gewandert. | در طبیعت پیاده‌روی کردیم.
+Es regnet. > Es hat geregnet. | باران آمد.
+
+#drill چطور بود؟ | به سؤال با کلمهٔ روی برچسب آبی جواب بده.
+= [schön] Wie war das Wochenende? > Das Wochenende war schön. | آخر هفته خوب بود.
+[kalt] Wie war das Wetter? > Das Wetter war kalt. | هوا سرد بود.
+[sonnig] Wie war der Samstag? > Der Samstag war sonnig. | شنبه آفتابی بود.
+[toll] Wie war der Ausflug? > Der Ausflug war toll. | گردش عالی بود.
+[sehr schön] Wie war die Altstadt? > Die Altstadt war sehr schön. | بافت قدیمی شهر خیلی قشنگ بود.
+[teuer] Wie war das Hotel? > Das Hotel war teuer. | هتل گران بود.
+[warm] Wie war das Wetter in Salzburg? > Das Wetter in Salzburg war warm. | هوای سالزبورگ گرم بود.
+[super] Wie war der Film? > Der Film war super. | فیلم عالی بود.
+[müde] Wie war Reza am Montag? > Reza war am Montag müde. | رضا دوشنبه خسته بود.
+[gut] Wie war das Essen? > Das Essen war gut. | غذا خوب بود.
+[schön] Wie waren die Berge? > Die Berge waren schön. | کوه‌ها قشنگ بودند.
+[laut] Wie war die Straße? > Die Straße war laut. | خیابان پرسروصدا بود.
+[ruhig] Wie war die Nacht? > Die Nacht war ruhig. | شب آرام بود.
+
+#qa
+Woher sind Carmens Eltern gekommen? | پدر و مادر کارمن از کجا آمدند؟ > Sie sind aus Spanien gekommen. | از اسپانیا آمدند.
+Wie sind sie nach Salzburg gefahren? | با چه به سالزبورگ رفتند؟ > Sie sind mit dem Zug gefahren. | با قطار رفتند.
+Wann sind sie in Salzburg angekommen? | کی به سالزبورگ رسیدند؟ > Sie sind um zehn angekommen. | ساعت ده رسیدند.
+Was haben sie zuerst gemacht? | اول چه کار کردند؟ > Sie sind in der Altstadt spazieren gegangen. | در بافت قدیمی شهر قدم زدند.
+Wie war das Wetter am Samstag? | هوای شنبه چطور بود؟ > Es war sonnig und warm. | آفتابی و گرم بود.
+Was haben sie am Sonntag gemacht? | یکشنبه چه کار کردند؟ > Sie sind im Hotel geblieben. | در هتل ماندند.
+* Wann bist du heute aufgestanden? | امروز کی بیدار شدی؟ > Ich bin um sechs aufgestanden. | ساعت شش بیدار شدم.
+* Wie bist du heute zur Arbeit gekommen? | امروز با چه سر کار آمدی؟ > Ich bin mit der U-Bahn gefahren. | با مترو آمدم.
+* Wie war das Wetter gestern? | دیروز هوا چطور بود؟ > Gestern war es kalt. | دیروز سرد بود.
+* Was hast du am Sonntag gemacht? | یکشنبه چه کار کردی؟ > Am Sonntag bin ich spazieren gegangen. | یکشنبه قدم زدم.
+
+#translate
+آخر هفته‌ات چطور بود؟ > Wie war dein Wochenende?
+با قطار به سالزبورگ رفتیم. > Wir sind mit dem Zug nach Salzburg gefahren.
+ساعت شش بیدار شدم. > Ich bin um sechs aufgestanden. || Um sechs bin ich aufgestanden.
+ساعت ده رسیدیم. > Um zehn sind wir angekommen. || Wir sind um zehn angekommen.
+در بافت قدیمی شهر قدم زدیم. > Wir sind in der Altstadt spazieren gegangen.
+هوا آفتابی و گرم بود. > Das Wetter war sonnig und warm. || Es war sonnig und warm.
+یکشنبه باران آمد. > Am Sonntag hat es geregnet.
+در هتل ماندیم. > Wir sind im Hotel geblieben.
+دوستم از ایران آمد. > Mein Freund ist aus dem Iran gekommen. || Meine Freundin ist aus dem Iran gekommen.
+او (زن) به تهران پرواز کرد. > Sie ist nach Teheran geflogen.
+هوا سرد بود. > Es war kalt. || Das Wetter war kalt.
+در کوه پیاده‌روی کردید؟ (شما جمع) > Seid ihr in den Bergen gewandert?
+خیلی قشنگ بود! > Das war sehr schön!
+دیروز به سینما رفتم. > Gestern bin ich ins Kino gegangen. || Ich bin gestern ins Kino gegangen.

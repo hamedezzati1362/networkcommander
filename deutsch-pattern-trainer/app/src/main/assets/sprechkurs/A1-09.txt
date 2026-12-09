@@ -1,0 +1,143 @@
+#lesson A1-09
+#title Was hast du am Wochenende gemacht? | آخر هفته چه کار کردی؟
+#pattern Ich habe … gemacht. ‖ Was hast du am Wochenende gemacht? ‖ Gestern habe ich … gekocht. ‖ Hast du … gesehen? ‖ Nein, ich habe nicht … / keinen …
+#why برای کاری که تمام شده، در گفتار «داشتن» را صرف می‌کنند و شکل گذشتهٔ فعل را به آخر جمله می‌برند. ‖ Ich habe Reis gekocht. ‖ Gestern habe ich Reis gekocht.
+#why بیشتر فعل‌ها شکل گذشته‌شان را با «گِ» در اول و «ت» در آخر می‌سازند. ‖ Ich habe Brot gekauft. ‖ Ich habe Fußball gespielt. ‖ Ich habe Deutsch gelernt.
+#why چند فعل پرکاربرد شکل گذشتهٔ خودشان را دارند و آخرشان «ِن» است؛ این‌ها را با شنیدن به خاطر بسپار. ‖ Ich habe Tee getrunken. ‖ Ich habe einen Film gesehen. ‖ Ich habe lange geschlafen.
+#why در فعل‌های دو تکه، «گِ» وسط دو تکه می‌نشیند. ‖ Ich habe eingekauft. ‖ Ich habe meine Mutter angerufen. ‖ Ich habe ferngesehen.
+#why فعل‌هایی که آخرشان «ایرن» است و فعل‌هایی که با یک تکهٔ جدانشدنی شروع می‌شوند «گِ» نمی‌گیرند. ‖ Ich habe mit Carmen telefoniert. ‖ Ich habe meine Eltern besucht.
+
+#words
+gestern | دیروز
+letzte | گذشته، قبلی | letzten
+die Woche | هفته | Wochen
+gemacht | انجام داده، کرده
+gekauft | خریده
+gekocht | پخته، آشپزی کرده
+gespielt | بازی کرده، نواخته
+gelernt | یاد گرفته، درس خوانده
+gearbeitet | کار کرده
+gegessen | خورده
+getrunken | نوشیده
+gesehen | دیده
+geschlafen | خوابیده
+eingekauft | خرید کرده
+angerufen | تلفن زده
+ferngesehen | تلویزیون نگاه کرده
+besuchen | دیدن کردن، به دیدن کسی رفتن | besuche besuchst besucht
+telefonieren | تلفنی صحبت کردن | telefoniere telefonierst telefoniert
+hören | شنیدن، گوش دادن | höre hörst hört gehört
+die Musik | موسیقی
+der Film | فیلم
+lange | مدت زیاد، طولانی
+
+#story Am Montag in der Firma | دوشنبه در شرکت
+#cast Carmen f ‖ Reza m
+Carmen: Guten Morgen, Reza! Was hast du am Wochenende gemacht? | صبح بخیر رضا! آخر هفته چه کار کردی؟
+Reza: Am Samstag habe ich lange geschlafen. | شنبه تا دیروقت خوابیدم.
+Reza: Dann habe ich auf dem Markt eingekauft. | بعد از بازار خرید کردم.
+Carmen: Was hast du gekauft? | چه خریدی؟
+Reza: Ich habe Obst, Gemüse und Käse gekauft. | میوه، سبزی و پنیر خریدم.
+Reza: Am Abend habe ich für Freunde gekocht. | عصر برای دوستانم آشپزی کردم.
+Carmen: Toll! Was habt ihr gegessen? | عالی! چه خوردید؟
+Reza: Wir haben Reis mit Gemüse gegessen und Tee getrunken. | برنج با سبزی خوردیم و چای نوشیدیم.
+Carmen: Und gestern? | و دیروز؟
+Reza: Gestern habe ich meine Eltern angerufen. Wir haben lange telefoniert. | دیروز به پدر و مادرم زنگ زدم. مدت زیادی با هم حرف زدیم.
+Reza: Am Abend habe ich einen Film gesehen. | عصر یک فیلم دیدم.
+Reza: Und du, Carmen? Was hast du gemacht? | و تو کارمن؟ تو چه کار کردی؟
+Carmen: Am Samstag habe ich leider gearbeitet. | شنبه متأسفانه کار کردم.
+Carmen: Gestern habe ich meine Freundin besucht. | دیروز به دیدن دوستم رفتم.
+Carmen: Wir haben Musik gehört und Gitarre gespielt. | موسیقی گوش دادیم و گیتار زدیم.
+Reza: Hast du auch Deutsch gelernt? | آلمانی هم خواندی؟
+Carmen: Nein, leider nicht. Und du? | نه، متأسفانه نه. تو چی؟
+Reza: Ja, letzte Woche habe ich jeden Tag gelernt. | آره، هفتهٔ پیش هر روز درس خواندم.
+Carmen: Super! Dein Deutsch ist schon sehr gut. | عالی! آلمانی‌ات دیگر خیلی خوب شده.
+? Hat Reza am Samstag lange geschlafen? | ja | آیا رضا شنبه تا دیروقت خوابید؟ | Ja, er hat am Samstag lange geschlafen.
+? Hat Reza auf dem Markt eingekauft? | ja | آیا رضا از بازار خرید کرد؟ | Ja, er hat auf dem Markt eingekauft.
+? Hat Reza am Abend gearbeitet? | nein | آیا رضا عصر کار کرد؟ | Nein, er hat für Freunde gekocht.
+? Haben sie Kaffee getrunken? | nein | آیا آن‌ها قهوه نوشیدند؟ | Nein, sie haben Tee getrunken.
+? Hat Reza gestern seine Eltern angerufen? | ja | آیا رضا دیروز به پدر و مادرش زنگ زد؟ | Ja, er hat seine Eltern angerufen.
+? Hat Carmen am Samstag gearbeitet? | ja | آیا کارمن شنبه کار کرد؟ | Ja, sie hat leider gearbeitet.
+? Hat Carmen Deutsch gelernt? | nein | آیا کارمن آلمانی خواند؟ | Nein, sie hat nicht gelernt.
+
+#shadow
+Was hast du / am Wochenende / gemacht? | آخر هفته چه کار کردی؟
+Ich habe / lange / geschlafen. | تا دیروقت خوابیدم.
+Dann habe ich / auf dem Markt / eingekauft. | بعد از بازار خرید کردم.
+Ich habe / für Freunde / gekocht. | برای دوستانم آشپزی کردم.
+Wir haben / Tee / getrunken. | چای نوشیدیم.
+Gestern habe ich / meine Eltern / angerufen. | دیروز به پدر و مادرم زنگ زدم.
+Ich habe / einen Film / gesehen. | یک فیلم دیدم.
+Letzte Woche / habe ich / jeden Tag gelernt. | هفتهٔ پیش هر روز درس خواندم.
+
+#drill دیروز | بگو این کار را دیروز کردی.
+= Ich koche Reis. > Gestern habe ich Reis gekocht. | دیروز برنج پختم.
+Ich kaufe Brot. > Gestern habe ich Brot gekauft. | دیروز نان خریدم.
+Ich spiele Fußball. > Gestern habe ich Fußball gespielt. | دیروز فوتبال بازی کردم.
+Ich arbeite bis sechs. > Gestern habe ich bis sechs gearbeitet. | دیروز تا شش کار کردم.
+Ich esse Apfelstrudel. > Gestern habe ich Apfelstrudel gegessen. | دیروز اشترودل سیب خوردم.
+Ich trinke Tee. > Gestern habe ich Tee getrunken. | دیروز چای نوشیدم.
+Ich sehe einen Film. > Gestern habe ich einen Film gesehen. | دیروز یک فیلم دیدم.
+Ich schlafe lange. > Gestern habe ich lange geschlafen. | دیروز تا دیروقت خوابیدم.
+Ich kaufe auf dem Markt ein. > Gestern habe ich auf dem Markt eingekauft. | دیروز از بازار خرید کردم.
+Ich rufe meine Mutter an. > Gestern habe ich meine Mutter angerufen. | دیروز به مادرم زنگ زدم.
+Ich sehe am Abend fern. > Gestern habe ich am Abend ferngesehen. | دیروز عصر تلویزیون نگاه کردم.
+Ich höre Musik. > Gestern habe ich Musik gehört. | دیروز موسیقی گوش دادم.
+Ich besuche meine Eltern. > Gestern habe ich meine Eltern besucht. | دیروز به دیدن پدر و مادرم رفتم.
+
+#drill او، ما، تو | جمله را برای شخص روی برچسب آبی بگو؛ علامت سؤال یعنی سؤال بپرس.
+= [du?] Ich habe einen Film gesehen. > Hast du einen Film gesehen? | یک فیلم دیدی؟
+[er] Ich habe lange geschlafen. > Er hat lange geschlafen. | او تا دیروقت خوابید.
+[wir] Ich habe Tee getrunken. > Wir haben Tee getrunken. | ما چای نوشیدیم.
+[du? was] Ich habe Reis gekocht. > Was hast du gekocht? | چه پختی؟
+[sie] Ich habe am Samstag gearbeitet. > Sie hat am Samstag gearbeitet. | او شنبه کار کرد.
+[du?] Ich habe Deutsch gelernt. > Hast du Deutsch gelernt? | آلمانی خواندی؟
+[ihr? was] Ich habe Reis gegessen. > Was habt ihr gegessen? | شما چه خوردید؟
+[er] Ich habe meine Eltern angerufen. > Er hat seine Eltern angerufen. | او به پدر و مادرش زنگ زد.
+[du? wann] Ich habe eingekauft. > Wann hast du eingekauft? | کی خرید کردی؟
+[sie] Ich habe meine Freundin besucht. > Sie hat ihre Freundin besucht. | او به دیدن دوستش رفت.
+[du? was] Ich habe am Wochenende viel gemacht. > Was hast du am Wochenende gemacht? | آخر هفته چه کار کردی؟
+[wir] Ich habe mit Carmen telefoniert. > Wir haben mit Carmen telefoniert. | ما با کارمن تلفنی حرف زدیم.
+
+#drill جواب بده | به سؤال جواب بده؛ برچسب آبی می‌گوید جوابت مثبت است یا منفی.
+= [nein] Hast du ferngesehen? > Nein, ich habe nicht ferngesehen. | نه، تلویزیون نگاه نکردم.
+[ja] Hast du eingekauft? > Ja, ich habe eingekauft. | بله، خرید کردم.
+[nein] Hast du gestern gearbeitet? > Nein, ich habe gestern nicht gearbeitet. | نه، دیروز کار نکردم.
+[ja] Hast du lange geschlafen? > Ja, ich habe lange geschlafen. | بله، تا دیروقت خوابیدم.
+[nein] Hast du Kaffee getrunken? > Nein, ich habe keinen Kaffee getrunken. | نه، قهوه نخوردم.
+[nein] Hast du heute gelernt? > Nein, ich habe heute nicht gelernt. | نه، امروز درس نخواندم.
+[ja] Hast du deine Eltern angerufen? > Ja, ich habe meine Eltern angerufen. | بله، به پدر و مادرم زنگ زدم.
+[nein] Hast du einen Film gesehen? > Nein, ich habe keinen Film gesehen. | نه، فیلمی ندیدم.
+[ja] Hast du für Freunde gekocht? > Ja, ich habe für Freunde gekocht. | بله، برای دوستانم آشپزی کردم.
+[nein] Hast du Brot gekauft? > Nein, ich habe kein Brot gekauft. | نه، نان نخریدم.
+[nein] Hast du Musik gehört? > Nein, ich habe keine Musik gehört. | نه، موسیقی گوش ندادم.
+[ja] Hast du Carmen besucht? > Ja, ich habe Carmen besucht. | بله، به دیدن کارمن رفتم.
+[nein] Hast du gestern telefoniert? > Nein, ich habe gestern nicht telefoniert. | نه، دیروز تلفنی حرف نزدم.
+
+#qa
+Was hat Reza am Samstag gemacht? | رضا شنبه چه کار کرد؟ > Er hat lange geschlafen und eingekauft. | تا دیروقت خوابید و خرید کرد.
+Was hat Reza gekauft? | رضا چه خرید؟ > Er hat Obst, Gemüse und Käse gekauft. | میوه، سبزی و پنیر خرید.
+Was hat Reza am Abend gemacht? | رضا عصر چه کار کرد؟ > Er hat für Freunde gekocht. | برای دوستانش آشپزی کرد.
+Was haben sie gegessen? | آن‌ها چه خوردند؟ > Sie haben Reis mit Gemüse gegessen. | برنج با سبزی خوردند.
+Wen hat Reza gestern angerufen? | رضا دیروز به چه کسی زنگ زد؟ > Er hat seine Eltern angerufen. | به پدر و مادرش زنگ زد.
+Was hat Carmen gestern gemacht? | کارمن دیروز چه کار کرد؟ > Sie hat ihre Freundin besucht. | به دیدن دوستش رفت.
+* Was hast du am Wochenende gemacht? | تو آخر هفته چه کار کردی؟ > Am Samstag habe ich eingekauft. | شنبه خرید کردم.
+* Was hast du gestern gegessen? | دیروز چه خوردی؟ > Gestern habe ich Reis gegessen. | دیروز برنج خوردم.
+* Hast du gestern Deutsch gelernt? | دیروز آلمانی خواندی؟ > Ja, ich habe gestern Deutsch gelernt. | بله، دیروز آلمانی خواندم.
+* Wen hast du letzte Woche angerufen? | هفتهٔ پیش به چه کسی زنگ زدی؟ > Ich habe meine Mutter angerufen. | به مادرم زنگ زدم.
+
+#translate
+آخر هفته چه کار کردی؟ > Was hast du am Wochenende gemacht?
+دیروز برنج پختم. > Gestern habe ich Reis gekocht. || Ich habe gestern Reis gekocht.
+شنبه تا دیروقت خوابیدم. > Am Samstag habe ich lange geschlafen. || Ich habe am Samstag lange geschlafen.
+از بازار خرید کردم. > Ich habe auf dem Markt eingekauft.
+چای نوشیدیم. > Wir haben Tee getrunken.
+دیروز به مادرم زنگ زدم. > Gestern habe ich meine Mutter angerufen. || Ich habe gestern meine Mutter angerufen.
+یک فیلم دیدم. > Ich habe einen Film gesehen.
+او (زن) به دیدن دوستش رفت. > Sie hat ihre Freundin besucht.
+هفتهٔ پیش هر روز آلمانی خواندم. > Letzte Woche habe ich jeden Tag Deutsch gelernt.
+تلویزیون نگاه نکردم. > Ich habe nicht ferngesehen.
+قهوه نخوردم. > Ich habe keinen Kaffee getrunken.
+شما چه خوردید؟ > Was habt ihr gegessen? || Was haben Sie gegessen?
+موسیقی گوش دادیم. > Wir haben Musik gehört.
+دیروز کار کردی؟ > Hast du gestern gearbeitet?
