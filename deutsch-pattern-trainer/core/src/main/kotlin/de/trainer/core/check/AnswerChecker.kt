@@ -85,6 +85,14 @@ class AnswerChecker(private val policy: MatchingPolicy = MatchingPolicy()) {
         val e = tokens(expected).map { fold(it) }
         val g = tokens(given).map { fold(it) }
 
+        // the same words in the same order: only punctuation differs ("guten Morgen Ich heiße Anna" from speech
+        // recognition has no "!" or "."). Punctuation is not graded; a lower-case noun is still pointed out.
+        if (e == g) {
+            val cap = capitalizationIssues(expected, given)
+            return if (cap.isEmpty()) CheckResult(Outcome.CORRECT, matched = expected)
+            else CheckResult(Outcome.CORRECT_WITH_WARNING, cap, expected)
+        }
+
         // whole-sentence typo tolerance: one small slip in a sentence counts as right (with a warning)
         val typos = if (e.size == g.size) e.zip(g).filter { (a, b) -> a != b } else null
         if (typos != null && typos.isNotEmpty() && typos.size <= 1 && typos.all { (a, b) -> isTypo(a, b) }) {
@@ -169,9 +177,13 @@ class AnswerChecker(private val policy: MatchingPolicy = MatchingPolicy()) {
         val e = rawTokens(expected)
         val g = rawTokens(given)
         if (e.size != g.size) return emptyList()
+        // a capital at the start of a sentence is not a noun: speech recognition and quick typing drop it
+        val sentenceStarts = Regex("""[\p{L}\p{N}]+""").findAll(expected).withIndex().filter { (i, m) ->
+            i == 0 || expected.substring(0, m.range.first).trimEnd().let { it.endsWith('.') || it.endsWith('!') || it.endsWith('?') || it.endsWith(':') }
+        }.map { it.index }.toSet()
         return e.zip(g).withIndex().filter { (idx, p) ->
             val (a, b) = p
-            idx > 0 && a.first().isUpperCase() && b.first().isLowerCase() && a.lowercase() == b.lowercase()
+            idx !in sentenceStarts && a.first().isUpperCase() && b.first().isLowerCase() && a.lowercase() == b.lowercase()
         }.map { Issue(ErrorKind.CAPITALIZATION, it.value.first, it.value.second) }
     }
 

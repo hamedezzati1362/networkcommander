@@ -132,7 +132,7 @@ private fun RecallCard(course: Course, key: String, questionFa: String, expected
         Row(verticalAlignment = Alignment.CenterVertically) {
             OutlinedTextField(answer, { if (result == null) answer = it }, Modifier.weight(1f),
                 textStyle = MaterialTheme.typography.bodyLarge.copy(textDirection = TextDirection.Ltr), readOnly = result != null)
-            MicButton(enabled = result == null, onHeard = { submit(it) }, onError = {})
+            MicButton(enabled = result == null, onHeard = { answer = spokenText(it.first()) }, onError = {})
         }
         val r = result
         if (r == null) Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {

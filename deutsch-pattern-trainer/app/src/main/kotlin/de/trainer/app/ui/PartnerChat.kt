@@ -61,7 +61,7 @@ fun PartnerChat(course: Course, lesson: Lesson) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             OutlinedTextField(input, { input = it }, Modifier.weight(1f),
                 textStyle = MaterialTheme.typography.bodyLarge.copy(textDirection = TextDirection.Ltr))
-            MicButton(enabled = !busy, onHeard = { send(it.first()) }, onError = {})
+            MicButton(enabled = !busy, onHeard = { input = spokenText(it.first()) }, onError = {})
         }
         if (busy) CircularProgressIndicator() else Button(onClick = { send(input) }, enabled = input.isNotBlank()) { Text("ارسال") }
     }

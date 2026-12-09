@@ -139,6 +139,8 @@ fun PracticeCard(course: Course, p: PracticeItem, testMode: Boolean, key: String
     var micError by remember(key) { mutableStateOf<String?>(null) }
     var viaSpeech by remember(key) { mutableStateOf(false) }
     var heard by remember(key) { mutableStateOf<List<String>>(emptyList()) }
+    /** what the microphone put into the field; the learner checks / corrects it before pressing «بررسی» */
+    var spoken by remember(key) { mutableStateOf<List<String>>(emptyList()) }
     val shownAt = remember(key) { System.currentTimeMillis() }
     val haptic = androidx.compose.ui.platform.LocalHapticFeedback.current
 
@@ -220,15 +222,24 @@ fun PracticeCard(course: Course, p: PracticeItem, testMode: Boolean, key: String
                     textStyle = MaterialTheme.typography.bodyLarge.copy(textDirection = TextDirection.Ltr),
                     placeholder = { Text(if (p.kind == "vocab") "واژهٔ آلمانی…" else "جملهٔ کامل آلمانی…") },
                     keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences, imeAction = ImeAction.Done, autoCorrectEnabled = false),
-                    keyboardActions = KeyboardActions(onDone = { submit(listOf(answer), false) }),
+                    keyboardActions = KeyboardActions(onDone = {
+                        if (spoken.isNotEmpty() && answer == spoken.first()) submit(spoken, true) else submit(listOf(answer), false)
+                    }),
                     readOnly = result != null,
                 )
                 Spacer(Modifier.width(8.dp))
-                MicButton(enabled = result == null, onHeard = { submit(it, true) }, onError = { micError = it })
+                MicButton(enabled = result == null, onHeard = { alts ->
+                    spoken = alts.map(::spokenText); answer = spoken.first(); micError = null
+                }, onError = { micError = it })
             }
             micError?.let { Text(it, color = Warn, style = MaterialTheme.typography.bodySmall) }
+            if (result == null && spoken.isNotEmpty()) Text("🎙 جملهٔ شنیده‌شده در کادر است. اگر اشتباه شنیده شده، اصلاحش کنید و بعد «بررسی» را بزنید.",
+                style = MaterialTheme.typography.labelMedium, color = Brand)
             if (result == null) Row {
-                Button(onClick = { submit(listOf(answer), false) }, enabled = answer.isNotBlank()) { Text("بررسی") }
+                Button(onClick = {
+                    // unchanged speech: all recognised alternatives count (the best one wins); edited: what is in the field
+                    if (spoken.isNotEmpty() && answer == spoken.first()) submit(spoken, true) else submit(listOf(answer), false)
+                }, enabled = answer.isNotBlank()) { Text("بررسی") }
                 Spacer(Modifier.width(8.dp))
                 if (!testMode) TextButton(onClick = {
                     // counts as an error: the item returns later and lands in the error book
@@ -290,7 +301,9 @@ fun PronunciationLine(expected: String, heard: List<String>, key: String) {
     if (words.isEmpty()) return
     val score = PronunciationCheck.score(words)
     Text(faNum("تلفظ (تشخیص گفتار): $score٪ واژه‌ها واضح شنیده شد"), style = MaterialTheme.typography.labelLarge)
-    FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+    // German words left to right, in the order they were said
+    androidx.compose.runtime.CompositionLocalProvider(androidx.compose.ui.platform.LocalLayoutDirection provides androidx.compose.ui.unit.LayoutDirection.Ltr) {
+    FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
         words.forEachIndexed { i, w ->
             val color = when (w.mark) {
                 PronunciationCheck.Mark.CLEAR -> Ok
@@ -301,7 +314,11 @@ fun PronunciationLine(expected: String, heard: List<String>, key: String) {
                 modifier = Modifier.clickable { c.speech.speak(w.text, "pw-$key-$i", slow = true) })
         }
     }
+    }
     if (words.any { it.mark != PronunciationCheck.Mark.CLEAR })
         Text("واژه‌های نارنجی/قرمز را دستگاه واضح نشنید: روی هر کدام بزنید، آهسته بشنوید و دوباره بگویید.",
             style = MaterialTheme.typography.bodySmall)
 }
+
+/** speech recognition gives "guten morgen ich heiße anna": first letter capital, nothing else invented */
+fun spokenText(s: String): String = s.trim().replaceFirstChar { it.uppercase() }

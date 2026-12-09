@@ -12,6 +12,18 @@ class AnswerCheckerTest {
     private val c = AnswerChecker()
     private fun kinds(expected: String, given: String) = c.compareSentence(expected, given).issues.map { it.kind }
 
+    @Test fun speechWithoutPunctuationIsRight() {
+        // what the phone's speech recognition returns for a three-sentence answer
+        val r = c.compareSentence("Guten Morgen! Ich heiße Anna Müller. Das ist Ali.", "Guten Morgen Ich heiße Anna Müller das ist Ali")
+        assertEquals(Outcome.CORRECT, r.outcome, r.issues.toString())
+        // a lower-case noun is still pointed out, but accepted
+        val n = c.compareSentence("Das ist der Tisch.", "das ist der tisch")
+        assertEquals(Outcome.CORRECT_WITH_WARNING, n.outcome)
+        assertEquals(listOf(ErrorKind.CAPITALIZATION), n.issues.map { it.kind })
+        // a real word-order mistake is still one
+        assertEquals(listOf(ErrorKind.WORD_ORDER), kinds("Ich heiße Anna.", "Anna ich heiße"))
+    }
+
     @Test fun exactIgnoringCasePunctuationSpaces() {
         assertEquals(Outcome.CORRECT, c.compareSentence("Ich helfe dem Besucher.", "  ich helfe dem besucher ").outcome.let {
             // lower-case noun gives a capitalization warning but is accepted
