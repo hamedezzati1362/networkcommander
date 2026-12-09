@@ -84,7 +84,7 @@ Du hast / recht. | حق با توست.
 [anrufen] Carmen > Ich rufe Carmen an. | به کارمن زنگ می‌زنم.
 [anfangen] der Kurs, um sechs > Der Kurs fängt um sechs an. | کلاس ساعت شش شروع می‌شود.
 
-#drill زمان اول | جمله را با کلمه‌های داخل کروشه شروع کن؛ فعل باز هم دوم است.
+#drill زمان اول | جمله را با کلمه‌های روی برچسب آبی شروع کن؛ فعل باز هم دوم است.
 = [Um sieben] Ich stehe um sieben auf. > Um sieben stehe ich auf. | ساعت هفت بیدار می‌شوم.
 [Zuerst] Ich dusche zuerst. > Zuerst dusche ich. | اول دوش می‌گیرم.
 [Dann] Ich frühstücke dann. > Dann frühstücke ich. | بعد صبحانه می‌خورم.
@@ -99,7 +99,7 @@ Du hast / recht. | حق با توست.
 [Um fünf] Ich fahre um fünf nach Hause. > Um fünf fahre ich nach Hause. | ساعت پنج به خانه می‌روم.
 [Leider] Ich habe leider keine Zeit. > Leider habe ich keine Zeit. | متأسفانه وقت ندارم.
 
-#drill بپرس و تعریف کن | جمله را برای شخص داخل کروشه بگو؛ علامت سؤال یعنی سؤال بپرس.
+#drill بپرس و تعریف کن | جمله را برای شخص روی برچسب آبی بگو؛ علامت سؤال یعنی سؤال بپرس.
 = [du?] Ich stehe früh auf. > Stehst du früh auf? | زود بیدار می‌شوی؟
 [er] Ich stehe um sechs auf. > Er steht um sechs auf. | او ساعت شش بیدار می‌شود.
 [du? wann] Ich stehe um sechs auf. > Wann stehst du auf? | کی بیدار می‌شوی؟

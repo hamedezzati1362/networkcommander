@@ -72,7 +72,7 @@ Woher / kommst du? | اهل کجایی؟
 Was bist du / von Beruf? | شغلت چیه؟
 Welche Sprachen / sprichst du? | به چه زبان‌هایی صحبت می‌کنی؟
 
-#drill اهل کجا، ساکن کجا | با فعل داخل کروشه و کلمهٔ فارسی، یک جملهٔ کامل دربارهٔ خودت بگو.
+#drill اهل کجا، ساکن کجا | با فعل روی برچسب آبی و کلمهٔ فارسی، یک جملهٔ کامل دربارهٔ خودت بگو.
 = [kommen] اسپانیا > Ich komme aus Spanien. | من اهل اسپانیا هستم.
 [kommen] ایران > Ich komme aus dem Iran. | من اهل ایران هستم.
 [kommen] ترکیه > Ich komme aus der Türkei. | من اهل ترکیه هستم.
@@ -88,7 +88,7 @@ Welche Sprachen / sprichst du? | به چه زبان‌هایی صحبت می‌�
 [lernen] آلمانی > Ich lerne Deutsch. | من آلمانی یاد می‌گیرم.
 [leben] پنج سال، وین > Ich lebe seit fünf Jahren in Wien. | پنج سال است که در وین زندگی می‌کنم.
 
-#drill او و تو | جمله را برای شخص داخل کروشه بگو؛ علامت سؤال یعنی سؤال بپرس.
+#drill او و تو | جمله را برای شخص روی برچسب آبی بگو؛ علامت سؤال یعنی سؤال بپرس.
 = [er] Ich heiße Reza. > Er heißt Reza. | اسم او رضاست.
 [sie] Ich komme aus Spanien. > Sie kommt aus Spanien. | او اهل اسپانیاست.
 [er] Ich wohne in Wien. > Er wohnt in Wien. | او در وین زندگی می‌کند.

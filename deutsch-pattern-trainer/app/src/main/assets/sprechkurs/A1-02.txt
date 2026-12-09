@@ -97,7 +97,7 @@ Meine Eltern / wohnen / in Spanien. | پدر و مادرم در اسپانیا �
 خواهر ندارم > Ich habe keine Schwester. | خواهر ندارم.
 یک برادر و یک خواهر > Ich habe einen Bruder und eine Schwester. | یک برادر و یک خواهر دارم.
 
-#drill بپرس و تعریف کن | جمله را برای شخص داخل کروشه بگو؛ علامت سؤال یعنی سؤال بپرس.
+#drill بپرس و تعریف کن | جمله را برای شخص روی برچسب آبی بگو؛ علامت سؤال یعنی سؤال بپرس.
 = [du?] Ich habe Geschwister. > Hast du Geschwister? | خواهر و برادر داری؟
 [du?] Ich bin verheiratet. > Bist du verheiratet? | تو متأهلی؟
 [Sie?] Ich habe Kinder. > Haben Sie Kinder? | شما بچه دارید؟

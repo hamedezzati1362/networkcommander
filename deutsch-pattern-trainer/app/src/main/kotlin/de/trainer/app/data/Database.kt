@@ -97,8 +97,12 @@ interface ProgressDao {
     @Query("SELECT * FROM srs_card WHERE id = :id") suspend fun card(id: String): CardEntity?
     @Upsert suspend fun upsertCard(c: CardEntity)
     @Insert(onConflict = OnConflictStrategy.IGNORE) suspend fun insertCardsIfAbsent(c: List<CardEntity>)
-    @Query("SELECT * FROM srs_card WHERE dueMs <= :now ORDER BY dueMs LIMIT :limit") suspend fun dueCards(now: Long, limit: Int): List<CardEntity>
-    @Query("SELECT COUNT(*) FROM srs_card WHERE dueMs <= :now") fun dueCount(now: Long): Flow<Int>
+    @Query("SELECT * FROM srs_card WHERE dueMs <= :now AND id NOT LIKE 'speak:%' ORDER BY dueMs LIMIT :limit") suspend fun dueCards(now: Long, limit: Int): List<CardEntity>
+    @Query("SELECT COUNT(*) FROM srs_card WHERE dueMs <= :now AND id NOT LIKE 'speak:%'") fun dueCount(now: Long): Flow<Int>
+    /** cards of the speaking course (id "speak:<item id>") */
+    @Query("SELECT * FROM srs_card WHERE dueMs <= :now AND id LIKE 'speak:%' ORDER BY dueMs LIMIT :limit") suspend fun dueSpeakCards(now: Long, limit: Int): List<CardEntity>
+    @Query("SELECT COUNT(*) FROM srs_card WHERE dueMs <= :now AND id LIKE 'speak:%'") fun dueSpeakCount(now: Long): Flow<Int>
+    @Query("SELECT COUNT(*) FROM srs_card WHERE id LIKE 'speak:%'") fun speakCardCount(): Flow<Int>
 
     @Query("SELECT * FROM lesson_progress") fun allProgress(): Flow<List<LessonProgressEntity>>
     @Query("SELECT * FROM lesson_progress WHERE lessonId = :id") suspend fun progress(id: String): LessonProgressEntity?

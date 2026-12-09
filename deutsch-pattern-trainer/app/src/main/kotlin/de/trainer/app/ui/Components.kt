@@ -136,13 +136,14 @@ fun SectionCard(title: String? = null, content: @Composable () -> Unit) {
 
 /** Mic button: asks for the permission on first use, listens in German, returns all alternatives. */
 @Composable
-fun MicButton(enabled: Boolean = true, onHeard: (List<String>) -> Unit, onError: (String) -> Unit) {
+fun MicButton(enabled: Boolean = true, onStart: () -> Unit = {}, onHeard: (List<String>) -> Unit, onError: (String) -> Unit) {
     val context = LocalContext.current
     val input = context.container.speechInput
     val scope = rememberCoroutineScope()
     var listening by remember { mutableStateOf(false) }
     fun start() {
         listening = true
+        onStart()
         context.container.speech.stop()
         scope.launch {
             when (val h = input.listenOnce()) {

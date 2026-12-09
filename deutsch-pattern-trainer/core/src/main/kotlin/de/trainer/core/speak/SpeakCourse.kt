@@ -16,6 +16,9 @@ data class SpeakCourse(val lessons: List<SpeakLesson>) {
     /** an item by id (words, drill steps, questions, translations), for spaced repetition */
     fun item(id: String): SpeakItem? = itemIndex[id]
     fun lessonOf(itemId: String): SpeakLesson? = byId[itemId.substringBefore('.')]
+    /** the drill an item belongs to (its instruction is shown again in the daily review) */
+    fun drillOf(itemId: String): DrillSet? =
+        lessonOf(itemId)?.drills?.firstOrNull { d -> d.model?.id == itemId || d.items.any { it.id == itemId } }
     fun levels(): List<String> = lessons.map { it.level }.distinct()
 }
 
@@ -109,12 +112,15 @@ data class SpeakLesson(
 
     fun allItems(): List<SpeakItem> = wordItems + drills.flatMap { listOfNotNull(it.model) + it.items } + qa + translate
 
-    /** a sentence of this lesson that uses the word (or one of its forms), as an example on the word card */
-    fun exampleFor(w: SpeakWord): String? {
-        val forms = (wordTokens(w.de) + w.forms.flatMap { wordTokens(it) }).map { it.lowercase() }.toSet()
-        val sentences = story.lines.map { it.de } + shadow.map { it.de } + drills.flatMap { d -> d.items.map { it.answer } } +
-            qa.map { it.answer } + translate.map { it.answer } + drills.flatMap { d -> d.items.filter { it.cueIsGerman }.map { it.cue } }
-        return sentences.firstOrNull { s -> wordTokens(s).any { it.lowercase() in forms } }
+    /** a sentence of this lesson that uses the word (or one of its forms), with its Persian: the example on the word card */
+    fun exampleFor(w: SpeakWord): Pair<String, String?>? {
+        val forms = (headWords(w.de) + w.forms.flatMap { wordTokens(it) }).map { it.lowercase() }.toSet()
+        val sentences: List<Pair<String, String?>> = shadow.map { it.de to it.fa } + story.lines.map { it.de to it.fa } +
+            drills.flatMap { d -> d.items.map { it.answer to it.answerFa } } + qa.map { it.answer to it.answerFa } +
+            translate.map { it.answer to it.cue } + drills.flatMap { d -> d.items.filter { it.cueIsGerman }.map { it.cue to null } }
+        val uses = sentences.filter { (s, _) -> wordTokens(s).any { it.lowercase() in forms } }
+        // the shortest whole sentence reads best on a card
+        return uses.filter { it.first.length <= 60 }.minByOrNull { it.first.length } ?: uses.firstOrNull()
     }
 
     companion object {

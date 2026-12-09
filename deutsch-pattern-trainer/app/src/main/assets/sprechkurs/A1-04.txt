@@ -67,7 +67,7 @@ Willst du / ins Kino gehen? | می‌خواهی بروی سینما؟
 Ich muss / heute / arbeiten. | امروز باید کار کنم.
 Ich kann / persischen Reis / kochen. | می‌توانم برنج ایرانی بپزم.
 
-#drill می‌توانم، باید، می‌خواهم | فعلِ داخل کروشه را به جمله اضافه کن؛ فعل اصلی به آخر جمله می‌رود.
+#drill می‌توانم، باید، می‌خواهم | فعلِ روی برچسب آبی را به جمله اضافه کن؛ فعل اصلی به آخر جمله می‌رود.
 = [können] Ich koche Reis. > Ich kann Reis kochen. | من می‌توانم برنج بپزم.
 [müssen] Ich arbeite heute. > Ich muss heute arbeiten. | امروز باید کار کنم.
 [wollen] Ich gehe ins Kino. > Ich will ins Kino gehen. | می‌خواهم بروم سینما.
@@ -81,7 +81,7 @@ Ich kann / persischen Reis / kochen. | می‌توانم برنج ایرانی �
 [können] Ich helfe dir. > Ich kann dir helfen. | می‌توانم کمکت کنم.
 [wollen] Ich schwimme am Sonntag. > Ich will am Sonntag schwimmen. | می‌خواهم یکشنبه شنا کنم.
 
-#drill تو، او، ما | جمله را برای شخص داخل کروشه بگو؛ علامت سؤال یعنی سؤال بپرس.
+#drill تو، او، ما | جمله را برای شخص روی برچسب آبی بگو؛ علامت سؤال یعنی سؤال بپرس.
 = [du?] Ich kann gut kochen. > Kannst du gut kochen? | تو خوب آشپزی بلدی؟
 [er] Ich kann gut schwimmen. > Er kann gut schwimmen. | او خوب شنا بلد است.
 [sie] Ich muss heute arbeiten. > Sie muss heute arbeiten. | او امروز باید کار کند.
@@ -96,7 +96,7 @@ Ich kann / persischen Reis / kochen. | می‌توانم برنج ایرانی �
 [er] Ich helfe dir. > Er hilft dir. | او به تو کمک می‌کند.
 [du?] Ich helfe dir. > Hilfst du mir? | به من کمک می‌کنی؟
 
-#drill جواب بده | به سؤال جواب بده؛ کلمهٔ داخل کروشه می‌گوید جوابت مثبت است یا منفی.
+#drill جواب بده | به سؤال جواب بده؛ کلمهٔ روی برچسب آبی می‌گوید جوابت مثبت است یا منفی.
 = [natürlich] Kannst du mir helfen? > Natürlich kann ich dir helfen. | حتماً می‌توانم کمکت کنم.
 [leider] Kannst du gut schwimmen? > Leider kann ich nicht gut schwimmen. | متأسفانه خوب نمی‌توانم شنا کنم.
 [natürlich] Kannst du den Computer reparieren? > Natürlich kann ich den Computer reparieren. | حتماً می‌توانم کامپیوتر را تعمیر کنم.

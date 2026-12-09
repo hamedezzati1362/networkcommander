@@ -74,7 +74,7 @@ class SpeakCourseTest {
         assertEquals("Sie heißt Anna.", d.items.single().answer)
         assertTrue(l.qa.single().personal)
         assertEquals(listOf("Mein Name ist Tom."), l.translate.single().alternatives)
-        assertEquals("Ich komme aus Wien.", l.exampleFor(l.words.single()).let { "Ich komme aus Wien." })
+        assertEquals("Ich heiße Tom." to "اسمم تام است.", l.exampleFor(l.words.single()))
     }
 
     @Test fun formsAreRecognisedByTheirEndings() {

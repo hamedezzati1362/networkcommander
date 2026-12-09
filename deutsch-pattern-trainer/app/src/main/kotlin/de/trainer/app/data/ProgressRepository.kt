@@ -86,6 +86,26 @@ class ProgressRepository(private val dao: ProgressDao, private val fsrs: Fsrs = 
         dao.upsertCard(fsrs.review(card, rating, System.currentTimeMillis()).toEntity())
     }
 
+    // ---------- speaking course ----------
+    fun dueSpeakCount(now: Long = System.currentTimeMillis()) = dao.dueSpeakCount(now)
+    val speakCardCount: Flow<Int> = dao.speakCardCount()
+
+    suspend fun dueSpeak(limit: Int = SPEAK_REVIEW_MAX): List<Card> =
+        dao.dueSpeakCards(System.currentTimeMillis(), limit).map { it.toCard() }
+
+    /** a self-rated speaking card: scheduled by FSRS from now on */
+    suspend fun rateSpeak(itemId: String, lessonId: String, rating: de.trainer.core.srs.Rating) {
+        val id = "speak:$itemId"
+        val base = dao.card(id)?.toCard() ?: Card(id, CardKind.ITEM, itemId, lessonId)
+        dao.upsertCard(fsrs.review(base, rating, System.currentTimeMillis()).toEntity())
+    }
+
+    /** new words of a finished words stage: first review tomorrow */
+    suspend fun enrolSpeak(itemIds: List<String>, lessonId: String) {
+        val due = System.currentTimeMillis() + Fsrs.DAY_MS
+        dao.insertCardsIfAbsent(itemIds.map { CardEntity("speak:$it", CardKind.ITEM.name, it, lessonId, 0.0, 0.0, 0, 0, 0, due) })
+    }
+
     suspend fun stepReached(lessonId: String, step: Int) {
         val p = dao.progress(lessonId)
         if (p == null || step > p.stepReached) dao.upsertProgress((p ?: LessonProgressEntity(lessonId, 0, 0, false, null)).copy(stepReached = step))
@@ -122,5 +142,9 @@ class ProgressRepository(private val dao: ProgressDao, private val fsrs: Fsrs = 
     private fun CardEntity.toCard() = Card(id, CardKind.valueOf(kind), refId, lessonId, stability, difficulty, reps, lapses, lastReviewMs, dueMs)
     private fun Card.toEntity() = CardEntity(id, kind.name, refId, lessonId, stability, difficulty, reps, lapses, lastReviewMs, dueMs)
 
-    companion object { const val RESOLVE_STREAK = 3 }
+    companion object {
+        const val RESOLVE_STREAK = 3
+        /** at most this many speaking cards a day (about 6 minutes) */
+        const val SPEAK_REVIEW_MAX = 20
+    }
 }

@@ -31,8 +31,9 @@ import de.trainer.app.Screen
 import de.trainer.app.container
 import de.trainer.app.data.UserSettings
 
+/** The previous course (grammar-chapter lessons), kept in an archive: progress and reviews stay available. */
 @Composable
-fun HomeScreen(course: Course, go: (Screen) -> Unit) {
+fun ArchiveScreen(course: Course, go: (Screen) -> Unit) {
     val c = LocalContext.current.container
     val progressList by c.progress.allProgress.collectAsState(initial = emptyList())
     val progress = remember(progressList) { progressList.associateBy { it.lessonId } }

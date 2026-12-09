@@ -101,6 +101,14 @@ class AppContainer(context: Context) {
         Course(idx, bank, osd).also { c -> scope.launch { c.items.size; c.generator.frames.size } } // warm up in the background
     }
 
+    /** the speaking course: lessons from assets/sprechkurs (plain-text files) */
+    val speak: Deferred<de.trainer.core.speak.SpeakCourse> = scope.async(Dispatchers.IO) {
+        val names = context.assets.list("sprechkurs").orEmpty()
+        de.trainer.core.speak.SpeakParser.parseAll(names.associateWith { n ->
+            context.assets.open("sprechkurs/$n").bufferedReader().use { it.readText() }
+        })
+    }
+
     init {
         scope.launch { settings.settings.collectLatest { speech.updateSettings(it); llmRouter.update(it) } }
     }

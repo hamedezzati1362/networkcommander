@@ -103,6 +103,28 @@ class SpeechController(
         }
     }
 
+    /**
+     * A spoken sequence with pauses (shadowing, hands-free drills): runs as the current speech,
+     * so stop(), navigation or tapping another German text cancels it. onDone runs only if it finished.
+     */
+    fun script(block: suspend () -> Unit, onDone: () -> Unit = {}): Job {
+        stop()
+        val job = scope.launch { block(); onDone() }
+        current = job
+        return job
+    }
+
+    /** The voice for a speaker: the installed voice of that gender if the two chosen voices differ, else alternate. */
+    fun roleFor(gender: Char?, index: Int): VoiceRole {
+        fun g(id: String) = VoiceCatalog.byId(id)?.takeIf { installer.isInstalled(it.id) }?.gender?.let { if (it == Gender.MALE) 'm' else 'f' }
+        val g1 = g(settings.voiceDefault); val g2 = g(settings.voiceSecond)
+        if (gender != null && g1 != g2) {
+            if (g1 == gender) return VoiceRole.PRIMARY
+            if (g2 == gender) return VoiceRole.SECONDARY
+        }
+        return if (index % 2 == 0) VoiceRole.PRIMARY else VoiceRole.SECONDARY
+    }
+
     /** Sample of one specific voice (voices screen), independent of the chosen voices. */
     fun speakWithVoice(text: String, voiceId: String) {
         stop()

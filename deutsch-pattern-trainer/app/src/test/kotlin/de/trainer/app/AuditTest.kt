@@ -15,7 +15,7 @@ import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTextInput
 import de.trainer.app.ui.ErrorBookScreen
 import de.trainer.app.ui.ExamScreen
-import de.trainer.app.ui.HomeScreen
+import de.trainer.app.ui.ArchiveScreen
 import de.trainer.app.ui.LessonOverviewScreen
 import de.trainer.app.ui.LessonPartScreen
 import de.trainer.app.ui.LessonSectionScreen
@@ -145,9 +145,53 @@ class AuditTest {
         return n
     }
 
+    /** The speaking course: every stage of every lesson, from its first screen to its "done" page. */
+    @Test fun walkThroughSpeakingCourse() {
+        val speak = runBlocking { org.robolectric.RuntimeEnvironment.getApplication().container.speak.await() }
+        show("speak home") { de.trainer.app.ui.HomeScreen(speak) {} }
+        show("speak review") { de.trainer.app.ui.SpeakReviewScreen(speak) }
+        var cards = 0
+        for (l in speak.lessons) {
+            show("${l.id} lesson") { de.trainer.app.ui.SpeakLessonScreen(speak, l.id) {} }
+            check(has("شروع:") || has("ادامه:"), "no start button")
+            for (st in l.stages) {
+                show("${l.id}/${st.key}") { de.trainer.app.ui.SpeakStageScreen(speak, l.id, st.key, {}, {}) }
+                fun loop(max: Int, step: () -> Boolean) { var n = 0; while (!has("بازگشت به صفحهٔ درس") && n++ < max) { if (!step()) { check(false, "stuck: " + texts().take(10)); return } ; scanTexts() } }
+                when (st.kind) {
+                    de.trainer.core.speak.StageKind.WORDS -> loop(40) { click("بعدی") || click("واژه‌ها تمام شد") }
+                    de.trainer.core.speak.StageKind.STORY -> {
+                        check(click("مرحلهٔ بعد: با متن"), "no text step"); scanTexts()
+                        check(click("مرحلهٔ بعد: سؤال‌ها"), "no question step"); scanTexts()
+                        var k = 0
+                        loop(40) {
+                            val q = l.story.questions[k]
+                            val ok = click(if (k % 2 == 0) (if (q.yes) "Ja" else "Nein") else (if (q.yes) "Nein" else "Ja"))
+                            check(has(if (k % 2 == 0) "✓ درست" else "جواب درست"), "wrong feedback for ${q.id}")
+                            scanTexts()
+                            k++
+                            ok && (click("سؤال بعد") || click("داستان تمام شد"))
+                        }
+                    }
+                    de.trainer.core.speak.StageKind.SHADOW -> loop(40) { click("جملهٔ بعد") || click("تکرارها تمام شد") }
+                    else -> {
+                        check(click("شروع"), "no start")
+                        var n = 0
+                        loop(80) { click("پاسخ"); scanTexts(); n++; cards++; click(if (n == 2) "نشد" else "روان") }
+                    }
+                }
+                check(has("بازگشت به صفحهٔ درس"), "stage ${st.key} did not finish")
+            }
+        }
+        println("AUDIT-SPEAK: ${speak.lessons.size} lessons, $cards cards, ${problems.size} problems")
+        problems.forEach { println("AUDIT-PROBLEM $it") }
+        java.io.File(System.getProperty("screensDir") ?: "build/screens").also { it.mkdirs() }
+            .resolve("audit-speak.txt").writeText(problems.joinToString("\n"))
+        assertTrue("${problems.size} problems, see audit-speak.txt", problems.isEmpty())
+    }
+
     @Test fun walkThroughEverything() {
 
-        show("home") { HomeScreen(course) {} }
+        show("home") { ArchiveScreen(course) {} }
         course.index.course.terms.forEach { t -> show("term ${t.id}") { TermScreen(course, t.id) {} } }
         show("review") { ReviewScreen(course) }
         show("errors") { ErrorBookScreen(course) }

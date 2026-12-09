@@ -21,6 +21,11 @@ class LessonPartsRepository(private val context: Context) {
         }.toMap()
     }
 
+    /** every finished part of every lesson: "<lessonId>/<partKey>" -> percent */
+    val all: Flow<Map<String, Int>> = context.partStore.data.map { p ->
+        p.asMap().mapNotNull { (k, v) -> if (v is Int) k.name to v else null }.toMap()
+    }
+
     suspend fun done(lessonId: String, partKey: String, percent: Int) {
         val k = intPreferencesKey("$lessonId/$partKey")
         context.partStore.edit { p -> p[k] = maxOf(p[k] ?: -1, percent.coerceIn(0, 100)) }

@@ -51,6 +51,10 @@ import de.trainer.app.ui.VoicesScreen
 /** Screens of the app. A plain back stack: no navigation library needed for 8 screens. */
 sealed interface Screen {
     data object Home : Screen
+    data class SpeakLesson(val lessonId: String) : Screen
+    data class SpeakStage(val lessonId: String, val stageKey: String) : Screen
+    data object SpeakReview : Screen
+    data object Archive : Screen
     data class Term(val termId: String) : Screen
     data class Lesson(val lessonId: String) : Screen
     data class LessonSection(val lessonId: String, val sectionKey: String) : Screen
@@ -90,6 +94,7 @@ fun TrainerTheme(content: @Composable () -> Unit) {
 fun AppRoot() {
     val app = androidx.compose.ui.platform.LocalContext.current.container
     val course by produceState<Course?>(null) { value = app.course.await() }
+    val speak by produceState<de.trainer.core.speak.SpeakCourse?>(null) { value = app.speak.await() }
     val stack = androidx.compose.runtime.saveable.rememberSaveable(saver = StackSaver) { mutableStateListOf<Screen>(Screen.Home) }
     val screen = stack.last()
     fun go(s: Screen) { app.speech.stop(); stack.add(s) }
@@ -99,7 +104,7 @@ fun AppRoot() {
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text(titleOf(screen, course)) },
+                title = { Text(titleOf(screen, course, speak)) },
                 navigationIcon = {
                     if (stack.size > 1) IconButton(onClick = { back() }) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "بازگشت") }
                 },
@@ -111,14 +116,21 @@ fun AppRoot() {
         // for the keyboard; a focused text field in a scrolling screen is then scrolled into view above it
         Box(Modifier.fillMaxSize().padding(pad).consumeWindowInsets(pad).imePadding()) {
             val c = course
-            if (c == null) {
+            val sp = speak
+            if (c == null || sp == null) {
                 Column(Modifier.fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally) {
                     CircularProgressIndicator(); Text("بارگذاری محتوای دوره…")
                 }
                 return@Box
             }
             when (screen) {
-                Screen.Home -> HomeScreen(c, ::go)
+                Screen.Home -> HomeScreen(sp, ::go)
+                is Screen.SpeakLesson -> de.trainer.app.ui.SpeakLessonScreen(sp, screen.lessonId, ::go)
+                is Screen.SpeakStage -> de.trainer.app.ui.SpeakStageScreen(sp, screen.lessonId, screen.stageKey,
+                    replace = { s -> stack[stack.lastIndex] = s },
+                    backToLesson = { while (stack.size > 1 && stack.last() !is Screen.SpeakLesson) stack.removeAt(stack.lastIndex) })
+                Screen.SpeakReview -> de.trainer.app.ui.SpeakReviewScreen(sp)
+                Screen.Archive -> de.trainer.app.ui.ArchiveScreen(c, ::go)
                 is Screen.Term -> TermScreen(c, screen.termId, ::go)
                 is Screen.Lesson -> LessonOverviewScreen(c, screen.lessonId, ::go)
                 is Screen.LessonSection -> LessonSectionScreen(c, screen.lessonId, screen.sectionKey, ::go) { s -> stack[stack.lastIndex] = s }
@@ -145,8 +157,12 @@ fun AppRoot() {
     }
 }
 
-private fun titleOf(s: Screen, c: Course?): String = when (s) {
+private fun titleOf(s: Screen, c: Course?, sp: de.trainer.core.speak.SpeakCourse?): String = when (s) {
     Screen.Home -> "Deutsch in Mustern"
+    is Screen.SpeakLesson -> sp?.byId?.get(s.lessonId)?.let { de.trainer.core.practice.faNum("درس ${it.number} · ${it.level}") } ?: "درس"
+    is Screen.SpeakStage -> sp?.byId?.get(s.lessonId)?.stages?.firstOrNull { it.key == s.stageKey }?.titleFa?.let { de.trainer.core.practice.faNum(it) } ?: "تمرین"
+    Screen.SpeakReview -> "مرور گفتاری امروز"
+    Screen.Archive -> "بایگانی: درس‌های نسخهٔ قبل"
     is Screen.Term -> "ترم ${s.termId}"
     is Screen.Lesson -> c?.index?.lessonsById?.get(s.lessonId)?.let { de.trainer.core.practice.faNum("${it.termId} · درس ${it.number}") } ?: "درس"
     is Screen.LessonSection -> c?.let { de.trainer.app.ui.sectionsOf(it, s.lessonId).firstOrNull { x -> x.key == s.sectionKey }?.titleFa } ?: "بخش"
@@ -166,6 +182,10 @@ private fun titleOf(s: Screen, c: Course?): String = when (s) {
 /** the navigation stack as strings, so that it survives rotation, dark-mode or font-size changes (activity re-creation) */
 private fun Screen.encode(): String = when (this) {
     Screen.Home -> "Home"
+    is Screen.SpeakLesson -> "SpeakLesson|$lessonId"
+    is Screen.SpeakStage -> "SpeakStage|$lessonId|$stageKey"
+    Screen.SpeakReview -> "SpeakReview"
+    Screen.Archive -> "Archive"
     is Screen.Term -> "Term|$termId"
     is Screen.Lesson -> "Lesson|$lessonId"
     is Screen.LessonSection -> "LessonSection|$lessonId|$sectionKey"
@@ -187,6 +207,10 @@ private fun decodeScreen(s: String): Screen? {
     fun arg(i: Int) = a.getOrNull(i)
     return when (a[0]) {
         "Home" -> Screen.Home
+        "SpeakLesson" -> Screen.SpeakLesson(arg(1) ?: return null)
+        "SpeakStage" -> Screen.SpeakStage(arg(1) ?: return null, arg(2) ?: return null)
+        "SpeakReview" -> Screen.SpeakReview
+        "Archive" -> Screen.Archive
         "Term" -> Screen.Term(arg(1) ?: return null)
         "Lesson" -> Screen.Lesson(arg(1) ?: return null)
         "LessonSection" -> Screen.LessonSection(arg(1) ?: return null, arg(2) ?: return null)

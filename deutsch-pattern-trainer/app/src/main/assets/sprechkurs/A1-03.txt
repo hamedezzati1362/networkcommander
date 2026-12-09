@@ -86,7 +86,7 @@ Stimmt so. | باقی‌اش مال خودتان.
 یک چای بدون شیر > Ich hätte gern einen Tee ohne Milch, bitte. | یک چای بدون شیر میل دارم، لطفاً.
 دو لیوان آب > Ich hätte gern zwei Glas Wasser, bitte. | دو لیوان آب میل دارم، لطفاً.
 
-#drill کی چی می‌خواهد؟ | جمله را برای شخص داخل کروشه بگو؛ علامت سؤال یعنی سؤال بپرس.
+#drill کی چی می‌خواهد؟ | جمله را برای شخص روی برچسب آبی بگو؛ علامت سؤال یعنی سؤال بپرس.
 = [er] Ich möchte einen Tee. > Er möchte einen Tee. | او یک چای می‌خواهد.
 [sie] Ich möchte eine Melange. > Sie möchte eine Melange. | او یک ملانژ می‌خواهد.
 [du?] Ich möchte einen Kaffee. > Möchtest du einen Kaffee? | قهوه می‌خواهی؟
@@ -101,7 +101,7 @@ Stimmt so. | باقی‌اش مال خودتان.
 [er] Ich zahle zusammen. > Er zahlt zusammen. | او حساب همه را با هم می‌پردازد.
 [wir] Ich zahle getrennt. > Wir zahlen getrennt. | ما جدا حساب می‌کنیم.
 
-#drill چند است؟ | به سؤال جواب بده؛ قیمت یا چیزی که می‌خواهی داخل کروشه است.
+#drill چند است؟ | به سؤال جواب بده؛ قیمت یا چیزی که می‌خواهی روی برچسب آبی است.
 = [3,50 €] Was kostet ein Tee? > Ein Tee kostet drei Euro fünfzig. | چای سه یورو و پنجاه سنت است.
 [4,80 €] Was kostet eine Melange? > Eine Melange kostet vier Euro achtzig. | ملانژ چهار یورو و هشتاد سنت است.
 [5,20 €] Was kostet ein Apfelstrudel? > Ein Apfelstrudel kostet fünf Euro zwanzig. | اشترودل سیب پنج یورو و بیست سنت است.
