@@ -1,0 +1,146 @@
+#lesson A1-25
+#title Bank und Post | بانک و پست
+#pattern Ich möchte ein Konto eröffnen. ‖ Ich möchte Geld abheben. ‖ Wo ist der nächste Bankomat? ‖ Ich möchte das Packerl nach Berlin schicken. ‖ Wie lange dauert das? ‖ Zahlen Sie bar oder mit Bankomatkarte?
+#why با «می‌خواهم»، فعل اصلی به آخر می‌رود و فعل جداشدنی یک‌تکه می‌ماند. ‖ Ich möchte Geld abheben. ‖ Ich möchte 500 Euro einzahlen. ‖ Ich möchte ein Konto eröffnen.
+#why بیشتر کشورها بی‌حرف تعریف‌اند و با «به» می‌آیند؛ چند کشور حرف تعریف دارند و با «به داخلِ» می‌آیند. ‖ Ich schicke das Paket nach Spanien. ‖ Ich schicke das Paket in die Türkei. ‖ Ich schicke den Brief in die Schweiz.
+#why در اتریش به دستگاه خودپرداز «بانکومات» و به کارت بانکی «بانکومات‌کارته» می‌گویند؛ بستهٔ کوچک هم «پَکِرل» است. ‖ Wo ist der nächste Bankomat? ‖ Ich zahle mit Bankomatkarte. ‖ Ich schicke ein Packerl.
+#why برای باز کردن حساب در اتریش معمولاً گذرنامه و فرم ثبت نشانی لازم است. ‖ Haben Sie einen Ausweis und Ihren Meldezettel? ‖ Hier sind mein Reisepass und mein Meldezettel.
+#why وزن را با «وزن داشتن» می‌گویی. ‖ Wie viel wiegt das Paket? ‖ Das Paket wiegt zwei Kilo. ‖ Der Brief wiegt 20 Gramm.
+
+#words
+das Konto | حساب بانکی | Konten
+eröffnen | (حساب) باز کردن | eröffne eröffnest eröffnet
+das Geld | پول
+abheben | (پول) برداشت کردن | hebe hebst hebt abgehoben
+einzahlen | (پول نقد) واریز کردن | eingezahlt
+überweisen | (پول) انتقال دادن | überweise überweist überwiesen
+die Überweisung | انتقال وجه
+der Bankomat | دستگاه خودپرداز (اتریش) | Bankomaten
+die Bankomatkarte | کارت بانکی (اتریش)
+die Gebühr | کارمزد، هزینه | Gebühren
+die IBAN | شمارهٔ حساب بین‌المللی
+bar | نقد
+der Ausweis | کارت شناسایی
+der Brief | نامه | Briefe
+das Paket | بسته | Pakete
+das Packerl | بستهٔ کوچک (اتریش)
+die Briefmarke | تمبر | Briefmarken
+wiegen | وزن داشتن، وزن کردن | wiege wiegt
+schwer | سنگین؛ سخت
+leicht | سبک؛ آسان
+der Absender | فرستنده
+der Empfänger | گیرنده | Empfängerin
+
+#story Ein Konto und ein Packerl | یک حساب و یک بسته
+#cast Bankangestellte f ‖ Reza m ‖ Postmitarbeiter m
+Reza: Guten Tag! Ich möchte ein Konto eröffnen. | روز بخیر! می‌خواهم یک حساب باز کنم.
+Bankangestellte: Gerne. Haben Sie einen Ausweis und Ihren Meldezettel? | با کمال میل. کارت شناسایی و فرم ثبت نشانی‌تان را دارید؟
+Reza: Ja, hier sind mein Reisepass und mein Meldezettel. | بله، این گذرنامه و فرم ثبت نشانی‌ام است.
+Bankangestellte: Danke. Bitte füllen Sie das Formular hier aus. | ممنون. لطفاً این فرم را پر کنید.
+Reza: Kostet das Konto etwas? | حساب هزینه دارد؟
+Bankangestellte: Die Gebühr ist fünf Euro im Monat. Die Bankomatkarte ist inklusive. | کارمزد ماهی پنج یورو است. کارت بانکی هم شاملش است.
+Reza: Und wie ist meine IBAN? Meine Firma braucht sie. | شمارهٔ حسابم چیست؟ شرکتم لازمش دارد.
+Bankangestellte: Hier ist Ihre IBAN. Die Bankomatkarte kommt in einer Woche mit der Post. | این شمارهٔ حسابتان است. کارت بانکی یک هفتهٔ دیگر با پست می‌رسد.
+Reza: Kann ich heute schon Geld einzahlen? | می‌توانم همین امروز پول واریز کنم؟
+Bankangestellte: Ja, natürlich. Wie viel möchten Sie einzahlen? | بله، البته. چقدر می‌خواهید واریز کنید؟
+Reza: 500 Euro, bitte. | پانصد یورو، لطفاً.
+Reza: Grüß Gott! Ich möchte das Packerl nach Berlin schicken. Meine Schwester hat Geburtstag. | سلام! می‌خواهم این بسته را به برلین بفرستم. تولد خواهرم است.
+Postmitarbeiter: Das Packerl wiegt zwei Kilo. Das kostet 14 Euro 90. | بسته دو کیلو است. می‌شود چهارده یورو و نود.
+Reza: Wie lange dauert das? | چقدر طول می‌کشد؟
+Postmitarbeiter: Drei bis fünf Tage. Bitte schreiben Sie hier den Absender und den Empfänger. | سه تا پنج روز. لطفاً اینجا فرستنده و گیرنده را بنویسید.
+Reza: Und ich brauche noch zwei Briefmarken für Briefe nach Spanien. | دو تا تمبر هم برای نامه به اسپانیا لازم دارم.
+Postmitarbeiter: Gut. Das macht zusammen 17 Euro 50. Zahlen Sie bar oder mit Bankomatkarte? | خوب. روی هم می‌شود هفده یورو و پنجاه. نقد پرداخت می‌کنید یا با کارت بانکی؟
+Reza: Ah, ich habe noch keine Bankomatkarte. Ich zahle bar. | آهان، هنوز کارت بانکی ندارم. نقد پرداخت می‌کنم.
+Reza: Wo ist hier der nächste Bankomat? Ich muss Geld abheben. | نزدیک‌ترین خودپرداز کجاست؟ باید پول بردارم.
+Postmitarbeiter: Der Bankomat ist hier vor der Post. | خودپرداز همین جلوی پست است.
+? Möchte Reza ein Konto eröffnen? | ja | آیا رضا می‌خواهد حساب باز کند؟ | Ja, er möchte ein Konto eröffnen.
+? Ist das Konto ohne Gebühr? | nein | آیا حساب بدون کارمزد است؟ | Nein, die Gebühr ist fünf Euro im Monat.
+? Hat Reza heute schon eine Bankomatkarte? | nein | آیا رضا امروز کارت بانکی دارد؟ | Nein, die Bankomatkarte kommt in einer Woche.
+? Zahlt Reza Geld ein? | ja | آیا رضا پول واریز می‌کند؟ | Ja, er zahlt 500 Euro ein.
+? Schickt Reza das Packerl nach Spanien? | nein | آیا رضا بسته را به اسپانیا می‌فرستد؟ | Nein, er schickt es nach Berlin.
+? Zahlt Reza auf der Post mit Bankomatkarte? | nein | آیا رضا در پست با کارت بانکی پرداخت می‌کند؟ | Nein, er zahlt bar.
+
+#shadow
+Ich möchte / ein Konto eröffnen. | می‌خواهم یک حساب باز کنم.
+Ich möchte / Geld abheben. | می‌خواهم پول برداشت کنم.
+Wo ist / der nächste Bankomat? | نزدیک‌ترین خودپرداز کجاست؟
+Ich möchte das Packerl / nach Berlin schicken. | می‌خواهم این بسته را به برلین بفرستم.
+Wie lange / dauert das? | چقدر طول می‌کشد؟
+Zahlen Sie bar / oder mit Bankomatkarte? | نقد پرداخت می‌کنید یا با کارت بانکی؟
+Bar, / bitte. | نقد، لطفاً.
+
+#drill در بانک | با فعل روی برچسب آبی بگو در بانک چه می‌خواهی یا چه باید بکنی؛ علامت سؤال یعنی بپرس.
+= [abheben] 100 Euro > Ich möchte 100 Euro abheben. | می‌خواهم صد یورو برداشت کنم.
+[einzahlen] 500 Euro > Ich möchte 500 Euro einzahlen. | می‌خواهم پانصد یورو واریز کنم.
+[überweisen] 300 Euro nach Spanien > Ich möchte 300 Euro nach Spanien überweisen. | می‌خواهم سیصد یورو به اسپانیا انتقال بدهم.
+[eröffnen] ein Konto > Ich möchte ein Konto eröffnen. | می‌خواهم یک حساب باز کنم.
+[machen] eine Überweisung > Ich möchte eine Überweisung machen. | می‌خواهم انتقال وجه انجام بدهم.
+[muss, überweisen] die Miete > Ich muss die Miete überweisen. | باید اجاره را انتقال بدهم.
+[muss, abheben] Geld > Ich muss Geld abheben. | باید پول برداشت کنم.
+[kann, abheben?] hier Geld > Kann ich hier Geld abheben? | اینجا می‌توانم پول برداشت کنم؟
+[kann, einzahlen?] hier Geld > Kann ich hier Geld einzahlen? | اینجا می‌توانم پول واریز کنم؟
+[eröffnen] ein Konto für meine Frau > Ich möchte ein Konto für meine Frau eröffnen. | می‌خواهم برای همسرم حساب باز کنم.
+[muss, zahlen?] eine Gebühr > Muss ich eine Gebühr zahlen? | باید کارمزد بدهم؟
+[einzahlen] 50 Euro auf mein Konto > Ich möchte 50 Euro auf mein Konto einzahlen. | می‌خواهم پنجاه یورو به حسابم واریز کنم.
+[abheben] 200 Euro am Bankomaten > Ich möchte 200 Euro am Bankomaten abheben. | می‌خواهم دویست یورو از خودپرداز برداشت کنم.
+
+#drill در پست | بگو چه چیزی را به کجا می‌فرستی یا چه لازم داری؛ کلمه‌های روی برچسب آبی را به کار ببر.
+= [Berlin] das Packerl > Ich möchte das Packerl nach Berlin schicken. | می‌خواهم این بسته را به برلین بفرستم.
+[Spanien] den Brief > Ich möchte den Brief nach Spanien schicken. | می‌خواهم این نامه را به اسپانیا بفرستم.
+[Italien] das Paket > Ich möchte das Paket nach Italien schicken. | می‌خواهم این بسته را به ایتالیا بفرستم.
+[Graz] den Brief > Ich möchte den Brief nach Graz schicken. | می‌خواهم این نامه را به گراتس بفرستم.
+[die Türkei] das Paket > Ich möchte das Paket in die Türkei schicken. | می‌خواهم این بسته را به ترکیه بفرستم.
+[die Schweiz] das Packerl > Ich möchte das Packerl in die Schweiz schicken. | می‌خواهم این بسته را به سوئیس بفرستم.
+[Deutschland] den Brief > Ich möchte den Brief nach Deutschland schicken. | می‌خواهم این نامه را به آلمان بفرستم.
+[Linz] die Briefe > Ich möchte die Briefe nach Linz schicken. | می‌خواهم این نامه‌ها را به لینتس بفرستم.
+[zwei] Briefmarken > Ich brauche zwei Briefmarken, bitte. | دو تا تمبر لازم دارم، لطفاً.
+[fünf, nach Spanien] Briefmarken > Ich brauche fünf Briefmarken für Briefe nach Spanien. | پنج تمبر برای نامه به اسپانیا لازم دارم.
+[wie lange] das Paket nach Berlin > Wie lange braucht das Paket nach Berlin? | بسته تا برلین چقدر طول می‌کشد؟
+[was kostet] ein Brief nach Italien > Was kostet ein Brief nach Italien? | نامه به ایتالیا چند است؟
+[wie viel] das Paket wiegen > Wie viel wiegt das Paket? | بسته چقدر وزن دارد؟
+
+#drill جواب کوتاه | به سؤال با اطلاعات روی برچسب آبی جواب بده.
+= [bar] Zahlen Sie bar oder mit Bankomatkarte? > Ich zahle bar. | نقد پرداخت می‌کنم.
+[Bankomatkarte] Zahlen Sie bar oder mit Bankomatkarte? > Ich zahle mit Bankomatkarte. | با کارت بانکی پرداخت می‌کنم.
+[schwer, fünf Kilo] Wie schwer ist das Paket? > Das Paket ist schwer. Es wiegt fünf Kilo. | بسته سنگین است. پنج کیلو وزن دارد.
+[leicht, 20 Gramm] Wie schwer ist der Brief? > Der Brief ist leicht. Er wiegt 20 Gramm. | نامه سبک است. بیست گرم وزن دارد.
+[zwei Kilo] Wie viel wiegt das Packerl? > Das Packerl wiegt zwei Kilo. | بسته دو کیلو وزن دارد.
+[drei bis fünf Tage] Wie lange dauert das? > Das dauert drei bis fünf Tage. | سه تا پنج روز طول می‌کشد.
+[vor der Post] Wo ist der nächste Bankomat? > Der nächste Bankomat ist vor der Post. | نزدیک‌ترین خودپرداز جلوی پست است.
+[Reza Ahmadi] Wer ist der Absender? > Der Absender ist Reza Ahmadi. | فرستنده رضا احمدی است.
+[meine Schwester] Wer ist die Empfängerin? > Die Empfängerin ist meine Schwester. | گیرنده خواهرم است.
+[ja, hier] Haben Sie einen Ausweis? > Ja, hier ist mein Ausweis. | بله، این کارت شناسایی‌ام است.
+[fünf Euro im Monat] Was kostet das Konto? > Das Konto kostet fünf Euro im Monat. | حساب ماهی پنج یورو هزینه دارد.
+[nein] Gibt es eine Gebühr? > Nein, es gibt keine Gebühr. | نه، کارمزد ندارد.
+[IBAN] Was braucht Ihre Firma? > Meine Firma braucht meine IBAN. | شرکتم شمارهٔ حسابم را لازم دارد.
+
+#qa
+Was möchte Reza in der Bank? | رضا در بانک چه می‌خواهد؟ > Er möchte ein Konto eröffnen. | می‌خواهد حساب باز کند.
+Was braucht die Bank? | بانک چه چیزی لازم دارد؟ > Sie braucht seinen Reisepass und seinen Meldezettel. | گذرنامه و فرم ثبت نشانی‌اش.
+Was kostet das Konto? | حساب چقدر هزینه دارد؟ > Es kostet fünf Euro im Monat. | ماهی پنج یورو.
+Warum braucht Reza die IBAN? | چرا رضا شمارهٔ حساب را لازم دارد؟ > Seine Firma braucht sie. | شرکتش لازمش دارد.
+Wie viel Geld zahlt Reza ein? | رضا چقدر پول واریز می‌کند؟ > Er zahlt 500 Euro ein. | پانصد یورو.
+Wohin schickt Reza das Packerl? | رضا بسته را کجا می‌فرستد؟ > Er schickt es nach Berlin. | به برلین.
+Wie viel wiegt das Packerl? | بسته چقدر وزن دارد؟ > Es wiegt zwei Kilo. | دو کیلو.
+Warum zahlt Reza bar? | چرا رضا نقد پرداخت می‌کند؟ > Er hat noch keine Bankomatkarte. | هنوز کارت بانکی ندارد.
+* Zahlst du lieber bar oder mit Bankomatkarte? | ترجیح می‌دهی نقد پرداخت کنی یا با کارت؟ > Ich zahle lieber mit Bankomatkarte. | ترجیح می‌دهم با کارت بانکی پرداخت کنم.
+* Wie oft gehst du zur Post? | چند وقت یک بار به پست می‌روی؟ > Ich gehe selten zur Post. | به‌ندرت.
+* Schickst du oft Pakete? | زیاد بسته می‌فرستی؟ > Nein, ich schicke selten Pakete. | نه، کم پیش می‌آید.
+
+#translate
+می‌خواهم یک حساب باز کنم. > Ich möchte ein Konto eröffnen.
+می‌خواهم پول برداشت کنم. > Ich möchte Geld abheben.
+نزدیک‌ترین خودپرداز کجاست؟ > Wo ist der nächste Bankomat?
+می‌خواهم سیصد یورو انتقال بدهم. > Ich möchte 300 Euro überweisen.
+کارمزد دارد؟ > Gibt es eine Gebühr?
+نقد پرداخت می‌کنم. > Ich zahle bar.
+با کارت بانکی پرداخت می‌کنم. > Ich zahle mit Bankomatkarte.
+می‌خواهم این بسته را به برلین بفرستم. > Ich möchte das Paket nach Berlin schicken. || Ich möchte das Packerl nach Berlin schicken.
+دو تا تمبر لازم دارم. > Ich brauche zwei Briefmarken.
+چقدر طول می‌کشد؟ > Wie lange dauert das?
+این بسته سنگین است. > Das Paket ist schwer.
+نامه سبک است. > Der Brief ist leicht.
+انتقال وجه سه روز طول می‌کشد. > Die Überweisung dauert drei Tage.
+گیرنده کیست؟ > Wer ist der Empfänger?
+کارت شناسایی‌تان را لطفاً. > Ihren Ausweis, bitte.
+شمارهٔ حساب بین‌المللی‌تان چیست؟ > Wie ist Ihre IBAN?

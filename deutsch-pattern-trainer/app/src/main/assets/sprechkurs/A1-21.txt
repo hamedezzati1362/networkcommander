@@ -1,0 +1,148 @@
+#lesson A1-21
+#title Mit dem Zug nach Graz | با قطار به گراتس
+#pattern Zweimal nach Graz, bitte. ‖ Einfach oder hin und zurück? ‖ Wann fährt der nächste Zug nach Graz? ‖ Von welchem Gleis fährt der Zug ab? ‖ Muss ich umsteigen? ‖ Der Zug hat zehn Minuten Verspätung.
+#why پشت باجه بلیت را کوتاه می‌خواهی: تعداد با «بار»، بعد «به» و اسم شهر. ‖ Einmal nach Salzburg, bitte. ‖ Zweimal nach Graz, hin und zurück, bitte. ‖ Einfach oder hin und zurück?
+#why «حرکت کردن» فعل جداشدنی است؛ تکهٔ کوچکش به آخر جمله می‌رود، درست مثل «رسیدن». ‖ Der Zug fährt um acht ab. ‖ Von welchem Gleis fährt der Zug ab? ‖ Wann kommt der Zug in Graz an?
+#why «از کدام» با شکل مفعول‌به‌واسطه می‌آید؛ سکو خنثی است. ‖ Von welchem Gleis fährt der Zug ab? ‖ Der Zug fährt von Gleis 9 ab.
+#why تأخیر را با «داشتن» می‌گویی: قطار ده دقیقه تأخیر دارد. ‖ Der Zug hat zehn Minuten Verspätung. ‖ Hat der Zug Verspätung? ‖ Nein, der Zug ist pünktlich.
+#why مدت سفر را با «طول کشیدن» می‌پرسی و جواب می‌دهی. ‖ Wie lange dauert die Reise? ‖ Die Reise dauert zwei Stunden. ‖ Sie dauert zwei Stunden und zwanzig Minuten.
+
+#words
+die Fahrkarte | بلیت | Fahrkarten
+das Ticket | بلیت | Tickets
+einfach | یک‌سره (فقط رفت)؛ ساده
+hin und zurück | رفت و برگشت | hin
+die Reise | سفر
+dauern | طول کشیدن | dauert
+die Stunde | ساعت (مدت) | Stunden
+das Gleis | سکو (خط قطار)
+abfahren | حرکت کردن (قطار، اتوبوس) | ab
+die Abfahrt | حرکت
+die Ankunft | رسیدن، ورود
+die Verspätung | تأخیر
+pünktlich | سر وقت
+direkt | مستقیم
+der Platz | جا، صندلی | Plätze
+die Klasse | درجه، کلاس
+der Automat | دستگاه فروش خودکار | Automaten
+der Schalter | باجه
+die Ermäßigung | تخفیف
+der Fahrplan | جدول حرکت قطارها
+verpassen | از دست دادن (قطار، اتوبوس) | verpasse verpasst
+die Durchsage | اعلام از بلندگو
+
+#story Am Hauptbahnhof | در ایستگاه مرکزی
+#cast Reza m ‖ Mitarbeiterin f ‖ Carmen f
+Reza: Guten Tag! Zweimal nach Graz, bitte. | روز بخیر! دو بلیت به گراتس، لطفاً.
+Mitarbeiterin: Einfach oder hin und zurück? | یک‌سره یا رفت و برگشت؟
+Reza: Hin und zurück, bitte. Wir fahren am Samstag und kommen am Sonntag zurück. | رفت و برگشت، لطفاً. شنبه می‌رویم و یکشنبه برمی‌گردیم.
+Mitarbeiterin: Erste oder zweite Klasse? | درجه یک یا درجه دو؟
+Reza: Zweite Klasse. Gibt es eine Ermäßigung? | درجه دو. تخفیف هم هست؟
+Mitarbeiterin: Ja, am Samstag gibt es ein Angebot. Hin und zurück kostet es 39 Euro. | بله، شنبه تخفیف ویژه داریم. رفت و برگشت سی‌ونه یورو می‌شود.
+Reza: Super! Wann fährt der Zug am Samstag ab? | عالی! قطار شنبه کی حرکت می‌کند؟
+Mitarbeiterin: Um 8 Uhr 25, von Gleis 9. Die Ankunft in Graz ist um 11 Uhr. | ساعت هشت و بیست‌وپنج، از سکوی نُه. رسیدن به گراتس ساعت یازده است.
+Reza: Fährt der Zug direkt, oder muss ich umsteigen? | قطار مستقیم می‌رود یا باید عوض کنم؟
+Mitarbeiterin: Er fährt direkt. Sie müssen nicht umsteigen. | مستقیم می‌رود. لازم نیست عوض کنید.
+Reza: Kann ich auch Plätze reservieren? | می‌توانم صندلی هم رزرو کنم؟
+Mitarbeiterin: Ja, ein Platz kostet drei Euro. | بله، هر صندلی سه یورو است.
+Reza: Gut, zwei Plätze, bitte. | خوب، دو صندلی، لطفاً.
+Carmen: Reza, wo bist du? Der Zug fährt in fünf Minuten ab! | رضا، کجایی؟ قطار پنج دقیقهٔ دیگر حرکت می‌کند!
+Reza: Ich bin noch in der U-Bahn! Hast du die Tickets? | هنوز توی مترو هستم! بلیت‌ها دست توست؟
+Carmen: Ja, ich habe die Tickets. Komm jetzt! | آره، بلیت‌ها پیش من است. حالا بیا!
+Carmen: Hast du die Durchsage gehört? Der Zug hat zehn Minuten Verspätung. | اعلام بلندگو را شنیدی؟ قطار ده دقیقه تأخیر دارد.
+Reza: Toll! Dann verpasse ich den Zug nicht. | عالی! پس قطار را از دست نمی‌دهم.
+Carmen: Die Züge in Österreich sind meistens pünktlich. Aber heute nicht! | قطارهای اتریش بیشتر وقت‌ها سر وقت‌اند. ولی امروز نه!
+Reza: Wie lange dauert die Reise? | سفر چقدر طول می‌کشد؟
+Carmen: Die Reise dauert 2 Stunden und 35 Minuten. | سفر دو ساعت و سی‌وپنج دقیقه طول می‌کشد.
+? Kauft Reza einfache Fahrkarten? | nein | آیا رضا بلیت یک‌سره می‌خرد؟ | Nein, er kauft Fahrkarten hin und zurück.
+? Fahren sie erste Klasse? | nein | آیا درجه یک سفر می‌کنند؟ | Nein, sie fahren zweite Klasse.
+? Fährt der Zug direkt nach Graz? | ja | آیا قطار مستقیم به گراتس می‌رود؟ | Ja, der Zug fährt direkt.
+? Muss Reza umsteigen? | nein | آیا رضا باید قطار عوض کند؟ | Nein, er muss nicht umsteigen.
+? Reserviert Reza Plätze? | ja | آیا رضا صندلی رزرو می‌کند؟ | Ja, er reserviert zwei Plätze.
+? Ist der Zug heute pünktlich? | nein | آیا قطار امروز سر وقت است؟ | Nein, er hat zehn Minuten Verspätung.
+? Verpasst Reza den Zug? | nein | آیا رضا قطار را از دست می‌دهد؟ | Nein, er verpasst den Zug nicht.
+
+#shadow
+Zweimal nach Graz, / bitte. | دو بلیت به گراتس، لطفاً.
+Einfach / oder hin und zurück? | یک‌سره یا رفت و برگشت؟
+Wann fährt / der nächste Zug nach Graz? | قطار بعدی به گراتس کی حرکت می‌کند؟
+Von welchem Gleis / fährt der Zug ab? | قطار از کدام سکو حرکت می‌کند؟
+Muss ich / umsteigen? | باید قطار عوض کنم؟
+Der Zug hat / zehn Minuten Verspätung. | قطار ده دقیقه تأخیر دارد.
+Wie lange / dauert die Reise? | سفر چقدر طول می‌کشد؟
+
+#drill پشت باجه | با اطلاعات روی برچسب آبی بلیت بخواه یا صندلی رزرو کن.
+= [1, einfach] Salzburg > Einmal nach Salzburg, einfach, bitte. | یک بلیت یک‌سره به سالزبورگ، لطفاً.
+[2, hin und zurück] Graz > Zweimal nach Graz, hin und zurück, bitte. | دو بلیت رفت و برگشت به گراتس، لطفاً.
+[1, hin und zurück] Linz > Einmal nach Linz, hin und zurück, bitte. | یک بلیت رفت و برگشت به لینتس، لطفاً.
+[3, einfach] Innsbruck > Dreimal nach Innsbruck, einfach, bitte. | سه بلیت یک‌سره به اینسبروک، لطفاً.
+[1, erste Klasse] Salzburg > Einmal nach Salzburg, erste Klasse, bitte. | یک بلیت درجه یک به سالزبورگ، لطفاً.
+[2, zweite Klasse] Linz > Zweimal nach Linz, zweite Klasse, bitte. | دو بلیت درجه دو به لینتس، لطفاً.
+[1, hin und zurück] Berlin > Einmal nach Berlin, hin und zurück, bitte. | یک بلیت رفت و برگشت به برلین، لطفاً.
+[1, einfach, Ermäßigung] Graz > Einmal nach Graz, einfach, mit Ermäßigung, bitte. | یک بلیت یک‌سره به گراتس با تخفیف، لطفاً.
+[2, einfach] Innsbruck > Zweimal nach Innsbruck, einfach, bitte. | دو بلیت یک‌سره به اینسبروک، لطفاً.
+[ein Platz] der Zug nach Graz > Ich möchte einen Platz im Zug nach Graz reservieren. | می‌خواهم در قطار گراتس یک صندلی رزرو کنم.
+[zwei Plätze] der Zug nach Linz > Ich möchte zwei Plätze im Zug nach Linz reservieren. | می‌خواهم در قطار لینتس دو صندلی رزرو کنم.
+[Fahrplan?] Salzburg > Haben Sie einen Fahrplan nach Salzburg? | جدول حرکت قطارهای سالزبورگ را دارید؟
+
+#drill دربارهٔ قطار بپرس | با کلمهٔ روی برچسب آبی دربارهٔ قطار سؤال کن.
+= [wann] der nächste Zug nach Graz > Wann fährt der nächste Zug nach Graz? | قطار بعدی به گراتس کی حرکت می‌کند؟
+[Gleis] der Zug nach Salzburg > Von welchem Gleis fährt der Zug nach Salzburg ab? | قطار سالزبورگ از کدام سکو حرکت می‌کند؟
+[ankommen] der Zug in Linz > Wann kommt der Zug in Linz an? | قطار کی به لینتس می‌رسد؟
+[direkt] der Zug nach Innsbruck > Fährt der Zug direkt nach Innsbruck? | این قطار مستقیم به اینسبروک می‌رود؟
+[umsteigen] in Linz > Muss ich in Linz umsteigen? | باید در لینتس قطار عوض کنم؟
+[Verspätung] der Zug aus Graz > Hat der Zug aus Graz Verspätung? | قطار گراتس تأخیر دارد؟
+[pünktlich] der Zug nach Berlin > Ist der Zug nach Berlin pünktlich? | قطار برلین سر وقت است؟
+[kosten] eine Fahrkarte nach Salzburg > Was kostet eine Fahrkarte nach Salzburg? | بلیت سالزبورگ چند است؟
+[wann] der letzte Zug nach Wien > Wann fährt der letzte Zug nach Wien? | آخرین قطار به وین کی حرکت می‌کند؟
+[wo] einen Automaten finden > Wo finde ich einen Automaten? | دستگاه بلیت کجا پیدا می‌کنم؟
+[wo] der Schalter > Wo ist der Schalter? | باجه کجاست؟
+[wie lange] die Reise nach Graz > Wie lange dauert die Reise nach Graz? | سفر به گراتس چقدر طول می‌کشد؟
+
+#drill جواب مسافر | به سؤال مسافر با اطلاعات روی برچسب آبی جواب بده.
+= [8 Uhr 25] Wann fährt der Zug nach Graz ab? > Der Zug fährt um 8 Uhr 25 ab. | قطار ساعت هشت و بیست‌وپنج حرکت می‌کند.
+[Gleis 9] Von welchem Gleis fährt der Zug ab? > Der Zug fährt von Gleis 9 ab. | قطار از سکوی نه حرکت می‌کند.
+[11 Uhr] Wann kommt der Zug in Graz an? > Der Zug kommt um 11 Uhr in Graz an. | قطار ساعت یازده به گراتس می‌رسد.
+[ja, in Linz] Muss ich umsteigen? > Ja, Sie müssen in Linz umsteigen. | بله، باید در لینتس عوض کنید.
+[nein, direkt] Muss ich umsteigen? > Nein, der Zug fährt direkt. | نه، قطار مستقیم می‌رود.
+[ja, zehn Minuten] Hat der Zug Verspätung? > Ja, der Zug hat zehn Minuten Verspätung. | بله، قطار ده دقیقه تأخیر دارد.
+[nein, pünktlich] Hat der Zug Verspätung? > Nein, der Zug ist pünktlich. | نه، قطار سر وقت است.
+[zwei Stunden] Wie lange dauert die Reise? > Die Reise dauert zwei Stunden. | سفر دو ساعت طول می‌کشد.
+[39 Euro] Was kostet die Fahrkarte? > Die Fahrkarte kostet 39 Euro. | بلیت سی‌ونه یورو است.
+[zweite Klasse] Erste oder zweite Klasse? > Zweite Klasse, bitte. | درجه دو، لطفاً.
+[einfach] Einfach oder hin und zurück? > Einfach, bitte. | یک‌سره، لطفاً.
+[am Automaten] Wo kann ich eine Fahrkarte kaufen? > Sie können die Fahrkarte am Automaten kaufen. | می‌توانید بلیت را از دستگاه بخرید.
+[verpasst] Warum bist du nicht im Zug? > Ich habe den Zug verpasst. | قطار را از دست دادم.
+
+#qa
+Wohin fahren Reza und Carmen? | رضا و کارمن کجا می‌روند؟ > Sie fahren nach Graz. | به گراتس.
+Wann kommen sie zurück? | کی برمی‌گردند؟ > Sie kommen am Sonntag zurück. | یکشنبه.
+Was kostet eine Fahrkarte hin und zurück? | بلیت رفت و برگشت چند است؟ > Sie kostet 39 Euro. | سی‌ونه یورو.
+Von welchem Gleis fährt der Zug ab? | قطار از کدام سکو حرکت می‌کند؟ > Er fährt von Gleis 9 ab. | از سکوی نه.
+Wann kommt der Zug in Graz an? | قطار کی به گراتس می‌رسد؟ > Er kommt um 11 Uhr in Graz an. | ساعت یازده.
+Was kostet ein Platz? | هر صندلی چند است؟ > Ein Platz kostet drei Euro. | سه یورو.
+Wie viel Verspätung hat der Zug? | قطار چقدر تأخیر دارد؟ > Er hat zehn Minuten Verspätung. | ده دقیقه.
+* Fährst du oft mit dem Zug? | زیاد با قطار سفر می‌کنی؟ > Ja, ich fahre oft mit dem Zug nach Salzburg. | بله، زیاد با قطار به سالزبورگ می‌روم.
+* Kaufst du Fahrkarten am Schalter oder am Automaten? | بلیت را از باجه می‌خری یا از دستگاه؟ > Ich kaufe sie meistens am Automaten. | بیشتر وقت‌ها از دستگاه.
+* Wie lange dauert die Reise von Wien nach Salzburg? | سفر از وین به سالزبورگ چقدر طول می‌کشد؟ > Sie dauert zwei Stunden und zwanzig Minuten. | دو ساعت و بیست دقیقه.
+
+#translate
+یک بلیت به سالزبورگ، لطفاً. > Einmal nach Salzburg, bitte. || Eine Fahrkarte nach Salzburg, bitte.
+یک‌سره یا رفت و برگشت؟ > Einfach oder hin und zurück?
+رفت و برگشت، لطفاً. > Hin und zurück, bitte.
+قطار بعدی به گراتس کی حرکت می‌کند؟ > Wann fährt der nächste Zug nach Graz?
+قطار از کدام سکو حرکت می‌کند؟ > Von welchem Gleis fährt der Zug ab?
+باید قطار عوض کنم؟ > Muss ich umsteigen?
+قطار ده دقیقه تأخیر دارد. > Der Zug hat zehn Minuten Verspätung.
+قطار سر وقت است. > Der Zug ist pünktlich.
+می‌خواهم یک صندلی رزرو کنم. > Ich möchte einen Platz reservieren.
+قطار را از دست دادم. > Ich habe den Zug verpasst.
+سفر چقدر طول می‌کشد؟ > Wie lange dauert die Reise?
+تخفیف هست؟ > Gibt es eine Ermäßigung?
+دستگاه بلیت کجاست؟ > Wo ist der Automat?
+باجه کجاست؟ > Wo ist der Schalter?
+قطار مستقیم می‌رود. > Der Zug fährt direkt.
+حرکت ساعت هشت، رسیدن ساعت یازده. > Abfahrt um acht, Ankunft um elf.
+جدول حرکت قطارها را دارید؟ > Haben Sie einen Fahrplan?
+بلیت‌ها دست توست؟ > Hast du die Tickets?
+اعلام بلندگو را شنیدی؟ > Hast du die Durchsage gehört?

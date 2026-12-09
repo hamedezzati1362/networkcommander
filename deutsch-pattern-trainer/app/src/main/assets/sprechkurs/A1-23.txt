@@ -1,0 +1,141 @@
+#lesson A1-23
+#title Wo ist mein Schlüssel? | کلیدم کجاست؟
+#pattern Wo ist mein Schlüssel? ‖ Er hängt an der Tür. ‖ Das Handy liegt auf dem Sofa. ‖ Die Lampe steht neben dem Bett. ‖ Die Pflanze steht zwischen dem Regal und dem Fenster.
+#why وقتی می‌گویی چیزی کجاست، بعد از این حرف‌های اضافه حرف تعریف عوض می‌شود: مذکر و خنثی یک شکل دارند، مؤنث یک شکل دیگر. ‖ Das Handy ist auf dem Tisch. ‖ Die Brille ist neben der Lampe. ‖ Der Schlüssel ist hinter der Tür.
+#why چیزی که خوابیده «دراز کشیده»، چیزی که سرپاست «ایستاده» و چیزی که آویزان است «آویزان است». ‖ Das Handy liegt auf dem Tisch. ‖ Die Lampe steht neben dem Bett. ‖ Das Bild hängt an der Wand.
+#why «در» با مذکر و خنثی کوتاه می‌شود؛ با مؤنث کامل می‌ماند. ‖ Die Jacke hängt im Schrank. ‖ Das Sofa steht im Wohnzimmer. ‖ Der Kühlschrank steht in der Küche.
+#why در جواب، به جای اسم ضمیر می‌آوری؛ برای مذکر، مؤنث و خنثی سه ضمیر جدا هست. ‖ Wo ist der Schlüssel? Er liegt auf dem Tisch. ‖ Wo ist die Brille? Sie liegt neben dem Bett. ‖ Wo ist das Handy? Es liegt auf dem Sofa.
+#why «بین» دو چیز را با «و» می‌گویی و هر دو اسم شکل تازه را می‌گیرند. ‖ Die Pflanze steht zwischen dem Regal und dem Fenster. ‖ Der Spiegel hängt zwischen dem Bett und dem Schrank.
+
+#words
+liegen | (خوابیده) قرار داشتن، دراز کشیدن | liege liegst liegt
+stehen | (ایستاده) قرار داشتن، ایستادن | stehe stehst steht
+hängen | آویزان بودن | hänge hängst hängt
+zwischen | بین
+das Regal | قفسه
+der Schrank | کمد | Schränke
+das Sofa | کاناپه
+die Lampe | چراغ
+das Bild | عکس، تابلو | Bilder
+der Teppich | فرش
+die Wand | دیوار
+der Boden | زمین، کف اتاق
+die Tür | در
+der Spiegel | آینه
+die Brille | عینک
+die Tasche | کیف
+die Geldtasche | کیف پول
+der Schreibtisch | میز تحریر
+der Kühlschrank | یخچال
+die Pflanze | گیاه، گلدان
+das Ladegerät | شارژر
+
+#story Ein Morgen bei Reza | یک صبح در خانهٔ رضا
+#cast Reza m ‖ Ali m
+Reza: Ali, ich komme zu spät! Wo ist mein Schlüssel? | علی، دیرم شده! کلیدم کجاست؟
+Ali: Liegt er nicht auf dem Tisch? | روی میز نیست؟
+Reza: Nein, auf dem Tisch liegt nur meine Brille. | نه، روی میز فقط عینکم است.
+Ali: Hängt er vielleicht an der Tür? | شاید به در آویزان است؟
+Reza: Ja, da ist er! Danke! Und wo ist mein Handy? | آره، اینجاست! ممنون! تلفنم کجاست؟
+Ali: Dein Handy liegt auf dem Sofa, unter deiner Jacke. | تلفنت روی کاناپه است، زیر کاپشنت.
+Reza: Super. Und meine Geldtasche? Ich finde sie nicht. | عالی. کیف پولم چی؟ پیدایش نمی‌کنم.
+Ali: Deine Tasche steht neben dem Schreibtisch. Vielleicht ist die Geldtasche in der Tasche. | کیفت کنار میز تحریر است. شاید کیف پول توی کیف باشد.
+Reza: Nein, da ist sie nicht. Ah, hier! Die Geldtasche liegt im Kühlschrank! | نه، آنجا نیست. آهان، اینجاست! کیف پول توی یخچال است!
+Ali: Im Kühlschrank? Warum? | توی یخچال؟ چرا؟
+Reza: Gestern Abend war ich sehr müde. | دیشب خیلی خسته بودم.
+Ali: Und dein Ladegerät liegt hinter dem Sofa, auf dem Boden. | شارژرت هم پشت کاناپه روی زمین است.
+Reza: Danke, Ali! Ohne dich finde ich nichts! | ممنون علی! بدون تو هیچ چیز پیدا نمی‌کنم!
+Ali: Das Bild an der Wand ist sehr schön. Ist das Schiras? | آن عکسِ روی دیوار خیلی قشنگ است. شیراز است؟
+Reza: Ja, das ist ein Foto von Schiras. | آره، یک عکس از شیراز است.
+Ali: Und die Pflanze zwischen dem Regal und dem Fenster ist auch schön. | گیاهِ بین قفسه و پنجره هم قشنگ است.
+Reza: Die ist von Frau Berger. So, jetzt muss ich gehen. Tschüss! | آن از خانم برگر است. خب، حالا باید بروم. خداحافظ!
+? Liegt der Schlüssel auf dem Tisch? | nein | آیا کلید روی میز است؟ | Nein, der Schlüssel hängt an der Tür.
+? Liegt die Brille auf dem Tisch? | ja | آیا عینک روی میز است؟ | Ja, die Brille liegt auf dem Tisch.
+? Liegt das Handy unter der Jacke? | ja | آیا تلفن زیر کاپشن است؟ | Ja, es liegt auf dem Sofa unter der Jacke.
+? Ist die Geldtasche in der Tasche? | nein | آیا کیف پول توی کیف است؟ | Nein, sie liegt im Kühlschrank.
+? Liegt das Ladegerät hinter dem Sofa? | ja | آیا شارژر پشت کاناپه است؟ | Ja, es liegt hinter dem Sofa auf dem Boden.
+? Hängt an der Wand ein Bild? | ja | آیا به دیوار عکسی آویزان است؟ | Ja, an der Wand hängt ein Foto von Schiras.
+? Steht die Pflanze neben dem Bett? | nein | آیا گیاه کنار تخت است؟ | Nein, sie steht zwischen dem Regal und dem Fenster.
+
+#shadow
+Wo ist / mein Schlüssel? | کلیدم کجاست؟
+Er hängt / an der Tür. | به در آویزان است.
+Die Brille liegt / auf dem Tisch. | عینک روی میز است.
+Das Handy liegt / auf dem Sofa. | تلفن روی کاناپه است.
+Die Tasche steht / neben dem Schreibtisch. | کیف کنار میز تحریر است.
+Das Bild hängt / an der Wand. | عکس به دیوار آویزان است.
+Die Pflanze steht / zwischen dem Regal und dem Fenster. | گیاه بین قفسه و پنجره است.
+
+#drill کجاست؟ | بگو کجاست؛ حرف اضافه و اسمِ روی برچسب آبی را به کار ببر و حرف تعریف را عوض کن.
+= [auf, der Tisch] Wo ist das Handy? > Das Handy ist auf dem Tisch. | تلفن روی میز است.
+[unter, das Bett] Wo ist die Tasche? > Die Tasche ist unter dem Bett. | کیف زیر تخت است.
+[neben, die Lampe] Wo ist die Brille? > Die Brille ist neben der Lampe. | عینک کنار چراغ است.
+[in, der Schrank] Wo ist die Jacke? > Die Jacke ist im Schrank. | کاپشن توی کمد است.
+[hinter, die Tür] Wo ist der Schlüssel? > Der Schlüssel ist hinter der Tür. | کلید پشت در است.
+[auf, der Boden] Wo ist das Ladegerät? > Das Ladegerät ist auf dem Boden. | شارژر روی زمین است.
+[in, die Küche] Wo ist der Kühlschrank? > Der Kühlschrank ist in der Küche. | یخچال در آشپزخانه است.
+[vor, das Fenster] Wo ist der Schreibtisch? > Der Schreibtisch ist vor dem Fenster. | میز تحریر جلوی پنجره است.
+[über, das Sofa] Wo ist das Bild? > Das Bild ist über dem Sofa. | عکس بالای کاناپه است.
+[zwischen, das Bett und der Schrank] Wo ist der Spiegel? > Der Spiegel ist zwischen dem Bett und dem Schrank. | آینه بین تخت و کمد است.
+[in, das Regal] Wo sind die Bücher? > Die Bücher sind im Regal. | کتاب‌ها توی قفسه‌اند.
+[unter, der Tisch] Wo ist der Teppich? > Der Teppich ist unter dem Tisch. | فرش زیر میز است.
+[in, die Tasche] Wo ist die Geldtasche? > Die Geldtasche ist in der Tasche. | کیف پول توی کیف است.
+
+#drill خوابیده، ایستاده، آویزان | با فعل روی برچسب آبی بگو هر چیز کجاست.
+= [liegen] das Handy, auf dem Sofa > Das Handy liegt auf dem Sofa. | تلفن روی کاناپه است.
+[stehen] die Lampe, neben dem Bett > Die Lampe steht neben dem Bett. | چراغ کنار تخت است.
+[hängen] das Bild, an der Wand > Das Bild hängt an der Wand. | عکس به دیوار آویزان است.
+[liegen] der Teppich, auf dem Boden > Der Teppich liegt auf dem Boden. | فرش روی زمین است.
+[stehen] das Sofa, im Wohnzimmer > Das Sofa steht im Wohnzimmer. | کاناپه در اتاق نشیمن است.
+[hängen] die Jacke, an der Tür > Die Jacke hängt an der Tür. | کاپشن به در آویزان است.
+[stehen] die Pflanze, vor dem Fenster > Die Pflanze steht vor dem Fenster. | گیاه جلوی پنجره است.
+[liegen] die Brille, auf dem Schreibtisch > Die Brille liegt auf dem Schreibtisch. | عینک روی میز تحریر است.
+[hängen] der Spiegel, im Bad > Der Spiegel hängt im Bad. | آینه در حمام آویزان است.
+[stehen] die Flasche, im Kühlschrank > Die Flasche steht im Kühlschrank. | بطری توی یخچال است.
+[liegen] die Schlüssel, in der Tasche > Die Schlüssel liegen in der Tasche. | کلیدها توی کیف است.
+[stehen] die Bücher, im Regal > Die Bücher stehen im Regal. | کتاب‌ها توی قفسه‌اند.
+[hängen] die Lampe, über dem Tisch > Die Lampe hängt über dem Tisch. | چراغ بالای میز آویزان است.
+
+#drill پیدایش کن | جواب بده و به جای اسم ضمیر بگو؛ جا روی برچسب آبی است.
+= [auf dem Tisch] Wo ist mein Schlüssel? > Er liegt auf dem Tisch. | روی میز است.
+[an der Wand] Wo ist das Bild? > Es hängt an der Wand. | به دیوار آویزان است.
+[neben dem Bett] Wo ist meine Brille? > Sie liegt neben dem Bett. | کنار تخت است.
+[im Schrank] Wo ist meine Jacke? > Sie hängt im Schrank. | توی کمد آویزان است.
+[unter dem Sofa] Wo ist mein Handy? > Es liegt unter dem Sofa. | زیر کاناپه است.
+[in der Küche] Wo ist der Kühlschrank? > Er steht in der Küche. | در آشپزخانه است.
+[hinter der Tür] Wo ist meine Tasche? > Sie steht hinter der Tür. | پشت در است.
+[im Regal] Wo sind meine Bücher? > Sie stehen im Regal. | توی قفسه‌اند.
+[auf dem Boden] Wo ist das Ladegerät? > Es liegt auf dem Boden. | روی زمین است.
+[vor dem Fenster] Wo ist der Schreibtisch? > Er steht vor dem Fenster. | جلوی پنجره است.
+[in der Tasche] Wo ist meine Geldtasche? > Sie liegt in der Tasche. | توی کیف است.
+[zwischen dem Sofa und dem Regal] Wo ist die Lampe? > Sie steht zwischen dem Sofa und dem Regal. | بین کاناپه و قفسه است.
+[im Bad] Wo ist der Spiegel? > Er hängt im Bad. | در حمام آویزان است.
+
+#qa
+Wo hängt Rezas Schlüssel? | کلید رضا کجا آویزان است؟ > Er hängt an der Tür. | به در.
+Was liegt auf dem Tisch? | روی میز چه چیزی است؟ > Rezas Brille liegt auf dem Tisch. | عینک رضا.
+Wo ist Rezas Handy? | تلفن رضا کجاست؟ > Es liegt auf dem Sofa unter der Jacke. | روی کاناپه، زیر کاپشن.
+Wo findet Reza die Geldtasche? | رضا کیف پول را کجا پیدا می‌کند؟ > Er findet sie im Kühlschrank. | توی یخچال.
+Wo liegt das Ladegerät? | شارژر کجاست؟ > Es liegt hinter dem Sofa auf dem Boden. | پشت کاناپه روی زمین.
+Was hängt an der Wand? | به دیوار چه آویزان است؟ > Ein Foto von Schiras hängt an der Wand. | یک عکس از شیراز.
+Wo steht die Pflanze? | گیاه کجاست؟ > Sie steht zwischen dem Regal und dem Fenster. | بین قفسه و پنجره.
+* Wo liegt dein Handy jetzt? | الان تلفنت کجاست؟ > Es liegt neben mir auf dem Tisch. | کنارم روی میز است.
+* Was hängt in deinem Wohnzimmer an der Wand? | در اتاق نشیمنت چه چیزی به دیوار آویزان است؟ > An der Wand hängt ein Bild. | یک تابلو به دیوار آویزان است.
+* Wo steht dein Schreibtisch? | میز تحریرت کجاست؟ > Mein Schreibtisch steht vor dem Fenster. | جلوی پنجره است.
+
+#translate
+کلیدم کجاست؟ > Wo ist mein Schlüssel?
+کلید به در آویزان است. > Der Schlüssel hängt an der Tür.
+عینک روی میز است. > Die Brille liegt auf dem Tisch.
+تلفن زیر کاپشن است. > Das Handy liegt unter der Jacke.
+عکس به دیوار آویزان است. > Das Bild hängt an der Wand.
+گیاه جلوی پنجره است. > Die Pflanze steht vor dem Fenster.
+کتاب‌ها توی قفسه‌اند. > Die Bücher stehen im Regal.
+کیف پول توی یخچال است! > Die Geldtasche liegt im Kühlschrank! || Die Geldtasche ist im Kühlschrank!
+چراغ بین تخت و کمد است. > Die Lampe steht zwischen dem Bett und dem Schrank.
+شارژر روی زمین است. > Das Ladegerät liegt auf dem Boden.
+آینه در حمام آویزان است. > Der Spiegel hängt im Bad.
+فرش زیر میز است. > Der Teppich liegt unter dem Tisch.
+کیفم پشت در است. > Meine Tasche steht hinter der Tür.
+بدون تو هیچ چیز پیدا نمی‌کنم! > Ohne dich finde ich nichts!
+میز تحریر کنار کمد است. > Der Schreibtisch steht neben dem Schrank.

@@ -13,7 +13,7 @@ gegangen | (پیاده) رفته
 gekommen | آمده
 geflogen | با هواپیما رفته | fliegen fliegt
 aufgestanden | بیدار شده
-angekommen | رسیده
+angekommen | رسیده | ankommen
 geblieben | مانده | bleiben bleibe bleibt
 gewandert | در طبیعت پیاده‌روی کرده | wandern
 spazieren gehen | قدم زدن | spazieren

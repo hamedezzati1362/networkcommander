@@ -69,13 +69,13 @@ Ich komme / aus dem Iran. | من اهل ایرانم.
 18. Im Büro — Darf ich …?، man darf / man darf nicht، امری با du (Hilf mir! Gib mir … Schick mir … Komm mit!)
 19. Am Telefon — معرفی پشت تلفن، Kann ich mit … sprechen?، Ich verbinde Sie، Kann ich etwas ausrichten?، Er soll mich zurückrufen، هجی کردن و گفتن شماره، Tut mir leid, ich habe Sie nicht verstanden
 20. Jahreszeiten und Wetter — Es regnet / schneit / ist windig، Es hat 25 Grad (اتریشی)، im Winter / im Juli، Am Wochenende soll es schneien، an den See / ans Meer
+21. Mit dem Zug nach Graz — Zweimal nach Graz, hin und zurück، Wann fährt …?، Von welchem Gleis fährt der Zug ab?، umsteigen، Verspätung، Wie lange dauert die Reise?
+22. Im Hotel — Ein Doppelzimmer für zwei Nächte، Ist das Frühstück inklusive?، Von wann bis wann …?، فرم پر کردن و امضا، Die Dusche funktioniert nicht / Die Heizung ist kaputt
+23. Wo ist mein Schlüssel? — in/auf/unter/neben/hinter/vor/über/zwischen + Dativ، liegen / stehen / hängen، ضمیر er/sie/es به جای اسم
+24. Am Magistrat — Meldezettel و ثبت نشانی ظرف سه روز، Familienname/Vorname، Ich bin am … in … geboren، نشانی وینی (Stiege, Tür, Postleitzahl)، Wartenummer و Ich bin dran
+25. Bank und Post — Konto eröffnen، Geld abheben/einzahlen/überweisen، Bankomat و Bankomatkarte، Packerl/Paket nach … / in die Türkei schicken، bar oder mit Bankomatkarte، wiegen
 
 ## برنامهٔ ادامهٔ A1 (پیش‌نویس)
-21. Fahrkarten und Züge — einfach / hin und zurück، Wann fährt …?، Gleis
-22. Im Hotel — reserviert، Gibt es …؟، ساعت صبحانه
-23. Wo steht der Tisch? — in/auf/unter/neben + Dativ برای جای اشیا
-24. Am Magistrat — فرم و ثبت نشانی (Meldezettel)، Name/Adresse/Geburtsdatum
-25. Bank und Post — حساب باز کردن، بسته فرستادن
 26. Im Supermarkt — Wo finde ich …?، تخفیف و مقایسهٔ ساده
 27. Mit wem? — mit + Dativ (mit meiner Schwester, mit dem Bus)
 28. Mein Leben — Ich bin in … geboren، seit، گذشته برای زندگی‌نامه

@@ -1,0 +1,152 @@
+#lesson A1-24
+#title Am Magistrat | ثبت نشانی در شهرداری
+#pattern Ich möchte mich anmelden. ‖ Wie ist Ihr Familienname? ‖ Wann sind Sie geboren? Am dritten März 1990. ‖ Wo sind Sie geboren? In Schiras. ‖ Wie ist Ihre Adresse? ‖ Bitte unterschreiben Sie hier.
+#why تاریخ و جای تولد را با «به دنیا آمده‌ام» می‌گویی؛ روز با عدد ترتیبی می‌آید و سال بی‌حرف اضافه. ‖ Ich bin am dritten März 1990 geboren. ‖ Ich bin in Schiras geboren. ‖ Thomas ist 1988 geboren.
+#why «ثبت کردن نشانی» هم «خودم را» می‌خواهد و هم جداشدنی است. ‖ Ich möchte mich anmelden. ‖ Ich melde mich heute an. ‖ Haben Sie sich schon angemeldet?
+#why نشانی در وین: اول خیابان و پلاک، بعد راه‌پله و شمارهٔ در، آخر کد پستی و شهر. ‖ Mariahilfer Straße 25, Stiege 2, Tür 14. ‖ Die Postleitzahl ist 1060.
+#why در اتریش باید ظرف سه روز بعد از اسباب‌کشی نشانی‌ات را ثبت کنی؛ صاحب‌خانه هم فرم را امضا می‌کند و ثبت هزینه‌ای ندارد. ‖ Sie müssen sich innerhalb von drei Tagen anmelden. ‖ Der Vermieter muss den Meldezettel unterschreiben. ‖ Die Anmeldung kostet nichts.
+#why در اداره شمارهٔ نوبت می‌گیری و صبر می‌کنی تا نوبتت شود. ‖ Ich habe die Nummer 47. ‖ Jetzt bin ich dran.
+
+#words
+der Magistrat | شهرداری (وین)
+das Amt | اداره
+der Meldezettel | فرم ثبت نشانی (اتریش)
+anmelden | (نشانی را) ثبت کردن، ثبت‌نام کردن | melde meldest meldet angemeldet
+die Anmeldung | ثبت نشانی، ثبت‌نام
+die Wartenummer | شمارهٔ نوبت | Wartenummern
+dran | نوبتِ (کسی)
+der Familienname | نام خانوادگی
+der Vorname | نام کوچک
+das Geburtsdatum | تاریخ تولد
+der Geburtsort | محل تولد
+geboren | به دنیا آمده
+die Staatsangehörigkeit | تابعیت
+der Familienstand | وضعیت تأهل
+die Adresse | نشانی
+die Hausnummer | پلاک
+die Stiege | راه‌پله (در نشانی‌های وین)
+die Postleitzahl | کد پستی
+der Vermieter | صاحب‌خانه | Vermieterin
+die Unterschrift | امضا
+die Bestätigung | تأییدیه، رسید
+innerhalb | ظرفِ، در مدتِ
+
+#story Die Anmeldung | ثبت نشانی
+#cast Frau Berger f ‖ Reza m ‖ Beamtin f
+Frau Berger: Herr Ahmadi, hier ist Ihr Meldezettel. Ich habe ihn schon unterschrieben. | آقای احمدی، این فرم ثبت نشانی شماست. من امضایش کرده‌ام.
+Reza: Danke, Frau Berger! Muss ich heute noch zum Magistrat? | ممنون خانم برگر! باید همین امروز به شهرداری بروم؟
+Frau Berger: Ja, Sie müssen sich innerhalb von drei Tagen anmelden. | بله، باید ظرف سه روز نشانی‌تان را ثبت کنید.
+Frau Berger: Am Amt nehmen Sie zuerst eine Wartenummer. | در اداره اول یک شمارهٔ نوبت بگیرید.
+Beamtin: Die Nummer 47, bitte! | شمارهٔ ۴۷، لطفاً!
+Reza: Das bin ich. Jetzt bin ich dran! Guten Tag! Ich möchte mich anmelden. | من هستم. حالا نوبت من است! روز بخیر! می‌خواهم نشانی‌ام را ثبت کنم.
+Beamtin: Haben Sie den Meldezettel und Ihren Reisepass? | فرم ثبت نشانی و گذرنامه‌تان را دارید؟
+Reza: Ja, hier, bitte. | بله، بفرمایید.
+Beamtin: Wie ist Ihr Familienname? | نام خانوادگی‌تان چیست؟
+Reza: Ahmadi. Mein Vorname ist Reza. | احمدی. نام کوچکم رضاست.
+Beamtin: Wann sind Sie geboren? | کی به دنیا آمده‌اید؟
+Reza: Am dritten März 1990. | سوم مارس ۱۹۹۰.
+Beamtin: Und wo sind Sie geboren? | و کجا به دنیا آمده‌اید؟
+Reza: In Schiras, im Iran. | در شیراز، در ایران.
+Beamtin: Staatsangehörigkeit: Iran. Familienstand? | تابعیت: ایران. وضعیت تأهل؟
+Reza: Ledig. | مجرد.
+Beamtin: Und Ihre neue Adresse? | و نشانی جدیدتان؟
+Reza: Mariahilfer Straße 25, Stiege 2, Tür 14, 1060 Wien. | خیابان ماریاهیلفر، پلاک ۲۵، راه‌پلهٔ ۲، در ۱۴، کد پستی ۱۰۶۰ وین.
+Beamtin: Hier fehlt noch Ihre Unterschrift. Bitte unterschreiben Sie hier. | اینجا امضای شما هنوز نیست. لطفاً اینجا امضا کنید.
+Reza: Okay. Kostet die Anmeldung etwas? | باشه. ثبت نشانی هزینه دارد؟
+Beamtin: Nein, die Anmeldung kostet nichts. Hier ist Ihre Bestätigung. | نه، ثبت نشانی هزینه‌ای ندارد. این هم رسیدتان.
+Reza: Danke schön! Auf Wiedersehen! | خیلی ممنون! خداحافظ!
+? Hat Frau Berger den Meldezettel unterschrieben? | ja | آیا خانم برگر فرم ثبت نشانی را امضا کرده است؟ | Ja, sie hat ihn schon unterschrieben.
+? Kann Reza sich in einem Monat anmelden? | nein | آیا رضا می‌تواند یک ماه دیگر نشانی‌اش را ثبت کند؟ | Nein, er muss sich innerhalb von drei Tagen anmelden.
+? Ist Reza in Wien geboren? | nein | آیا رضا در وین به دنیا آمده است؟ | Nein, er ist in Schiras geboren.
+? Ist Reza verheiratet? | nein | آیا رضا متأهل است؟ | Nein, er ist ledig.
+? Wohnt Reza jetzt in der Mariahilfer Straße? | ja | آیا رضا الان در خیابان ماریاهیلفر زندگی می‌کند؟ | Ja, er wohnt in der Mariahilfer Straße 25.
+? Kostet die Anmeldung etwas? | nein | آیا ثبت نشانی هزینه دارد؟ | Nein, die Anmeldung kostet nichts.
+
+#shadow
+Ich möchte / mich anmelden. | می‌خواهم نشانی‌ام را ثبت کنم.
+Wie ist / Ihr Familienname? | نام خانوادگی‌تان چیست؟
+Wann sind Sie / geboren? | کی به دنیا آمده‌اید؟
+Ich bin am dritten März / 1990 geboren. | سوم مارس ۱۹۹۰ به دنیا آمده‌ام.
+Ich bin / in Schiras geboren. | در شیراز به دنیا آمده‌ام.
+Bitte unterschreiben / Sie hier. | لطفاً اینجا امضا کنید.
+Jetzt / bin ich dran. | حالا نوبت من است.
+
+#drill اطلاعات شخصی | به سؤال کارمند جواب بده؛ اطلاعات روی برچسب آبی است.
+= [Ahmadi] Wie ist Ihr Familienname? > Mein Familienname ist Ahmadi. | نام خانوادگی‌ام احمدی است.
+[Reza] Wie ist Ihr Vorname? > Mein Vorname ist Reza. | نام کوچکم رضاست.
+[3. März 1990] Wann sind Sie geboren? > Ich bin am dritten März 1990 geboren. | سوم مارس ۱۹۹۰ به دنیا آمده‌ام.
+[Schiras] Wo sind Sie geboren? > Ich bin in Schiras geboren. | در شیراز به دنیا آمده‌ام.
+[ledig] Wie ist Ihr Familienstand? > Ich bin ledig. | مجردم.
+[verheiratet] Wie ist Ihr Familienstand? > Ich bin verheiratet. | متأهلم.
+[Mariahilfer Straße 25] Wie ist Ihre Adresse? > Meine Adresse ist Mariahilfer Straße 25. | نشانی‌ام خیابان ماریاهیلفر ۲۵ است.
+[1060] Wie ist die Postleitzahl? > Die Postleitzahl ist 1060. | کد پستی ۱۰۶۰ است.
+[Stiege 2, Tür 14] Welche Stiege und welche Tür? > Stiege 2, Tür 14. | راه‌پلهٔ ۲، در ۱۴.
+[0664 381 52 70] Wie ist Ihre Telefonnummer? > Meine Telefonnummer ist 0664 381 52 70. | شمارهٔ تلفنم ۰۶۶۴ ۳۸۱ ۵۲ ۷۰ است.
+[20. Juli 1995] Wann sind Sie geboren? > Ich bin am zwanzigsten Juli 1995 geboren. | بیستم ژوئیه ۱۹۹۵ به دنیا آمده‌ام.
+[Teheran] Wo sind Sie geboren? > Ich bin in Teheran geboren. | در تهران به دنیا آمده‌ام.
+[Carmen] Wie ist Ihr Vorname? > Mein Vorname ist Carmen. | نام کوچکم کارمن است.
+
+#drill کی و کجا؟ | بگو شخصِ داده‌شده کی یا کجا به دنیا آمده؛ اگر روی برچسب آبی کلمهٔ پرسشی آمده، از او بپرس.
+= [Teheran] Sara > Sara ist in Teheran geboren. | سارا در تهران به دنیا آمده است.
+[1988] Thomas > Thomas ist 1988 geboren. | توماس متولد ۱۹۸۸ است.
+[Spanien] Carmen > Carmen ist in Spanien geboren. | کارمن در اسپانیا به دنیا آمده است.
+[Wien, 2001] Lena > Lena ist 2001 in Wien geboren. | لنا سال ۲۰۰۱ در وین به دنیا آمده است.
+[wo?] du > Wo bist du geboren? | کجا به دنیا آمده‌ای؟
+[wann?] du > Wann bist du geboren? | کی به دنیا آمده‌ای؟
+[wo?] Sie > Wo sind Sie geboren? | کجا به دنیا آمده‌اید؟
+[wo?] ihr > Wo seid ihr geboren? | شما (جمع) کجا به دنیا آمده‌اید؟
+[im Iran] wir > Wir sind im Iran geboren. | ما در ایران به دنیا آمده‌ایم.
+[Isfahan] meine Eltern > Meine Eltern sind in Isfahan geboren. | پدر و مادرم در اصفهان به دنیا آمده‌اند.
+[12. Mai 1993] mein Bruder > Mein Bruder ist am zwölften Mai 1993 geboren. | برادرم دوازدهم مه ۱۹۹۳ به دنیا آمده است.
+[Schiras, 1992] Ali > Ali ist 1992 in Schiras geboren. | علی سال ۱۹۹۲ در شیراز به دنیا آمده است.
+[Wien] meine Kinder > Meine Kinder sind in Wien geboren. | بچه‌هایم در وین به دنیا آمده‌اند.
+
+#drill در اداره | به کارمند جواب بده یا بپرس؛ کلمه‌های روی برچسب آبی راهنمای توست.
+= [anmelden] Was möchten Sie? > Ich möchte mich anmelden. | می‌خواهم نشانی‌ام را ثبت کنم.
+[Nummer 47] Welche Nummer haben Sie? > Ich habe die Nummer 47. | شمارهٔ ۴۷ را دارم.
+[dran] Die Nummer 47, bitte! > Das bin ich. Jetzt bin ich dran. | من هستم. حالا نوبت من است.
+[ja, hier] Haben Sie den Meldezettel? > Ja, hier ist der Meldezettel. | بله، این فرم ثبت نشانی است.
+[ja, hier] Haben Sie Ihren Reisepass? > Ja, hier ist mein Reisepass. | بله، این گذرنامه‌ام است.
+[Vermieterin, schon] Hat Ihre Vermieterin unterschrieben? > Ja, meine Vermieterin hat schon unterschrieben. | بله، صاحب‌خانه‌ام امضا کرده است.
+[wo?] Bitte unterschreiben Sie. > Wo muss ich unterschreiben? | کجا را باید امضا کنم؟
+[Bestätigung] Was brauchen Sie noch? > Ich brauche eine Bestätigung. | یک رسید لازم دارم.
+[nicht verstanden] Sie müssen sich innerhalb von drei Tagen anmelden. > Entschuldigung, das habe ich nicht verstanden. | ببخشید، این را متوجه نشدم.
+[wiederholen] Ihre Wartenummer ist 52. > Können Sie das bitte wiederholen? | می‌شود لطفاً تکرار کنید؟
+[kosten?] die Anmeldung > Kostet die Anmeldung etwas? | ثبت نشانی هزینه دارد؟
+[nein, nichts] Kostet die Anmeldung etwas? > Nein, die Anmeldung kostet nichts. | نه، ثبت نشانی هزینه‌ای ندارد.
+[drei Tage] Bis wann muss ich mich anmelden? > Sie müssen sich innerhalb von drei Tagen anmelden. | باید ظرف سه روز ثبت کنید.
+[buchstabieren] Wie schreibt man Ihren Namen? > Ich buchstabiere: A-H-M-A-D-I. | هجی می‌کنم: آ-ها-اِم-آ-د-ای.
+
+#qa
+Wer hat den Meldezettel unterschrieben? | چه کسی فرم ثبت نشانی را امضا کرده است؟ > Frau Berger hat ihn unterschrieben. | خانم برگر.
+Bis wann muss Reza sich anmelden? | رضا تا کی باید نشانی‌اش را ثبت کند؟ > Er muss sich innerhalb von drei Tagen anmelden. | ظرف سه روز.
+Was nimmt Reza am Amt zuerst? | رضا در اداره اول چه می‌گیرد؟ > Er nimmt zuerst eine Wartenummer. | اول یک شمارهٔ نوبت.
+Welche Nummer hat Reza? | رضا چه شماره‌ای دارد؟ > Er hat die Nummer 47. | شمارهٔ ۴۷.
+Wann ist Reza geboren? | رضا کی به دنیا آمده است؟ > Er ist am dritten März 1990 geboren. | سوم مارس ۱۹۹۰.
+Was ist Rezas Geburtsort? | محل تولد رضا کجاست؟ > Sein Geburtsort ist Schiras. | شیراز.
+Was ist Rezas Hausnummer? | پلاک رضا چند است؟ > Seine Hausnummer ist 25. | ۲۵.
+Wie ist die Postleitzahl? | کد پستی چند است؟ > Die Postleitzahl ist 1060. | ۱۰۶۰.
+* Wann bist du geboren? | کی به دنیا آمده‌ای؟ > Ich bin am ersten Juni 1990 geboren. | اول ژوئن ۱۹۹۰ به دنیا آمده‌ام.
+* Wo bist du geboren? | کجا به دنیا آمده‌ای؟ > Ich bin in Teheran geboren. | در تهران به دنیا آمده‌ام.
+* Wie ist dein Familienstand? | وضعیت تأهلت چیست؟ > Ich bin verheiratet. | متأهلم.
+
+#translate
+می‌خواهم نشانی‌ام را ثبت کنم. > Ich möchte mich anmelden.
+نام خانوادگی‌تان چیست؟ > Wie ist Ihr Familienname?
+نام کوچکم رضاست. > Mein Vorname ist Reza.
+کی به دنیا آمده‌اید؟ > Wann sind Sie geboren?
+در شیراز به دنیا آمده‌ام. > Ich bin in Schiras geboren.
+تاریخ تولدم سوم مارس ۱۹۹۰ است. > Mein Geburtsdatum ist der dritte März 1990.
+نشانی‌تان چیست؟ > Wie ist Ihre Adresse?
+کد پستی ۱۰۶۰ است. > Die Postleitzahl ist 1060.
+لطفاً اینجا امضا کنید. > Bitte unterschreiben Sie hier.
+امضای شما هنوز نیست. > Ihre Unterschrift fehlt noch.
+صاحب‌خانه‌ام فرم را امضا کرده است. > Mein Vermieter hat den Meldezettel unterschrieben. || Meine Vermieterin hat den Meldezettel unterschrieben.
+ظرف سه روز باید نشانی‌تان را ثبت کنید. > Sie müssen sich innerhalb von drei Tagen anmelden.
+نوبت من است. > Ich bin dran. || Jetzt bin ich dran.
+این هم رسیدتان. > Hier ist Ihre Bestätigung.
+اداره کجاست؟ > Wo ist das Amt?
+شمارهٔ نوبت کجا می‌دهند؟ > Wo gibt es Wartenummern?
+تابعیتتان چیست؟ > Welche Staatsangehörigkeit haben Sie?
+باید به شهرداری بروم. > Ich muss zum Magistrat.
+وضعیت تأهلتان چیست؟ > Wie ist Ihr Familienstand?

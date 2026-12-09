@@ -1,0 +1,143 @@
+#lesson A1-22
+#title Im Hotel | در هتل
+#pattern Ich habe ein Zimmer reserviert. ‖ Ein Doppelzimmer für zwei Nächte. ‖ Ist das Frühstück inklusive? ‖ Von wann bis wann gibt es Frühstück? ‖ Die Dusche funktioniert nicht. ‖ Können Sie mir bitte ein Handtuch bringen?
+#why برای رزرو، نوع اتاق را می‌گویی و تعداد شب‌ها را با «برای». ‖ Ich möchte ein Doppelzimmer für zwei Nächte. ‖ Ich habe ein Einzelzimmer für eine Nacht reserviert.
+#why «از … تا …» را برای زمان پشت سر هم می‌گویی؛ با تاریخ، «از» و «تا» با حرف تعریف می‌آیند. ‖ Von wann bis wann gibt es Frühstück? ‖ Von sieben bis zehn Uhr. ‖ Vom dritten bis zum fünften Mai.
+#why از کارمند هتل مؤدبانه با «می‌توانید …؟» خواهش می‌کنی؛ مصدر آخر جمله است. ‖ Können Sie mir bitte ein Handtuch bringen? ‖ Können wir die Koffer hier lassen?
+#why «پر کردن فرم» و «ترک کردن هتل» هم جداشدنی‌اند. ‖ Bitte füllen Sie das Formular aus. ‖ Wir reisen morgen ab.
+#why برای خرابی دو جملهٔ ساده کافی است: «کار نمی‌کند» یا «خراب است». ‖ Die Dusche funktioniert nicht. ‖ Die Heizung ist kaputt.
+
+#words
+das Einzelzimmer | اتاق یک‌نفره
+das Doppelzimmer | اتاق دونفره
+die Nacht | شب | Nächte
+die Rezeption | پذیرش
+der Reisepass | گذرنامه | Reisepässe
+das Formular | فرم
+ausfüllen | پر کردن (فرم) | fülle füllen füllst füllt ausgefüllt
+unterschreiben | امضا کردن | unterschreibe unterschreibst unterschreibt unterschrieben
+inklusive | شامل، همراهِ قیمت
+das WLAN | اینترنت بی‌سیم
+funktionieren | کار کردن (دستگاه) | funktioniert
+die Dusche | دوش
+das Handtuch | حوله | Handtücher
+der Lift | آسانسور
+der Koffer | چمدان
+lassen | گذاشتن، جا گذاشتن | lasse lässt
+kaputt | خراب
+sauber | تمیز
+schmutzig | کثیف
+die Heizung | شوفاژ، گرمایش
+abreisen | (از هتل) رفتن، عزیمت کردن | reise reisen reist
+
+#story Ein Hotel in Graz | هتلی در گراتس
+#cast Rezeptionistin f ‖ Reza m ‖ Carmen f
+Reza: Guten Tag! Wir haben zwei Einzelzimmer reserviert. Auf den Namen Ahmadi. | روز بخیر! دو اتاق یک‌نفره رزرو کرده‌ایم. به نام احمدی.
+Rezeptionistin: Herzlich willkommen in Graz! Zwei Einzelzimmer für eine Nacht, richtig? | به گراتس خوش آمدید! دو اتاق یک‌نفره برای یک شب، درسته؟
+Reza: Ja, genau. Wir reisen morgen ab. | بله، دقیقاً. فردا می‌رویم.
+Rezeptionistin: Darf ich bitte Ihre Reisepässe sehen? | می‌توانم گذرنامه‌هایتان را ببینم؟
+Rezeptionistin: Danke. Bitte füllen Sie das Formular aus und unterschreiben Sie hier. | ممنون. لطفاً این فرم را پر کنید و اینجا را امضا کنید.
+Carmen: Ist das Frühstück inklusive? | صبحانه شامل قیمت است؟
+Rezeptionistin: Ja, das Frühstück ist inklusive. Es gibt Frühstück von sieben bis zehn Uhr. | بله، صبحانه شامل است. صبحانه از ساعت هفت تا ده است.
+Reza: Gibt es WLAN im Zimmer? | در اتاق اینترنت بی‌سیم هست؟
+Rezeptionistin: Ja, und hier ist das Passwort. | بله، این هم رمزش.
+Rezeptionistin: Hier sind Ihre Schlüssel. Die Zimmer sind im dritten Stock. Der Lift ist dort links. | این هم کلیدهایتان. اتاق‌ها در طبقهٔ سوم است. آسانسور آنجا سمت چپ است.
+Carmen: Entschuldigung, in meinem Zimmer funktioniert die Dusche nicht. | ببخشید، در اتاق من دوش کار نمی‌کند.
+Carmen: Und es gibt kein Handtuch. | حوله هم نیست.
+Rezeptionistin: Oh, das tut mir leid! Ich bringe Ihnen jetzt ein Handtuch. Die Dusche reparieren wir heute noch. | اوه، متأسفم! الان برایتان حوله می‌آورم. دوش را همین امروز تعمیر می‌کنیم.
+Reza: Und bei mir ist die Heizung kaputt. Das Zimmer ist sehr kalt! | پیش من هم شوفاژ خراب است. اتاق خیلی سرد است!
+Rezeptionistin: Kein Problem, das reparieren wir auch. | مشکلی نیست، آن را هم تعمیر می‌کنیم.
+Reza: Guten Morgen! Wir reisen heute ab. Können wir die Koffer bis zwei Uhr hier lassen? | صبح بخیر! امروز می‌رویم. می‌توانیم چمدان‌ها را تا ساعت دو اینجا بگذاریم؟
+Rezeptionistin: Ja, natürlich. Sie können die Koffer hier an der Rezeption lassen. | بله، البته. می‌توانید چمدان‌ها را همین‌جا در پذیرش بگذارید.
+Carmen: Danke! Das Hotel ist sehr schön und sauber. | ممنون! هتل خیلی قشنگ و تمیز است.
+? Haben Reza und Carmen ein Doppelzimmer reserviert? | nein | آیا رضا و کارمن یک اتاق دونفره رزرو کرده‌اند؟ | Nein, sie haben zwei Einzelzimmer reserviert.
+? Bleiben sie zwei Nächte? | nein | آیا دو شب می‌مانند؟ | Nein, sie bleiben eine Nacht.
+? Ist das Frühstück inklusive? | ja | آیا صبحانه شامل قیمت است؟ | Ja, das Frühstück ist inklusive.
+? Gibt es WLAN im Zimmer? | ja | آیا در اتاق اینترنت بی‌سیم هست؟ | Ja, es gibt WLAN im Zimmer.
+? Funktioniert die Dusche in Carmens Zimmer? | nein | آیا دوشِ اتاق کارمن کار می‌کند؟ | Nein, die Dusche funktioniert nicht.
+? Ist die Heizung bei Reza kaputt? | ja | آیا شوفاژِ اتاق رضا خراب است؟ | Ja, die Heizung ist kaputt.
+? Können sie die Koffer an der Rezeption lassen? | ja | آیا می‌توانند چمدان‌ها را در پذیرش بگذارند؟ | Ja, sie können die Koffer dort lassen.
+
+#shadow
+Ich habe / ein Zimmer reserviert. | یک اتاق رزرو کرده‌ام.
+Ein Einzelzimmer / für eine Nacht. | یک اتاق یک‌نفره برای یک شب.
+Ist das Frühstück / inklusive? | صبحانه شامل قیمت است؟
+Von wann bis wann / gibt es Frühstück? | صبحانه از چه ساعتی تا چه ساعتی است؟
+Die Dusche / funktioniert nicht. | دوش کار نمی‌کند.
+Können Sie mir bitte / ein Handtuch bringen? | می‌شود لطفاً یک حوله برایم بیاورید؟
+Wir reisen / morgen ab. | فردا می‌رویم.
+
+#drill رزرو | با اطلاعات روی برچسب آبی جواب بده یا اتاق بخواه.
+= [Einzelzimmer, eine Nacht] Was möchten Sie? > Ich möchte ein Einzelzimmer für eine Nacht. | یک اتاق یک‌نفره برای یک شب می‌خواهم.
+[Doppelzimmer, zwei Nächte] Was möchten Sie? > Ich möchte ein Doppelzimmer für zwei Nächte. | یک اتاق دونفره برای دو شب می‌خواهم.
+[Einzelzimmer, drei Nächte] Was möchten Sie? > Ich möchte ein Einzelzimmer für drei Nächte. | یک اتاق یک‌نفره برای سه شب می‌خواهم.
+[Doppelzimmer, eine Woche] Was möchten Sie? > Ich möchte ein Doppelzimmer für eine Woche. | یک اتاق دونفره برای یک هفته می‌خواهم.
+[zwei Einzelzimmer, eine Nacht] Was möchten Sie? > Ich möchte zwei Einzelzimmer für eine Nacht. | دو اتاق یک‌نفره برای یک شب می‌خواهم.
+[Doppelzimmer, reserviert] Guten Abend! > Guten Abend! Ich habe ein Doppelzimmer reserviert. | عصر بخیر! یک اتاق دونفره رزرو کرده‌ام.
+[Einzelzimmer, reserviert] Guten Tag! > Guten Tag! Ich habe ein Einzelzimmer reserviert. | روز بخیر! یک اتاق یک‌نفره رزرو کرده‌ام.
+[Ahmadi] Auf welchen Namen? > Auf den Namen Ahmadi. | به نام احمدی.
+[Novak] Auf welchen Namen? > Auf den Namen Novak. | به نام نواک.
+[3. bis 5. Mai] Für wann? > Vom dritten bis zum fünften Mai. | از سوم تا پنجم مه.
+[Doppelzimmer, Balkon] Was suchen Sie? > Ich suche ein Doppelzimmer mit Balkon. | دنبال یک اتاق دونفره با بالکن هستم.
+[Einzelzimmer, Dusche] Was suchen Sie? > Ich suche ein Einzelzimmer mit Dusche. | دنبال یک اتاق یک‌نفره با دوش هستم.
+
+#drill از پذیرش بپرس | با کلمه‌های روی برچسب آبی از پذیرش سؤال کن.
+= [inklusive] das Frühstück > Ist das Frühstück inklusive? | صبحانه شامل قیمت است؟
+[von wann bis wann] Frühstück > Von wann bis wann gibt es Frühstück? | صبحانه از چه ساعتی تا چه ساعتی است؟
+[gibt es] WLAN im Zimmer > Gibt es WLAN im Zimmer? | در اتاق اینترنت بی‌سیم هست؟
+[wo] der Lift > Wo ist der Lift? | آسانسور کجاست؟
+[Balkon] das Zimmer > Hat das Zimmer einen Balkon? | اتاق بالکن دارد؟
+[Passwort] das WLAN > Wie ist das Passwort für das WLAN? | رمز اینترنت بی‌سیم چیست؟
+[kosten] das Doppelzimmer > Was kostet das Doppelzimmer? | اتاق دونفره چند است؟
+[bis wann] abreisen > Bis wann müssen wir abreisen? | تا چه ساعتی باید اتاق را تحویل بدهیم؟
+[lassen] die Koffer hier > Können wir die Koffer hier lassen? | می‌توانیم چمدان‌ها را اینجا بگذاریم؟
+[bringen] ein Handtuch > Können Sie mir bitte ein Handtuch bringen? | می‌شود لطفاً یک حوله برایم بیاورید؟
+[gibt es] eine Dusche im Zimmer > Gibt es eine Dusche im Zimmer? | در اتاق دوش هست؟
+[ausfüllen] das Formular > Muss ich das Formular ausfüllen? | باید این فرم را پر کنم؟
+[Stock] mein Zimmer > In welchem Stock ist mein Zimmer? | اتاقم در کدام طبقه است؟
+
+#drill مشکل اتاق | مشکل اتاق را به پذیرش بگو؛ روی برچسب آبی آمده چه مشکلی هست.
+= [funktioniert nicht] die Dusche > Die Dusche funktioniert nicht. | دوش کار نمی‌کند.
+[kaputt] die Heizung > Die Heizung ist kaputt. | شوفاژ خراب است.
+[funktioniert nicht] das WLAN > Das WLAN funktioniert nicht. | اینترنت بی‌سیم کار نمی‌کند.
+[schmutzig] das Handtuch > Das Handtuch ist schmutzig. | حوله کثیف است.
+[kein] ein Handtuch im Zimmer > Es gibt kein Handtuch im Zimmer. | در اتاق حوله نیست.
+[zu laut] das Zimmer > Das Zimmer ist zu laut. | اتاق زیادی پر سروصداست.
+[zu kalt] das Zimmer > Das Zimmer ist zu kalt. | اتاق زیادی سرد است.
+[kaputt] der Lift > Der Lift ist kaputt. | آسانسور خراب است.
+[nicht sauber] das Bad > Das Bad ist nicht sauber. | حمام تمیز نیست.
+[funktioniert nicht] der Schlüssel > Der Schlüssel funktioniert nicht. | کلید کار نمی‌کند.
+[kaputt] das Fenster > Das Fenster ist kaputt. | پنجره خراب است.
+[keine] Handtücher im Bad > Es gibt keine Handtücher im Bad. | در حمام حوله نیست.
+[schmutzig] das Bett > Das Bett ist schmutzig. | تخت کثیف است.
+
+#qa
+Was haben Reza und Carmen reserviert? | رضا و کارمن چه رزرو کرده‌اند؟ > Sie haben zwei Einzelzimmer reserviert. | دو اتاق یک‌نفره.
+Wie lange bleiben sie im Hotel? | چه مدت در هتل می‌مانند؟ > Sie bleiben eine Nacht. | یک شب.
+Was müssen sie an der Rezeption machen? | در پذیرش چه کار باید بکنند؟ > Sie müssen das Formular ausfüllen und unterschreiben. | فرم را پر و امضا کنند.
+Von wann bis wann gibt es Frühstück? | صبحانه از کی تا کی است؟ > Es gibt Frühstück von sieben bis zehn Uhr. | از هفت تا ده.
+In welchem Stock sind die Zimmer? | اتاق‌ها در کدام طبقه‌اند؟ > Die Zimmer sind im dritten Stock. | طبقهٔ سوم.
+Was funktioniert in Carmens Zimmer nicht? | در اتاق کارمن چه چیزی کار نمی‌کند؟ > Die Dusche funktioniert nicht. | دوش.
+Warum ist Rezas Zimmer kalt? | چرا اتاق رضا سرد است؟ > Die Heizung ist kaputt. | شوفاژ خراب است.
+Wo lassen sie die Koffer? | چمدان‌ها را کجا می‌گذارند؟ > Sie lassen die Koffer an der Rezeption. | در پذیرش.
+* Wohnst du im Urlaub gern im Hotel? | در سفر دوست داری در هتل بمانی؟ > Ja, aber das Hotel muss sauber sein. | بله، ولی هتل باید تمیز باشد.
+* Brauchst du im Hotel WLAN? | در هتل اینترنت بی‌سیم لازم داری؟ > Ja, ich brauche immer WLAN. | بله، همیشه لازم دارم.
+* Nimmst du meistens ein Einzelzimmer oder ein Doppelzimmer? | بیشتر اتاق یک‌نفره می‌گیری یا دونفره؟ > Ich nehme meistens ein Doppelzimmer. | بیشتر اتاق دونفره می‌گیرم.
+
+#translate
+یک اتاق رزرو کرده‌ام. > Ich habe ein Zimmer reserviert.
+یک اتاق دونفره برای دو شب می‌خواهم. > Ich möchte ein Doppelzimmer für zwei Nächte.
+صبحانه شامل قیمت است؟ > Ist das Frühstück inklusive?
+صبحانه از چه ساعتی تا چه ساعتی است؟ > Von wann bis wann gibt es Frühstück?
+لطفاً این فرم را پر کنید. > Bitte füllen Sie das Formular aus.
+لطفاً اینجا را امضا کنید. > Bitte unterschreiben Sie hier.
+گذرنامه‌تان را لطفاً. > Ihren Reisepass, bitte.
+اینترنت بی‌سیم کار نمی‌کند. > Das WLAN funktioniert nicht.
+دوش خراب است. > Die Dusche ist kaputt. || Die Dusche funktioniert nicht.
+می‌شود لطفاً یک حوله برایم بیاورید؟ > Können Sie mir bitte ein Handtuch bringen?
+اتاق تمیز نیست. > Das Zimmer ist nicht sauber.
+آسانسور کجاست؟ > Wo ist der Lift?
+فردا می‌رویم (هتل را ترک می‌کنیم). > Wir reisen morgen ab.
+می‌توانیم چمدان‌ها را اینجا بگذاریم؟ > Können wir die Koffer hier lassen?
+شوفاژ خراب است. > Die Heizung ist kaputt.
+پذیرش کجاست؟ > Wo ist die Rezeption?
